@@ -1,0 +1,125 @@
+# Knowledge Base Index
+
+## ai-3d-and-motion
+
+AI tools for 3D assets and character motion: image-to-3D, Blender automation, motion generation and retargeting.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [3D Model Anything (Wes Bos)](ai-3d-and-motion/3d-model-anything.md) | LiDAR iPhone app + `scan-to-threejs` agent skill: scan a room, agent rebuilds an editable Three.js scene checked against posed photos; MIT code, five browser views | 2026-12-14 |
+| [3AGameFactory-Motion (OpenDCAI)](ai-3d-and-motion/3agamefactory-motion.md) | PKU agentic framework: one sentence to rigging + controlled motion for six body types; DivDynBench; LLM motion programs beat motion models and video recovery | 2026-12-11 |
+| [AI 3D and motion tools compared](ai-3d-and-motion/ai-3d-and-motion-tools-compared.md) | Fourteen 3D/motion tools side by side (incl. 2D line-art SVG animation, the Sculta modeling engine, teardown simulators, 3D Model Anything room scans and LiteReality-Agent real-to-sim): what they make, form, hardware, licences | 2026-12-14 |
+| [AssetFurnace (image-to-3dlab)](ai-3d-and-motion/assetfurnace.md) | Local studio: sentence or picture to rigged, animated GLB on Apple Silicon or NVIDIA | 2026-12-10 |
+| [Blender Skills](ai-3d-and-motion/blender-skills.md) | Director-routed Blender skill pack over Blender MCP, blockout to engine export | 2026-12-10 |
+| [image-blaster](ai-3d-and-motion/image-blaster.md) | Claude skills turning one image into a splat world, meshes and SFX via World Labs and FAL | 2026-12-10 |
+| [img2threejs](ai-3d-and-motion/img2threejs.md) | Reference image to procedural Three.js model (code-only) or textured GLB; eight vision-gated passes (score ≥ 0.7), scripts do the zero-token work; "assets as code" | 2026-12-14 |
+| [Kimodo (NVIDIA)](ai-3d-and-motion/kimodo.md) | Kinematic motion diffusion for human and robot motion, with benchmark and demo | 2026-12-10 |
+| [line-art-animation (JDhruv14)](ai-3d-and-motion/line-art-animation.md) | Claude skill + TS library for animated ink line-art SVG: solved walk gaits, springs, day/night palette, deterministic video capture | 2026-12-12 |
+| [Motion2MixamoRig](ai-3d-and-motion/motion2mixamorig.md) | Video or photo motion retargeted onto Mixamo-rigged characters; CLI + Blender extension | 2026-12-10 |
+| [LiteReality-Agent (Cambridge)](ai-3d-and-motion/litereality-agent.md) | Real-to-sim paper: RGB-D room scan → layout repair → procedural/TRELLIS.2 assets → agent edits `Room.py` against same-pose photos → MuJoCo; beats GPT-6/Fable 5.1 agents on 10 scenes | 2026-12-14 |
+| [MotionBricks (NVIDIA)](ai-3d-and-motion/motionbricks.md) | Real-time modular latent motion in-betweening for SOMA humans and G1 robots | 2026-12-10 |
+| [Sculta (wrong-nebula)](ai-3d-and-motion/sculta.md) | GPL pure-Rust headless modeling engine for agents (CLI/WASM/MCP) replacing Blender `bpy`, formerly Forma; declarative Sculta-Pipe, strict booleans, zero-GPU renders; self-reported benchmarks (Pass@3 95.5%, Pass@1 67.2%); GPL with a possible move to MIT/Apache; size and schema figures disputed | 2026-12-14 |
+| [teardown (elvarofficial)](ai-3d-and-motion/teardown.md) | MIT agent skill: one sentence to an interactive three.js machine teardown simulator in one offline HTML (live gauges, per-part buttons, auto tour, 60fps MP4); teaching tool, not CAD | 2026-12-14 |
+| [SCAIL-2](ai-3d-and-motion/scail-2.md) | End-to-end controlled character animation and replacement in video | 2026-12-10 |
+
+## ai-coding-agents
+
+Coding-agent clients and control planes: tools that run, orchestrate and supervise agents such as Claude Code and Codex.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [T3 Code](ai-coding-agents/t3code.md) | MIT control plane for local coding agents (Claude Code, Codex, ACP…): one server, desktop/web/phone clients, worktrees, remote | 2026-12-10 |
+
+## ai-game-creation
+
+Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) into game developers.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding | 2026-12-11 |
+| [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
+| [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |
+| [Claude Code Game Studios](ai-game-creation/claude-code-game-studios.md) | Clone-and-go Claude Code template: `/prototype` brief → checked browser game → grow; studio mode with 49 agents, 75 skills | 2026-12-11 |
+| [DSH Game Studio](ai-game-creation/dsh-game-studio.md) | One-sentence 2D/3D games with live sidebar, playtests, WeChat Mini Game export, GitHub Pages publish | 2026-12-10 |
+| [Game-Anything (HKUDS)](ai-game-creation/game-anything.md) | Agent harness that turns a learning topic into a browser game that doubles as an RL training environment; `ga` CLI, six-check verify, GameHub/AGX | 2026-12-10 |
+| [Godogen](ai-game-creation/godogen.md) | Minimal two-skill pack (engine-guide, asset-gen) for Claude Code, Codex, Antigravity | 2026-12-10 |
+| [Godot AI](ai-game-creation/godot-ai.md) | MCP server + add-on connecting agents to a live Godot 4.7+ editor (46 tools); vendored by AnfoGame | 2026-12-11 |
+| [OhMyGame (WhiteTowerAI)](ai-game-creation/ohmygame.md) | Desktop "one-person game studio": agent builds and playtests, multimodal asset canvas, plugins, BYO agent/key, MCP | 2026-12-11 |
+| [OpenGame (nexu-io)](ai-game-creation/opengame.md) | Skill + MCP game agent: 25 remixable templates, automated QA/trailers, publish to mini-game platforms and playable-ad networks | 2026-12-11 |
+| [pixelfx](ai-game-creation/pixelfx.md) | 244 code-only pixel-art effects for browser games and sprite sheets, plus an effect-making skill | 2026-12-10 |
+| [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
+| [Universal Modder](ai-game-creation/universal-modder.md) | Skills + fal MCP + `um` CLI so an agent can mod PC games you own | 2026-12-10 |
+| [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
+
+## ai-video-creation
+
+AI video, short-drama and film-making tools: agent pipelines, drama workbenches, desktop studios and the models behind them.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
+| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Nineteen AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-12 |
+| [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
+| [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
+| [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation | 2026-12-10 |
+| [Awesome Short Drama Skills](ai-video-creation/awesome-short-drama-skills.md) | Curated short-drama agent skills with blind AI-judged screenwriting evaluations | 2026-12-10 |
+| [cpp-3d-styles](ai-video-creation/cpp-3d-styles.md) | 630 3D animation styles as C++ code (6-second demo + source each) and a Code to Video agent skill: edit scene/camera/lighting in code, render MP4; from a WeChat post, owner/licence unknown | 2026-12-14 |
+| [CS Board (白板声画工坊)](ai-video-creation/cs-board.md) | Local whiteboard/infographic video workbench with IndexTTS voice cloning and stroke animation | 2026-12-10 |
+| [DramaClaw](ai-video-creation/dramaclaw.md) | Source-available drama production line: Xia Director agent, infinite canvas, series pipeline, 3D previz, interactive stories | 2026-12-10 |
+| [FreeVideo](ai-video-creation/freevideo.md) | Local MiniMax H3 inference engine (ComfyUI plugin) for consumer GPUs, down to 8 GB VRAM | 2026-12-10 |
+| [LocAvatar (locraftapp)](ai-video-creation/locavatar.md) | Real-time local AI avatar (数字人): native C++/CUDA Vidu S3 Avatar port + local VAD/ASR/TTS/NanoVSR; 40.66 fps 768×1280 on RTX 5090; territory-restricted Vidu S3 licence, not OSI open source | 2026-12-12 |
+| [huashu-art-motion](ai-video-creation/huashu-art-motion.md) | Agent skill that animates art styles in code: styles, explainer grammars, narrated films | 2026-12-10 |
+| [Huobao Drama (火宝短剧)](ai-video-creation/huobao-drama.md) | TypeScript one-sentence-to-drama platform with Mastra agents and Electron app; CC BY-NC-SA (non-commercial) | 2026-12-10 |
+| [IV Studio](ai-video-creation/iv-studio.md) | Electron film studio on your own ComfyUI with MiniMax H3: characters, voices, music, editor, agent chat and MCP | 2026-12-10 |
+| [MiniMax H3 (video model)](ai-video-creation/minimax-h3.md) | Open-weight video model behind most tools here; capabilities, hardware and its region-restricted community licence | 2026-12-10 |
+| [Nomi](ai-video-creation/nomi.md) | Local-first desktop video studio: agent splits stories into shots, storyboard, timeline, BYO models, MCP server | 2026-12-10 |
+| [Open AI Canvas (影策)](ai-video-creation/open-ai-canvas.md) | Go/TypeScript novel-to-film pipeline plus infinite canvas, canvas agent and admin/credits backend | 2026-12-10 |
+| [Openfield](ai-video-creation/openfield.md) | AI Power Grid's ComfyUI-based short-video studio: product shorts, restyle, swaps, effects; local GPU or Comfy Cloud | 2026-12-10 |
+| [OpenMontage](ai-video-creation/openmontage.md) | Agentic video production system where your coding agent is the orchestrator; pipelines, skills, governance, budgets | 2026-12-10 |
+| [PRINTFILM](ai-video-creation/printfilm.md) | Comic-drama and marketing short-video platform: script, storyboard, image-to-video, composite | 2026-12-10 |
+| [SeaArt (海艺互娱)](ai-video-creation/seaart.md) | Closed commercial AI image/video platform and community (6500万+ users): no own base model; open Flux/SDXL/Wan/HunyuanVideo plus resold Kling/Veo/GPT Image; earns from subscriptions, Stamina credits and a Remix/creator community | 2026-12-14 |
+| [Short-Drama Factory](ai-video-creation/short-drama-factory.md) | Script-only agent skill for Douyin/Hongguo short dramas with format tiers, genre tracks and automated compliance checks | 2026-12-10 |
+| [Story to Hand-drawn Video](ai-video-creation/story-to-handdrawn-video.md) | Skill + Remotion renderer turning Chinese stories into hand-drawn diary-comic animation | 2026-12-10 |
+| [Toonflow](ai-video-creation/toonflow-app.md) | MIT short-drama/comic video platform: infinite canvas, 3D previs, per-shot generation, MCP/A2A, plugins | 2026-12-10 |
+
+## content-tools
+
+Tools for collecting, monitoring and publishing social-media content.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [CreatorHub (multi-platform content workbench)](content-tools/creatorhub.md) | Local FastAPI panel to monitor, scrape, download and publish across Douyin, Xiaohongshu, TikTok, Bilibili, YouTube and more; source-available license | 2026-12-10 |
+
+## game-engines
+
+Game engines and their runtimes, editors and tooling.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [Cocos Engine (Cocos Creator runtime)](game-engines/cocos-engine.md) | Open-source C++/TypeScript runtime behind the Cocos Creator editor: platforms, GFX backends, render pipeline, build and contribution workflow | 2026-12-10 |
+
+## interactive-learning
+
+Interactive, often 3D, browser-based teaching materials and the tools to build them.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [Interactive 3D textbooks and learning sites (Livebook, Every Joule, Designed to Scale, Electronics 101)](interactive-learning/interactive-3d-textbooks.md) | Two open-source Three.js textbooks (PEP physics/chemistry/geography; energy-stores 3D book) and two interactive sites (system design; beginner electronics); article's cautions on simulations and AI-made teaching pages | 2026-12-14 |
+
+## open-source-games
+
+Catalogues of open-source games, remakes and engine re-implementations.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [Open source games list (bobeff/open-source-games)](open-source-games/open-source-games-list.md) | Curated CC0 list by genre; engine re-implementations, decompilations, official source releases and original FOSS games | 2026-12-10 |
+
+## speech-and-voice
+
+Local speech AI: recognition, synthesis, voice cloning, speaker ID and diarization.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [VibeVoice (Microsoft)](speech-and-voice/vibevoice.md) | MIT speech model: 10-second voice cloning, four-speaker dialogue, 90-minute single runs, ~200 ms streaming; once pulled over deepfakes, back with watermarks; 8GB/16GB VRAM; single-article claims | 2026-12-14 |
+| [Haru-4B (Higurashi AI)](speech-and-voice/haru-4b.md) | Open 4B full-duplex spoken dialogue model on Qwen3.5-4B: three summed streams, 7.5Hz continuous latents, one-step MeanFlow head; 4000 万 hours of real speech, 160+ languages; ~65 ms on an M1 Max; PyTorch/MLX/vLLM-Omni | 2026-12-14 |
+| [mica-voice and a local Java voice lab](speech-and-voice/mica-voice-local-voice-lab.md) | Java SDK over sherpa-onnx; a week-long build of an offline family-video archiver: seven int8 CPU models (~846MB), video→speaker-labelled transcript pipeline, facade gaps and workarounds, honest accuracy limits | 2026-12-14 |

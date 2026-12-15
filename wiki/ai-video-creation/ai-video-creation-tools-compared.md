@@ -1,0 +1,81 @@
+# AI video creation tools compared
+
+> Sources: GitHub READMEs and repository metadata of the eighteen repos below, collected 2026-12-10; locraftapp LocAvatar README, collected 2026-12-12
+> Raw: [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [arcreel-readme](../../raw/ai-video-creation/arcreel-readme.md); [artcraft-readme](../../raw/ai-video-creation/artcraft-readme.md); [dramaclaw-readme](../../raw/ai-video-creation/dramaclaw-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [nomi-readme](../../raw/ai-video-creation/nomi-readme.md); [open-ai-canvas-readme](../../raw/ai-video-creation/open-ai-canvas-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md); [openmontage-readme](../../raw/ai-video-creation/openmontage-readme.md); [short-drama-factory-readme](../../raw/ai-video-creation/short-drama-factory-readme.md); [toonflow-app-readme](../../raw/ai-video-creation/toonflow-app-readme.md); [awesome-short-drama-skills-readme](../../raw/ai-video-creation/awesome-short-drama-skills-readme.md); [huobao-drama-readme](../../raw/ai-video-creation/huobao-drama-readme.md); [printfilm-readme](../../raw/ai-video-creation/printfilm-readme.md); [huashu-art-motion-readme](../../raw/ai-video-creation/huashu-art-motion-readme.md); [story-to-handdrawn-video-readme](../../raw/ai-video-creation/story-to-handdrawn-video-readme.md); [cs-board-readme](../../raw/ai-video-creation/cs-board-readme.md); [locavatar-readme](../../raw/ai-video-creation/locavatar-readme.md)
+> Updated: 2026-12-12
+
+## Overview
+
+Twelve open-source (or source-available) AI video tools were ingested together. They fall into four groups:
+1. **Agent-orchestrated pipelines.** Your coding agent (Claude Code, Codex…) is the director.
+2. **Self-hosted drama/short-video workbenches.** Mostly Chinese, aimed at 漫剧 and 短剧 production.
+3. **Desktop studios.** Local-first apps that drive models on your PC or your own accounts.
+4. **Engines and helpers:** an inference engine and a script-writing skill.
+
+Star counts are GitHub's as of collection.
+
+## Comparison
+
+| Tool | Group | Licence | Language | Stars | Agent integration | Local models |
+|---|---|---|---|---|---|---|
+| [OpenMontage](openmontage.md) | Agent pipeline | AGPL-3.0 | Python | 86864 | Agent *is* the orchestrator (CLAUDE.md, CODEX.md…) | Yes (WAN, Hunyuan, LTX, Piper) |
+| [ArtCraft](artcraft.md) | Desktop studio | MIT / Apache-2.0 | Rust | 43446 | — | No (hosted providers) |
+| [Toonflow](toonflow-app.md) | Workbench | MIT | TypeScript | 24156 | MCP and A2A | ComfyUI, local LLMs |
+| [ArcReel](arcreel.md) | Workbench | AGPL-3.0 | Python | 7494 | Built-in agent | — |
+| [DramaClaw](dramaclaw.md) | Workbench | Elastic-2.0 | Python | 6539 | Xia Director (Codex runtime); Agent Kit over MCP | ComfyUI via gateway |
+| [LocAvatar](locavatar.md) | Engine (real-time avatar) | Vidu S3 Community Model License (territory-restricted; not OSI) | C++/CUDA | 127 | — (Web demo; OpenAI-compatible LLMs) | Yes: VAD, ASR, TTS, Vidu S3 Avatar Mini, NanoVSR on one NVIDIA GPU |
+| [FreeVideo](freevideo.md) | Engine | Apache-2.0 (code) | Python | 6182 | Agents can drive it (v0.4.0) | Yes: H3 in 8 GB VRAM |
+| [Open AI Canvas (影策)](open-ai-canvas.md) | Workbench | MIT | TypeScript/Go | 2251 | Canvas Agent | — |
+| [AID Studio](aid-studio.md) | Workbench | MIT | Java | 2017 | Setup agent in OpenCode | — |
+| [Short-Drama Factory](short-drama-factory.md) | Script skill | MIT | Python | 790 | Is itself a `SKILL.md` | n/a |
+| [Nomi](nomi.md) | Desktop studio | AGPL-3.0 | TypeScript | 688 | Built-in agent; MCP (24 tools) | ComfyUI |
+| [IV Studio](iv-studio.md) | Desktop studio | MIT | JavaScript | 185 | Chat with your Claude Code/Codex/Hermes; MCP server | Yes: own ComfyUI |
+| [Openfield](openfield.md) | Desktop studio | MIT | Python | 5 | `openfield-mcp` (5 tools) | Own ComfyUI or Comfy Cloud |
+
+## Patterns
+
+- **Bring your own agent.** This is the same pattern as [AI game creation tools](../ai-game-creation/ai-game-creation-tools-compared.md):
+  - OpenMontage goes furthest, with no orchestrator code at all.
+  - IV Studio, Nomi, Openfield, Toonflow and DramaClaw expose MCP servers so Claude Code or Codex can drive them.
+  - Nomi and IV Studio stress reusing the user's existing agent subscription.
+- **Human gates on spending.** Almost every tool asks before paid generation:
+  - OpenMontage's budget caps
+  - Nomi's "Ask first"
+  - IV Studio's Allow cards
+  - Openfield's per-step price
+  - ArcReel's cost estimate
+- **[MiniMax H3](minimax-h3.md) is the shared backbone.** It is run locally (FreeVideo, IV Studio) or hosted. Its community licence excludes several regions.
+- **ComfyUI as the execution layer.** FreeVideo, IV Studio and Openfield are front ends or plugins for ComfyUI. Toonflow, Nomi and DramaClaw can route to it.
+- **Infinite canvas + 3D previs** is the standard shape of the Chinese drama workbenches (Toonflow, DramaClaw, AID Studio, 影策). Each pairs a node canvas with a novel-to-episode pipeline and a 3D blocking stage.
+- **Licence variety.** Licences differ a lot, so check before commercial use:
+  - permissive: MIT/Apache
+  - copyleft: AGPL, for ArcReel, Nomi (since 2026-08-01) and OpenMontage
+  - source-available: Elastic-2.0, for DramaClaw
+  - historical licence changes: Toonflow and Nomi
+
+## Second batch
+
+| Tool | Group | Licence | Stars | What it is |
+|---|---|---|---|---|
+| [Huobao Drama](huobao-drama.md) | Workbench | CC BY-NC-SA 4.0 (non-commercial) | 18346 | One-sentence-to-drama pipeline with four Mastra agents; Electron desktop |
+| [huashu-art-motion](huashu-art-motion.md) | Skill | MIT | 8552 | Art-style animations drawn in code by a coding agent |
+| [PRINTFILM](printfilm.md) | Workbench | MIT | 7077 | Comic-drama and marketing short-video platform (FastAPI, Docker) |
+| [Awesome Short Drama Skills](awesome-short-drama-skills.md) | Skill list | CC0-1.0 | 3283 | Curated short-drama skills with blind AI-judged evaluations |
+| [Story to Hand-drawn Video](story-to-handdrawn-video.md) | Skill + renderer | MIT | 2605 | Chinese story → hand-drawn diary-comic animation (Remotion) |
+| [CS Board](cs-board.md) | Local workbench | MIT | 819 | Whiteboard/infographic videos with local voice cloning (IndexTTS 2.5) |
+
+These add two patterns:
+- **Code-drawn animation.** huashu-art-motion and Story to Hand-drawn Video render with code (Remotion for the latter) instead of a video model.
+- **Non-commercial licences.** Huobao Drama is not open source for commercial use, despite its popularity.
+
+## Not ingested
+
+- **Nomi-comfy-seed:** no such repository was found on GitHub.
+- **calesthio/OpenMontage:** redirects to OpenMontageInc/OpenMontage and is covered by that article.
+
+## See Also
+
+- [MiniMax H3](minimax-h3.md)
+- [Free repos for a code-built film studio](free-repos-film-studio-list.md)
+- [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
+- [OpenGame](../ai-game-creation/opengame.md)

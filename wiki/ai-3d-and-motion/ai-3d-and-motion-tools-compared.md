@@ -1,0 +1,49 @@
+# AI 3D and motion tools compared
+
+> Sources: GitHub READMEs and repository metadata of the eight repos below, collected 2026-12-10; 智猩猩AI on 3AGameFactory-Motion, 2026-12-05; JDhruv14 line-art-animation README and skill, collected 2026-12-12; wrong-nebula sculta README, collected 2026-12-13; IoT物联网技术 on teardown, 2026-11-28; Any技术 on 3D Model Anything, 2026-11-17; embodied智能的最后一块拼图 on LiteReality-Agent, 2026-11-15
+> Raw: [blender-skills-readme](../../raw/ai-3d-and-motion/blender-skills-readme.md); [motion2mixamorig-readme](../../raw/ai-3d-and-motion/motion2mixamorig-readme.md); [image-blaster-readme](../../raw/ai-3d-and-motion/image-blaster-readme.md); [kimodo-readme](../../raw/ai-3d-and-motion/kimodo-readme.md); [img2threejs-readme](../../raw/ai-3d-and-motion/img2threejs-readme.md); [image-to-3dlab-readme](../../raw/ai-3d-and-motion/image-to-3dlab-readme.md); [motionbricks-readme](../../raw/ai-3d-and-motion/motionbricks-readme.md); [scail-2-readme](../../raw/ai-3d-and-motion/scail-2-readme.md); [2026-12-05-3agamefactory-motion-agentic-rigging-and-motion](../../raw/ai-3d-and-motion/2026-12-05-3agamefactory-motion-agentic-rigging-and-motion.md); [line-art-animation-readme](../../raw/ai-3d-and-motion/line-art-animation-readme.md); [sculta-readme](../../raw/ai-3d-and-motion/sculta-readme.md); [2026-11-28-teardown-threejs-3d-teardown-simulator-skill](../../raw/ai-3d-and-motion/2026-11-28-teardown-threejs-3d-teardown-simulator-skill.md); [2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs](../../raw/ai-3d-and-motion/2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs.md); [2026-11-15-litereality-agent-room-scan-to-interactive-simulation](../../raw/ai-3d-and-motion/2026-11-15-litereality-agent-room-scan-to-interactive-simulation.md)
+> Updated: 2026-12-14
+
+## Overview
+
+These tools make 3D assets and character motion, mostly to feed games and video. They split into four groups:
+- **Agent skills or workflows** that drive other tools: Blender Skills, image-blaster, img2threejs, teardown (interactive machine teardown simulators), 3D Model Anything (iPhone LiDAR room scan → Three.js scene, with its own capture app), and line-art-animation (2D SVG line art rather than 3D).
+- **Local apps or pipelines:** AssetFurnace, Motion2MixamoRig.
+- **Engines for agents:** Sculta, a small Rust modeling engine that replaces headless Blender scripting.
+- **Research models and systems:** Kimodo, MotionBricks, SCAIL-2, and LiteReality-Agent (RGB-D room scan → editable, MuJoCo-ready scene).
+
+A ninth entry, 3AGameFactory-Motion, comes from a WeChat article rather than a README, so it has no star count here.
+
+## Comparison
+
+| Tool | Does | Form | Runs on | Licence | Stars |
+|---|---|---|---|---|---|
+| [img2threejs](img2threejs.md) | image → procedural Three.js or textured GLB | agent workflow | host agent (+ paid Tripo for textured) | Apache-2.0 | 22971 |
+| [image-blaster](image-blaster.md) | image → splat world + meshes + SFX | Claude Code skills | World Labs + FAL APIs | MIT | 13075 |
+| [Blender Skills](blender-skills.md) | Blender modeling to engine export | skill pack via Blender MCP | local Blender | MIT | 6668 |
+| [Kimodo](kimodo.md) | text/constraint → human or robot motion | diffusion model + demo | NVIDIA GPU | Apache-2.0 code; NVIDIA model licences | 4583 |
+| [Motion2MixamoRig](motion2mixamorig.md) | video → Mixamo character motion | CLI + Blender extension | local | Apache-2.0 | 2279 |
+| [MotionBricks](motionbricks.md) | real-time pose in-betweening | model + runtime | NVIDIA GPU (TensorRT) | Apache 2.0 code; NVIDIA model licences | 1873 |
+| [AssetFurnace](assetfurnace.md) | sentence/picture → rigged, animated GLB | local web studio | Apple Silicon or NVIDIA | Apache-2.0 | 1411 |
+| [3AGameFactory-Motion](3agamefactory-motion.md) | sentence → rigging + controlled motion for any body type | agentic framework (LLM + kinematic executor) | host LLM | not stated in source | — |
+| [line-art-animation](line-art-animation.md) | brief or reference clip → animated 2D line-art SVG component, optional video | Claude skill/plugin + TypeScript library + MCP | local (Node, browser; Chrome + FFmpeg for video) | MIT | not collected |
+| [Sculta](sculta.md) | Sculta-Pipe script → watertight mesh, renders, GLB/STEP/3MF | CLI + WASM + MCP server (pure Rust) | anywhere, no GPU (~1.7 MB native, ~0.8 MB WASM) | GPL-3.0-or-later | not collected |
+| [teardown](teardown.md) | sentence → interactive 3D machine teardown simulator (single offline HTML), optional 60fps MP4 | agent skill + runtime toolkit | browser (three.js); Node.js, Playwright, FFmpeg, Python to build | MIT | not collected |
+| [3D Model Anything](3d-model-anything.md) | LiDAR iPhone room scan → editable Three.js scene, checked against posed photos | iPhone capture app + agent skill + Three.js viewer | iPhone/iPad with LiDAR (iOS 17+); host agent; Node.js 22.12+ viewer | MIT code and skill; separate ASSETS-LICENSE for demo assets | 2,621 (per article) |
+| [LiteReality-Agent](litereality-agent.md) | RGB-D room scan → editable `Room.py` scene with articulated objects, exported to MuJoCo | research agentic system (paper) | host coding agent + TRELLIS.2; scan from LiteReality Scan | not stated in source | — |
+| [SCAIL-2](scail-2.md) | character animation/replacement in video | video model | GPU; ComfyUI | Apache-2.0 | 1353 |
+
+## Patterns
+
+- **Model weights carry separate licences.** NVIDIA's model licences differ from their code licences, and AssetFurnace records the licence of every asset it produces.
+- **Two shared bodies.** Kimodo and MotionBricks both target the SOMA body and the Unitree G1 robot.
+- **LLM-written motion programs versus motion models.** 3AGameFactory-Motion reports that an LLM writing a motion program beats both a dedicated motion model and video recovery on numeric control. It scored 47.03 against 7.36 and 11.00. Kimodo and MotionBricks belong to the dedicated-model route.
+- **Blender as backend, or a replacement for it.** Blender Skills drives a live Blender through MCP. Sculta replaces headless Blender `bpy` scripts with its own declarative language. Its README reports 3.49× fewer completion tokens and a higher pass rate than `bpy`.
+- **Code-built 3D without a modeller.** img2threejs (procedural path), Sculta and teardown all build geometry from code rather than generative meshes. teardown aims at teaching demos and says it is not CAD, whereas Sculta exports STEP.
+- **Capture real spaces instead of generating them.** 3D Model Anything starts from LiDAR scans and posed photos of a real room. Its agent compares renders with the original photos from the same camera poses, unlike img2threejs, which works from a single reference image. LiteReality-Agent, a Cambridge research system, runs the same loop on RGB-D scans and adds layout repair, collision and support checks and MuJoCo export. On its 10 scenes it beat GPT-6 and Fable 5.1 coding agents given the same scan.
+- **Feeding game pipelines.** Godogen, Three.js Game Skills and Universal Modder all generate 3D through similar services: Tripo, FAL and Blender.
+
+## See Also
+
+- [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
+- [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md)

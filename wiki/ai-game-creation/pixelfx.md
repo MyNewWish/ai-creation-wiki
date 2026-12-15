@@ -1,0 +1,25 @@
+# pixelfx
+
+> Sources: patch-gg, pixelfx GitHub README and repository metadata, collected 2026-12-10
+> Raw: [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md)
+> Updated: 2026-12-10
+
+## Overview
+
+pixelfx (patch-gg/pixelfx, MIT, JavaScript) is a library of **244 pixel-art effects and animations**, each a small piece of code. As of collection: 12188 stars; created 2026-10-30. It also ships a Claude Code skill for making new effects "the way a picky pixel artist would: draft, render, look, refine".
+
+## What's in it
+
+- **Categories:** fire, explosions, water, ice, lightning, sci-fi, melee, impacts, projectiles, spawn & death, arcane, holy, shadow, status, nature, weather, UI, pickups, transitions and critters, plus twelve chained "moves".
+- **Acting.** Effects involving a character are acted out: wind-up, release, impact, recovery.
+- **Files.** Each effect is a file at `src/fx/<category>/<name>.js`.
+- **Usage:**
+  - Import directly into a browser game (canvas, Phaser, PixiJS, Kaplay, three.js), with no dependencies.
+  - Play, recolor and mirror effects in the gallery.
+  - Export sprite sheets for any engine.
+- **Credits.** The method follows Hugo Duprez's "How to make (good) pixel art effects with Claude" (code is clay, trust your eyes, feed your references), and some effects adapt his Sprite Fusion code.
+- **Patch.** Also available as a block on Patch for starting a browser game.
+
+## See Also
+
+- [AI game creation tools compared](ai-game-creation-tools-compared.md)

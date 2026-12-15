@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {},
+  "permissions": {
+    "allow": [
+      "Bash(bash scripts/fetch-wechat.sh *)"
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+# Wiki Log
+
+## [2026-12-10] ingest | Cocos Engine (Cocos Creator runtime)
+- Disposition: New
+- Raw: raw/game-engines/cocos-engine-readme.md
+
+## [2026-12-10] ingest | CreatorHub (multi-platform content workbench)
+- Disposition: New
+- Raw: raw/content-tools/creatorhub-readme.md
+
+## [2026-12-10] ingest | Game-Anything (HKUDS)
+- Disposition: New
+- Raw: raw/ai-game-creation/game-anything-readme.md
+
+## [2026-12-10] ingest | Open source games list (bobeff/open-source-games)
+- Disposition: New
+- Raw: raw/open-source-games/open-source-games-list-readme.md
+
+## [2026-12-10] ingest | OhMyGame (WhiteTowerAI)
+- Disposition: New
+- Raw: raw/ai-game-creation/ohmygame-readme.md
+
+## [2026-12-10] ingest | OpenGame (nexu-io)
+- Disposition: New; Update
+- Raw: raw/ai-game-creation/opengame-readme.md
+- Updated: Cocos Engine (Cocos Creator runtime)
+- Updated: AI game creation tools compared (new cross-source article)
+
+## [2026-12-10] ingest | AID Studio
+- Disposition: New
+- Raw: raw/ai-video-creation/aid-studio-readme.md
+
+## [2026-12-10] ingest | ArcReel
+- Disposition: New
+- Raw: raw/ai-video-creation/arcreel-readme.md
+
+## [2026-12-10] ingest | ArtCraft
+- Disposition: New
+- Raw: raw/ai-video-creation/artcraft-readme.md
+
+## [2026-12-10] ingest | DramaClaw
+- Disposition: New
+- Raw: raw/ai-video-creation/dramaclaw-readme.md
+
+## [2026-12-10] ingest | FreeVideo
+- Disposition: New
+- Raw: raw/ai-video-creation/freevideo-readme.md
+
+## [2026-12-10] ingest | IV Studio
+- Disposition: New
+- Raw: raw/ai-video-creation/iv-studio-readme.md
+
+## [2026-12-10] ingest | Nomi
+- Disposition: New
+- Raw: raw/ai-video-creation/nomi-readme.md
+
+## [2026-12-10] ingest | Open AI Canvas (影策)
+- Disposition: New
+- Raw: raw/ai-video-creation/open-ai-canvas-readme.md
+
+## [2026-12-10] ingest | Openfield
+- Disposition: New
+- Raw: raw/ai-video-creation/openfield-readme.md
+
+## [2026-12-10] ingest | OpenMontage
+- Disposition: New
+- Raw: raw/ai-video-creation/openmontage-readme.md
+- Updated: OpenGame (nexu-io)
+
+## [2026-12-10] ingest | Short-Drama Factory
+- Disposition: New
+- Raw: raw/ai-video-creation/short-drama-factory-readme.md
+
+## [2026-12-10] ingest | Toonflow
+- Disposition: New
+- Raw: raw/ai-video-creation/toonflow-app-readme.md
+- Updated: AI game creation tools compared
+- Updated: AI video creation tools compared (new cross-source article)
+- Updated: MiniMax H3 (video model) (new cross-source article)
+
+## [2026-12-10] ingest | Claude Code Game Studios
+- Disposition: New
+- Raw: raw/ai-game-creation/claude-code-game-studios-readme.md
+
+## [2026-12-10] ingest | Awesome GameDev Agent Skills
+- Disposition: New
+- Raw: raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md
+
+## [2026-12-10] ingest | Godogen
+- Disposition: New
+- Raw: raw/ai-game-creation/godogen-readme.md
+
+## [2026-12-10] ingest | Three.js Game Skills
+- Disposition: New
+- Raw: raw/ai-game-creation/threejs-game-skills-readme.md
+
+## [2026-12-10] ingest | DSH Game Studio
+- Disposition: New
+- Raw: raw/ai-game-creation/dsh-game-studio-readme.md
+
+## [2026-12-10] ingest | Godot AI
+- Disposition: New
+- Raw: raw/ai-game-creation/godot-ai-readme.md
+
+## [2026-12-10] ingest | Unreal Engine Skills for Claude Code (Epic Games)
+- Disposition: New
+- Raw: raw/ai-game-creation/unreal-engine-skills-for-claude-code-readme.md
+
+## [2026-12-10] ingest | pixelfx
+- Disposition: New
+- Raw: raw/ai-game-creation/pixelfx-readme.md
+
+## [2026-12-10] ingest | Universal Modder
+- Disposition: New
+- Raw: raw/ai-game-creation/universal-modder-readme.md
+
+## [2026-12-10] ingest | Blender Skills
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/blender-skills-readme.md
+
+## [2026-12-10] ingest | Motion2MixamoRig
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/motion2mixamorig-readme.md
+
+## [2026-12-10] ingest | image-blaster
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/image-blaster-readme.md
+
+## [2026-12-10] ingest | Kimodo (NVIDIA)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/kimodo-readme.md
+
+## [2026-12-10] ingest | img2threejs
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/img2threejs-readme.md
+
+## [2026-12-10] ingest | AssetFurnace (image-to-3dlab)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/image-to-3dlab-readme.md
+
+## [2026-12-10] ingest | MotionBricks (NVIDIA)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/motionbricks-readme.md
+
+## [2026-12-10] ingest | SCAIL-2
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/scail-2-readme.md
+
+## [2026-12-10] ingest | Awesome Short Drama Skills
+- Disposition: New
+- Raw: raw/ai-video-creation/awesome-short-drama-skills-readme.md
+
+## [2026-12-10] ingest | Huobao Drama (火宝短剧)
+- Disposition: New
+- Raw: raw/ai-video-creation/huobao-drama-readme.md
+
+## [2026-12-10] ingest | PRINTFILM
+- Disposition: New
+- Raw: raw/ai-video-creation/printfilm-readme.md
+
+## [2026-12-10] ingest | huashu-art-motion
+- Disposition: New
+- Raw: raw/ai-video-creation/huashu-art-motion-readme.md
+
+## [2026-12-10] ingest | Story to Hand-drawn Video
+- Disposition: New
+- Raw: raw/ai-video-creation/story-to-handdrawn-video-readme.md
+
+## [2026-12-10] ingest | CS Board (白板声画工坊)
+- Disposition: New
+- Raw: raw/ai-video-creation/cs-board-readme.md
+- Updated: AI game creation tools compared
+- Updated: AI video creation tools compared
+- Updated: AI 3D and motion tools compared (new cross-source article)
+
+## [2026-12-10] ingest | T3 Code
+- Disposition: New
+- Raw: raw/ai-coding-agents/t3code-readme.md
+
+## [2026-12-11] ingest | AI game creation tools compared
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md
+- Updated: OhMyGame (WhiteTowerAI)
+- Updated: OpenGame (nexu-io)
+- Updated: Claude Code Game Studios
+
+## [2026-12-11] ingest | 3AGameFactory-Motion (OpenDCAI)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-05-3agamefactory-motion-agentic-rigging-and-motion.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-11] ingest | AnfoGame (longjiahui/ai-godot)
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md
+- Raw: raw/ai-3d-and-motion/2026-11-15-litereality-agent-room-scan-to-interactive-simulation.md
+- Raw: raw/ai-3d-and-motion/2026-11-17-img2threejs-image-to-threejs-code-21k-star.md
+- Raw: raw/ai-3d-and-motion/2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs.md
+- Raw: raw/ai-3d-and-motion/2026-11-28-teardown-threejs-3d-teardown-simulator-skill.md
+- Raw: raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md
+- Raw: raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md
+- Raw: raw/ai-game-creation/2026-11-22-79-gamedev-skills-12-engines.md
+- Raw: raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md
+- Raw: raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md
+- Raw: raw/ai-video-creation/2026-11-24-seaart-open-source-models-65m-users.md
+- Raw: raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md
+- Raw: raw/ai-video-creation/2026-12-13-cpp-3d-styles-630-3d-animation-styles.md
+- Raw: raw/interactive-learning/2026-11-23-3d-visualization-ai-vibe-coding-interactive-textbooks.md
+- Raw: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
+- Raw: raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md
+- Raw: raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md
+- Updated: Godot AI
+- Updated: AI game creation tools compared
+
+## [2026-12-12] ingest | line-art-animation (JDhruv14)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/line-art-animation-readme.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-12] ingest | LocAvatar (locraftapp)
+- Disposition: New; Disputed
+- Raw: raw/ai-video-creation/locavatar-readme.md
+- Raw: raw/ai-video-creation/locavatar-social-post.md
+- Updated: AI video creation tools compared
+
+## [2026-12-13] ingest | Sculta (wrong-nebula)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/sculta-readme.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-13] ingest | 13 free repos for a code-built film studio (张林不跟风 list)
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md
+
+## [2026-12-13] ingest | no material: raw/ai-game-creation/2026-11-22-79-gamedev-skills-12-engines.md
+- Disposition: No material
+
+## [2026-12-14] ingest | teardown (elvarofficial)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-28-teardown-threejs-3d-teardown-simulator-skill.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-14] ingest | Awesome GameDev Agent Skills
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md
+
+## [2026-12-14] ingest | Interactive 3D textbooks and learning sites (Livebook, Every Joule, Designed to Scale, Electronics 101)
+- Disposition: New
+- Raw: raw/interactive-learning/2026-11-23-3d-visualization-ai-vibe-coding-interactive-textbooks.md
+
+## [2026-12-14] ingest | cpp-3d-styles
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-13-cpp-3d-styles-630-3d-animation-styles.md
+
+## [2026-12-14] ingest | mica-voice and a local Java voice lab
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md
+
+## [2026-12-14] ingest | Sculta (wrong-nebula)
+- Disposition: Update; Disputed
+- Raw: raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md
+
+## [2026-12-14] ingest | SeaArt (海艺互娱)
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-24-seaart-open-source-models-65m-users.md
+
+## [2026-12-14] ingest | 3D Model Anything (Wes Bos)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-14] ingest | img2threejs
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-11-17-img2threejs-image-to-threejs-code-21k-star.md
+
+## [2026-12-14] ingest | VibeVoice (Microsoft)
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md
+
+## [2026-12-14] ingest | LiteReality-Agent (Cambridge)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-15-litereality-agent-room-scan-to-interactive-simulation.md
+- Updated: AI 3D and motion tools compared
+- Updated: 3D Model Anything (Wes Bos)
+
+## [2026-12-14] ingest | Sculta (wrong-nebula)
+- Disposition: Update; Disputed
+- Raw: raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md
+
+## [2026-12-14] ingest | Haru-4B (Higurashi AI)
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
+
+## [2026-12-14] ingest | Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md
+
+## [2026-12-14] maintenance | Trim WeChat articles to excerpts
+- Disposition: Raw trimmed for copyright before open-sourcing; full text replaced by paraphrased facts and short quotes. Wiki articles unchanged (all cited facts kept).
+- Raw: raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md
+- Raw: raw/ai-3d-and-motion/2026-12-05-3agamefactory-motion-agentic-rigging-and-motion.md
+- Raw: raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md
+- Raw: raw/ai-3d-and-motion/2026-11-15-litereality-agent-room-scan-to-interactive-simulation.md
+- Raw: raw/ai-3d-and-motion/2026-11-17-img2threejs-image-to-threejs-code-21k-star.md
+- Raw: raw/ai-3d-and-motion/2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs.md
+- Raw: raw/ai-3d-and-motion/2026-11-28-teardown-threejs-3d-teardown-simulator-skill.md
+- Raw: raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md
+- Raw: raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md
+- Raw: raw/ai-game-creation/2026-11-22-79-gamedev-skills-12-engines.md
+- Raw: raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md
+- Raw: raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md
+- Raw: raw/ai-video-creation/2026-11-24-seaart-open-source-models-65m-users.md
+- Raw: raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md
+- Raw: raw/ai-video-creation/2026-12-13-cpp-3d-styles-630-3d-animation-styles.md
+- Raw: raw/interactive-learning/2026-11-23-3d-visualization-ai-vibe-coding-interactive-textbooks.md
+- Raw: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
+- Raw: raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md
+- Raw: raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md
