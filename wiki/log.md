@@ -315,3 +315,7 @@
 - Raw: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
 - Raw: raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md
 - Raw: raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md
+
+## [2026-12-15] ingest | Papermorph (DozenTwelve)
+- Disposition: New
+- Raw: raw/interactive-learning/2026-11-19-papermorph-book-to-animated-lesson-pages-and-video.md

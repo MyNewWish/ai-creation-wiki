@@ -105,6 +105,7 @@ Interactive, often 3D, browser-based teaching materials and the tools to build t
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Interactive 3D textbooks and learning sites (Livebook, Every Joule, Designed to Scale, Electronics 101)](interactive-learning/interactive-3d-textbooks.md) | Two open-source Three.js textbooks (PEP physics/chemistry/geography; energy-stores 3D book) and two interactive sites (system design; beginner electronics); article's cautions on simulations and AI-made teaching pages | 2026-12-14 |
+| [Papermorph (DozenTwelve)](interactive-learning/papermorph.md) | MIT Claude Code/OpenCode skill: book PDF or story to static narrated, animated web lessons with graded quizzes, puppet picture books, documentaries/shorts or playable pages; narration-driven timing (`timings.js`), self-check scripts, 1080p MP4/SCORM export; ~US$10–18 per illustrated chapter (README, per one article) | 2026-12-15 |
 
 ## open-source-games
 
