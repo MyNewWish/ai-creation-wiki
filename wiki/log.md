@@ -324,3 +324,7 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md
 - Updated: AI game creation tools compared
+
+## [2026-12-16] ingest | Claude Code Game Studios
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md
