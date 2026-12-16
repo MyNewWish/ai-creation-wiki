@@ -53,6 +53,7 @@ A beginner electronics site:
 
 ## See Also
 
+- [Papermorph (DozenTwelve)](papermorph.md): agent skill that turns a textbook PDF into narrated, animated, self-quizzing web lessons
 - [teardown (elvarofficial)](../ai-3d-and-motion/teardown.md): agent-built interactive 3D machine simulators for teaching
 - [Game-Anything (HKUDS)](../ai-game-creation/game-anything.md): learning topics turned into browser games
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)

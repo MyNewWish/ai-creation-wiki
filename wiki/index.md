@@ -36,7 +36,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding | 2026-12-11 |
+| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route | 2026-12-15 |
 | [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
 | [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |
 | [Claude Code Game Studios](ai-game-creation/claude-code-game-studios.md) | Clone-and-go Claude Code template: `/prototype` brief → checked browser game → grow; studio mode with 49 agents, 75 skills | 2026-12-11 |
@@ -47,6 +47,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [OhMyGame (WhiteTowerAI)](ai-game-creation/ohmygame.md) | Desktop "one-person game studio": agent builds and playtests, multimodal asset canvas, plugins, BYO agent/key, MCP | 2026-12-11 |
 | [OpenGame (nexu-io)](ai-game-creation/opengame.md) | Skill + MCP game agent: 25 remixable templates, automated QA/trailers, publish to mini-game platforms and playable-ad networks | 2026-12-11 |
 | [pixelfx](ai-game-creation/pixelfx.md) | 244 code-only pixel-art effects for browser games and sprite sheets, plus an effect-making skill | 2026-12-10 |
+| [Sac's Little Prince AI 3D game workflow](ai-game-creation/sac-little-prince-ai-3d-game-workflow.md) | Case study + guide (Mycelium Protocol): PRD → image refs → Tripo H3.1/P2.0 → Blender/Auto-Rig Pro/Mixamo → coding agents in Unity via official Unity CLI/Pipeline/MCP; asset contracts, review cameras, interaction contract; original source not yet released | 2026-12-15 |
 | [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
 | [Universal Modder](ai-game-creation/universal-modder.md) | Skills + fal MCP + `um` CLI so an agent can mod PC games you own | 2026-12-10 |
 | [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
@@ -105,6 +106,7 @@ Interactive, often 3D, browser-based teaching materials and the tools to build t
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Interactive 3D textbooks and learning sites (Livebook, Every Joule, Designed to Scale, Electronics 101)](interactive-learning/interactive-3d-textbooks.md) | Two open-source Three.js textbooks (PEP physics/chemistry/geography; energy-stores 3D book) and two interactive sites (system design; beginner electronics); article's cautions on simulations and AI-made teaching pages | 2026-12-14 |
+| [Papermorph (DozenTwelve)](interactive-learning/papermorph.md) | MIT Claude Code/OpenCode skill: book PDF or story to static narrated, animated web lessons with graded quizzes, puppet picture books, documentaries/shorts or playable pages; narration-driven timing (`timings.js`), self-check scripts, 1080p MP4/SCORM export; ~US$10–18 per illustrated chapter (README, per one article) | 2026-12-15 |
 
 ## open-source-games
 

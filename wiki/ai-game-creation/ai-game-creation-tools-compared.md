@@ -1,8 +1,8 @@
 # AI game creation tools compared
 
 > Sources: GitHub READMEs and repository metadata of Game-Anything, OhMyGame, OpenGame and nine agent game-dev skill/bridge repos, all collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; AI愚人众 (WeChat), AnfoGame, 2026-12-11
-> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md); [ohmygame-readme](../../raw/ai-game-creation/ohmygame-readme.md); [opengame-readme](../../raw/ai-game-creation/opengame-readme.md); [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [threejs-game-skills-readme](../../raw/ai-game-creation/threejs-game-skills-readme.md); [dsh-game-studio-readme](../../raw/ai-game-creation/dsh-game-studio-readme.md); [godot-ai-readme](../../raw/ai-game-creation/godot-ai-readme.md); [unreal-engine-skills-for-claude-code-readme](../../raw/ai-game-creation/unreal-engine-skills-for-claude-code-readme.md); [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md); [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [ai-yuren-anfogame](../../raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md)
-> Updated: 2026-12-11
+> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md); [ohmygame-readme](../../raw/ai-game-creation/ohmygame-readme.md); [opengame-readme](../../raw/ai-game-creation/opengame-readme.md); [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [threejs-game-skills-readme](../../raw/ai-game-creation/threejs-game-skills-readme.md); [dsh-game-studio-readme](../../raw/ai-game-creation/dsh-game-studio-readme.md); [godot-ai-readme](../../raw/ai-game-creation/godot-ai-readme.md); [unreal-engine-skills-for-claude-code-readme](../../raw/ai-game-creation/unreal-engine-skills-for-claude-code-readme.md); [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md); [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [ai-yuren-anfogame](../../raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md); [2026-10-19-sac-little-prince-ai-3d-game-production-guide](../../raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md)
+> Updated: 2026-12-15
 
 ## Overview
 
@@ -78,12 +78,15 @@ Recurring traits:
 
 3D assets and character motion for these pipelines are covered in [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md).
 
+The traditional-engine route works without any of these studios. In [Sac's Little Prince workflow](sac-little-prince-ai-3d-game-workflow.md), Tripo generates the assets, Blender, Auto-Rig Pro and Mixamo handle rigging and motion, and coding agents assemble the game in Unity. Agents drive Unity through its official Unity CLI and Pipeline package, which has an optional MCP mode. The old MCP server embedded in `com.unity.ai.assistant` is deprecated.
+
 ## See Also
 
 - [Game-Anything](game-anything.md)
 - [OhMyGame](ohmygame.md)
 - [OpenGame](opengame.md)
 - [AnfoGame](anfogame.md)
+- [Sac's Little Prince AI 3D game workflow](sac-little-prince-ai-3d-game-workflow.md)
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md), the same bring-your-own-agent/MCP pattern applied to video

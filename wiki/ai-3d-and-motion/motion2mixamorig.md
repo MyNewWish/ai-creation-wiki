@@ -24,3 +24,4 @@ Motion2MixamoRig (MaxLiu22/Motion2MixamoRig, Apache-2.0, Python) transfers the m
 
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [SCAIL-2](scail-2.md)
+- [Sac's Little Prince AI 3D game workflow](../ai-game-creation/sac-little-prince-ai-3d-game-workflow.md), a Blender/Auto-Rig Pro/Mixamo → Unity pipeline

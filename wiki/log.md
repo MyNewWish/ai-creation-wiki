@@ -315,3 +315,12 @@
 - Raw: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
 - Raw: raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md
 - Raw: raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md
+
+## [2026-12-15] ingest | Papermorph (DozenTwelve)
+- Disposition: New
+- Raw: raw/interactive-learning/2026-11-19-papermorph-book-to-animated-lesson-pages-and-video.md
+
+## [2026-12-15] ingest | Sac's Little Prince: AI-assisted 3D game workflow (Tripo → Blender → Unity)
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md
+- Updated: AI game creation tools compared
