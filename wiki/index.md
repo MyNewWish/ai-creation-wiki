@@ -53,6 +53,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
 | [Universal Modder](ai-game-creation/universal-modder.md) | Skills + fal MCP + `um` CLI so an agent can mod PC games you own | 2026-12-10 |
 | [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
+| [Viral AI-made web games (late 2026)](ai-game-creation/viral-ai-made-web-games-2026.md) | Six instant-play browser hits from a WeChat roundup: Aftershock, Saltline (one Fable 5.2 prompt, 8 hours, 1.4MB HTML), Swingverse, 1 in 8 billion (Claude, 4 hours), Streamer Brawl, hand-made Baper Rasta; traction figures unverified | 2026-12-17 |
 
 ## ai-video-creation
 
