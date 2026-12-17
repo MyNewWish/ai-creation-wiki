@@ -103,6 +103,7 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Century Games (点点互动): mass-testing casual games](game-design-cases/century-games-casual-horse-racing.md) | 18+ overseas tests in 2026 incl. 7 Sort/Screw/Jam; took 3 of the 11 Merge-2 games (of 661) passing US$1M; SLG playbook (patience, reused UA, 10-year view), parallel theme/art horse racing, hard stop-losses; estimated hit rate 3%–5% per greenlit project | 2026-12-17 |
 | [Defilade (RBGames)](game-design-cases/defilade.md) | Solo modern-war base-building RTS: #1 Steam top seller by revenue on its 2026年12月15日 launch, 16,195 peak CCU, 84% positive, 20万 wishlists; keeps base building but hands micro to autonomous soldiers; AI only for peripheral assets (disputed by players); readability and scope risks | 2026-12-17 |
 | [Dirt Town (Skyturns)](game-design-cases/dirt-town.md) | Solo Swedish dev's earthmoving sandbox: 22.3万 copies, 360万美元 in about ten days (VGI estimate), 27079 peak CCU; deep soil and water simulation, felt road-building, demo first, editor and Workshop for retention | 2026-12-17 |
 | [Retention design for AI-made casual games](game-design-cases/retention-design-for-ai-made-games.md) | KKLeoAI essay: AI solved development, not design; lessons from 羊了个羊 (daily challenge, social failure), Gossip Harbor (meta game, LiveOps) and Royal Match (polish, ~100 levels per two weeks, 61.5% paid UA); four-layer retention pyramid; solo-dev LiveOps stack | 2026-12-17 |

@@ -84,3 +84,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Kidult Games' six-agent Unity workflow](../ai-game-creation/kidult-games-six-agent-unity-workflow.md), which also keeps "is it fun" for the human
 - [Claude Code Game Studios](../ai-game-creation/claude-code-game-studios.md), whose agent roster includes live-ops, economy and analytics roles
 - [Unity Spark](../ai-game-creation/unity-spark.md), with an A/B test idea for validating a reward rule before scaling content
+- [Century Games' casual horse racing](century-games-casual-horse-racing.md), how a big publisher funds the failures
