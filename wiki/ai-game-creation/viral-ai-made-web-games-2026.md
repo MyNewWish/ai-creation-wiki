@@ -43,3 +43,4 @@ What each game is:
 - [Open-source games list](../open-source-games/open-source-games-list.md)
 - [img2threejs](../ai-3d-and-motion/img2threejs.md), assets as code for Three.js
 - [Dirt Town](../game-design-cases/dirt-town.md), a hand-built solo hit carried by simulation depth
+- [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), why launch spikes fade

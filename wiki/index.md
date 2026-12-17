@@ -103,6 +103,7 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Dirt Town (Skyturns)](game-design-cases/dirt-town.md) | Solo Swedish dev's earthmoving sandbox: 22.3万 copies, 360万美元 in about ten days (VGI estimate), 27079 peak CCU; deep soil and water simulation, felt road-building, demo first, editor and Workshop for retention | 2026-12-17 |
+| [Retention design for AI-made casual games](game-design-cases/retention-design-for-ai-made-games.md) | KKLeoAI essay: AI solved development, not design; lessons from 羊了个羊 (daily challenge, social failure), Gossip Harbor (meta game, LiveOps) and Royal Match (polish, ~100 levels per two weeks, 61.5% paid UA); four-layer retention pyramid; solo-dev LiveOps stack | 2026-12-17 |
 
 ## game-engines
 

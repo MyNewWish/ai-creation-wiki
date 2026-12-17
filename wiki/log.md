@@ -359,3 +359,7 @@
 - Disposition: New
 - Raw: raw/ai-video-creation/video-canvas-readme.md
 - Updated: AI video creation tools compared
+
+## [2026-12-17] ingest | Retention design for AI-made casual games
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md

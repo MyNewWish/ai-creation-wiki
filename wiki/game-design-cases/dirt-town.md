@@ -49,3 +49,4 @@ A Steam reviewer with nearly 47 hours said motivation faded once the equipment g
 
 - [Viral AI-made web games](../ai-game-creation/viral-ai-made-web-games-2026.md), which ends on a hand-made hit as well
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
+- [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
