@@ -47,3 +47,4 @@ It suits teaching and demonstration rather than engineering.
 - [Sculta (wrong-nebula)](sculta.md)
 - [Three.js Game Skills](../ai-game-creation/threejs-game-skills.md)
 - [Interactive 3D textbooks and learning sites](../interactive-learning/interactive-3d-textbooks.md)
+- [Papercraft](papercraft.md), another MIT three.js agent skill, for pop-up paper worlds

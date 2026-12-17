@@ -380,3 +380,24 @@
 ## [2026-12-17] ingest | VoiceStudio (debpalash/VoiceStudio)
 - Disposition: New
 - Raw: raw/speech-and-voice/voicestudio-readme.md
+
+## [2026-12-17] ingest | Roblox Build: one prompt, one game, a million a day
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-16-roblox-build-one-million-games-a-day.md
+- Updated: AI game creation tools compared
+
+## [2026-12-17] ingest | OpenTV / OpenDesign TV (nexu-io/opentv)
+- Disposition: New; Disputed
+- Raw: raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md
+- Raw: raw/ai-video-creation/opentv-readme.md
+- Updated: AI video creation tools compared
+
+## [2026-12-17] ingest | Water Sort Puzzle (Evgeny-/water-sort)
+- Disposition: New
+- Raw: raw/open-source-games/water-sort-readme.md
+
+## [2026-12-17] ingest | Papercraft: agent skill for pop-up paper worlds (xikhar/papercraft)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-04-papercraft-skill-3d-paper-game-worlds.md
+- Raw: raw/ai-3d-and-motion/papercraft-readme.md
+- Updated: AI 3D and motion tools compared

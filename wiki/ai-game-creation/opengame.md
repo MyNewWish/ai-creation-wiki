@@ -94,3 +94,4 @@ Every asset layer has a zero-key fallback: procedural sprites, Web Audio synthes
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [OpenMontage](../ai-video-creation/openmontage.md), which also builds on HyperFrames for video composition
 - [3AGameFactory-Motion](../ai-3d-and-motion/3agamefactory-motion.md), OpenDCAI's agentic rigging and motion framework from the GameFactory-3A repo
+- [OpenTV](../ai-video-creation/opentv.md), the same team's AI film workbench

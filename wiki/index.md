@@ -8,7 +8,7 @@ AI tools for 3D assets and character motion: image-to-3D, Blender automation, mo
 |---------|---------|---------|
 | [3D Model Anything (Wes Bos)](ai-3d-and-motion/3d-model-anything.md) | LiDAR iPhone app + `scan-to-threejs` agent skill: scan a room, agent rebuilds an editable Three.js scene checked against posed photos; MIT code, five browser views | 2026-12-14 |
 | [3AGameFactory-Motion (OpenDCAI)](ai-3d-and-motion/3agamefactory-motion.md) | PKU agentic framework: one sentence to rigging + controlled motion for six body types; DivDynBench; LLM motion programs beat motion models and video recovery | 2026-12-11 |
-| [AI 3D and motion tools compared](ai-3d-and-motion/ai-3d-and-motion-tools-compared.md) | Fifteen 3D/motion tools side by side (incl. 2D line-art SVG animation, the Sculta modeling engine, Code Any Shape image-to-Blender-code, teardown simulators, 3D Model Anything room scans and LiteReality-Agent real-to-sim): what they make, form, hardware, licences | 2026-12-17 |
+| [AI 3D and motion tools compared](ai-3d-and-motion/ai-3d-and-motion-tools-compared.md) | Sixteen 3D/motion tools side by side (incl. 2D line-art SVG animation, the Sculta modeling engine, Code Any Shape image-to-Blender-code, Papercraft pop-up paper worlds, teardown simulators, 3D Model Anything room scans and LiteReality-Agent real-to-sim): what they make, form, hardware, licences | 2026-12-17 |
 | [AssetFurnace (image-to-3dlab)](ai-3d-and-motion/assetfurnace.md) | Local studio: sentence or picture to rigged, animated GLB on Apple Silicon or NVIDIA | 2026-12-10 |
 | [Blender Skills](ai-3d-and-motion/blender-skills.md) | Director-routed Blender skill pack over Blender MCP, blockout to engine export | 2026-12-10 |
 | [Code Any Shape (dyfcalid)](ai-3d-and-motion/code-any-shape.md) | JHU/UIUC/Stanford 4B VLM (Qwen3.5-4B, Apache-2.0): image or mesh → editable GeoFunc script with named constants, built in Blender 5.0.1; CAS-Bench 80.7% success vs 47.5% best closed model; Linux + 16GB GPU locally, HF demo | 2026-12-17 |
@@ -21,6 +21,7 @@ AI tools for 3D assets and character motion: image-to-3D, Blender automation, mo
 | [MotionBricks (NVIDIA)](ai-3d-and-motion/motionbricks.md) | Real-time modular latent motion in-betweening for SOMA humans and G1 robots | 2026-12-10 |
 | [Sculta (wrong-nebula)](ai-3d-and-motion/sculta.md) | GPL pure-Rust headless modeling engine for agents (CLI/WASM/MCP) replacing Blender `bpy`, formerly Forma; declarative Sculta-Pipe, strict booleans, zero-GPU renders; self-reported benchmarks (Pass@3 95.5%, Pass@1 67.2%); GPL with a possible move to MIT/Apache; size and schema figures disputed | 2026-12-14 |
 | [teardown (elvarofficial)](ai-3d-and-motion/teardown.md) | MIT agent skill: one sentence to an interactive three.js machine teardown simulator in one offline HTML (live gauges, per-part buttons, auto tour, 60fps MP4); teaching tool, not CAD | 2026-12-14 |
+| [Papercraft (xikhar)](ai-3d-and-motion/papercraft.md) | MIT agent skill distilled from a three.js pop-up game: builds walkable pop-up paper worlds, pages and MP4s from a brief; twelve numeric material rules (card 1.5-3 % thickness, 100-250 pieces in frame, 8-15 % overshoot hinge motion), JS kit with procedural paper foley and music, deterministic `capture.py` rendering | 2026-12-17 |
 | [SCAIL-2](ai-3d-and-motion/scail-2.md) | End-to-end controlled character animation and replacement in video | 2026-12-10 |
 
 ## ai-coding-agents
@@ -37,7 +38,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses and Unity Spark | 2026-12-17 |
+| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses Unity Spark and Roblox Build | 2026-12-17 |
 | [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
 | [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |
 | [Claude Code Game Studios](ai-game-creation/claude-code-game-studios.md) | Clone-and-go Claude Code template: `/prototype` brief → checked browser game → grow; studio mode with 49 agents, 75 skills (full roster and command catalog); rigor test: 1 doc vs 30 docs, the lighter build won; writes asset prompts only, no image/audio/video generation | 2026-12-16 |
@@ -49,6 +50,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [OhMyGame (WhiteTowerAI)](ai-game-creation/ohmygame.md) | Desktop "one-person game studio": agent builds and playtests, multimodal asset canvas, plugins, BYO agent/key, MCP | 2026-12-11 |
 | [OpenGame (nexu-io)](ai-game-creation/opengame.md) | Skill + MCP game agent: 25 remixable templates, automated QA/trailers, publish to mini-game platforms and playable-ad networks | 2026-12-11 |
 | [pixelfx](ai-game-creation/pixelfx.md) | 244 code-only pixel-art effects for browser games and sprite sheets, plus an effect-making skill | 2026-12-10 |
+| [Roblox Build](ai-game-creation/roblox-build.md) | Roblox's prompt-to-game tool (2D/2.5D, ~4 min per game; per-prompt cost cut ~90%): US launch 12 月 8 日, 100 万+ games created in a day, 964 *Skybound Obby* clones; creation +512% vs players +8%; Roblox disputes counts and bets on recommendations | 2026-12-17 |
 | [Sac's Little Prince AI 3D game workflow](ai-game-creation/sac-little-prince-ai-3d-game-workflow.md) | Case study + guide (Mycelium Protocol): PRD → image refs → Tripo H3.1/P2.0 → Blender/Auto-Rig Pro/Mixamo → coding agents in Unity via official Unity CLI/Pipeline/MCP; asset contracts, review cameras, interaction contract; original source not yet released | 2026-12-15 |
 | [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
 | [Unity Spark](ai-game-creation/unity-spark.md) | Unity's chat-to-game tool (closed beta, not in mainland China, no Editor export yet); internal contest winners Hyperwash (core in ~10 min, then 10–12 h), Brock & Hazel, Biscuit Hill; spec and A/B lessons | 2026-12-17 |
@@ -79,6 +81,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [MiniMax H3 (video model)](ai-video-creation/minimax-h3.md) | Open-weight video model behind most tools here; capabilities, hardware and its region-restricted community licence | 2026-12-10 |
 | [MotionHarness](ai-video-creation/motionharness.md) | Motion-graphics workbench for coding agents: agent writes `src/scene.js` (any web tech), browser Studio gives preview, timeline, click-to-mark edits with time/coords/screenshot, versions, MP4/ProRes/GIF export, `.vmg` packs; hooks for Claude Code/Codex/Kimi Code; 0.1.x, free for now | 2026-12-17 |
 | [Nomi](ai-video-creation/nomi.md) | Local-first desktop video studio: agent splits stories into shots, storyboard, timeline, BYO models, MCP server | 2026-12-10 |
+| [OpenTV / OpenDesign TV (nexu-io)](ai-video-creation/opentv.md) | Apache-2.0 local-first short-drama canvas from the OpenGame team: node DAG from script to FFmpeg master, character/style locks, Sculta 3D blockouts, multi-language spin-offs; your coding agent drives it over MCP; BYOK, ~$1.50–$3.50 per 60 s episode; tool/model counts disputed | 2026-12-17 |
 | [连镜 (zaylora/video-canvas)](ai-video-creation/video-canvas.md) | MIT self-hosted multi-user video workbench: Drama Studio (novel → episodes, shared characters/voices), Marketing Studio (product + reference video → promo scripts and videos), node canvas with agent 小镜, 3D director's desk; 20+ sandboxed provider plugins, credits/billing, `vc` CLI + agent skill; v0.8.5 | 2026-12-17 |
 | [Open AI Canvas (影策)](ai-video-creation/open-ai-canvas.md) | Go/TypeScript novel-to-film pipeline plus infinite canvas, canvas agent and admin/credits backend | 2026-12-10 |
 | [Openfield](ai-video-creation/openfield.md) | AI Power Grid's ComfyUI-based short-video studio: product shorts, restyle, swaps, effects; local GPU or Comfy Cloud | 2026-12-10 |
@@ -132,6 +135,7 @@ Catalogues of open-source games, remakes and engine re-implementations.
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Open source games list (bobeff/open-source-games)](open-source-games/open-source-games-list.md) | Curated CC0 list by genre; engine re-implementations, decompilations, official source releases and original FOSS games | 2026-12-10 |
+| [Water Sort Puzzle (Evgeny-/water-sort)](open-source-games/water-sort.md) | MIT browser water-sort game (TypeScript, Three.js): 3D water, four 25-level difficulty tracks, six mechanics (jar, orders, locks, valve, mini flask, hidden layers); levels generated once, solver-checked and hardened to a planning-effort curve | 2026-12-17 |
 
 ## speech-and-voice
 
