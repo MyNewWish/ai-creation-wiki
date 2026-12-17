@@ -380,3 +380,8 @@
 ## [2026-12-17] ingest | VoiceStudio (debpalash/VoiceStudio)
 - Disposition: New
 - Raw: raw/speech-and-voice/voicestudio-readme.md
+
+## [2026-12-17] ingest | Roblox Build: one prompt, one game, a million a day
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-16-roblox-build-one-million-games-a-day.md
+- Updated: AI game creation tools compared
