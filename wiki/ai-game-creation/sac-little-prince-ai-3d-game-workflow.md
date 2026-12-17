@@ -62,3 +62,4 @@ The blog treats the model names as the creator's labels, not verified IDs. It ad
 - [Motion2MixamoRig](../ai-3d-and-motion/motion2mixamorig.md), which retargets onto Mixamo rigs
 - [Blender Skills](../ai-3d-and-motion/blender-skills.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
+- [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), role-split coding agents for Unity 6 mobile games

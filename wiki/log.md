@@ -336,3 +336,8 @@
 
 ## [2026-12-17] ingest | no material: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
 - Disposition: No material
+
+## [2026-12-17] ingest | Kidult Games' six-agent Claude Code workflow for Unity 6
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-16-kidult-games-six-ai-agents-unity-mobile-games.md
+- Updated: AI game creation tools compared

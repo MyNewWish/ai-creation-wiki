@@ -37,7 +37,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route | 2026-12-15 |
+| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses | 2026-12-17 |
 | [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
 | [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |
 | [Claude Code Game Studios](ai-game-creation/claude-code-game-studios.md) | Clone-and-go Claude Code template: `/prototype` brief → checked browser game → grow; studio mode with 49 agents, 75 skills (full roster and command catalog); rigor test: 1 doc vs 30 docs, the lighter build won; writes asset prompts only, no image/audio/video generation | 2026-12-16 |
@@ -45,6 +45,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [Game-Anything (HKUDS)](ai-game-creation/game-anything.md) | Agent harness that turns a learning topic into a browser game that doubles as an RL training environment; `ga` CLI, six-check verify, GameHub/AGX | 2026-12-10 |
 | [Godogen](ai-game-creation/godogen.md) | Minimal two-skill pack (engine-guide, asset-gen) for Claude Code, Codex, Antigravity | 2026-12-10 |
 | [Godot AI](ai-game-creation/godot-ai.md) | MCP server + add-on connecting agents to a live Godot 4.7+ editor (46 tools); vendored by AnfoGame | 2026-12-11 |
+| [Kidult Games' six-agent Unity workflow](ai-game-creation/kidult-games-six-agent-unity-workflow.md) | Solo dev's Claude Code harness for Unity 6 mobile games: Haiku leader, Opus designers, Sonnet programmer/UI/reviewer (no code edits), human locks at SPEC_READY and REVIEW_READY; Monster Bonk, Nook (30 days, 15 rooms); task IDs and ledgers to save quota | 2026-12-17 |
 | [OhMyGame (WhiteTowerAI)](ai-game-creation/ohmygame.md) | Desktop "one-person game studio": agent builds and playtests, multimodal asset canvas, plugins, BYO agent/key, MCP | 2026-12-11 |
 | [OpenGame (nexu-io)](ai-game-creation/opengame.md) | Skill + MCP game agent: 25 remixable templates, automated QA/trailers, publish to mini-game platforms and playable-ad networks | 2026-12-11 |
 | [pixelfx](ai-game-creation/pixelfx.md) | 244 code-only pixel-art effects for browser games and sprite sheets, plus an effect-making skill | 2026-12-10 |

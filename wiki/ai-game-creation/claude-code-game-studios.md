@@ -98,3 +98,4 @@ For generated art, pair it with an asset pipeline such as those in [AI 3D and mo
 - [Awesome GameDev Agent Skills](awesome-gamedev-agent-skills.md)
 - [OhMyGame](ohmygame.md)
 - [OpenGame](opengame.md)
+- [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), a hand-built six-role harness for Unity 6
