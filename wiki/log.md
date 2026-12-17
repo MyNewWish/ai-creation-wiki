@@ -376,3 +376,7 @@
 ## [2026-12-17] ingest | Century Games (点点互动): mass-testing casual games and the real hit rate
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-09-century-games-sort-tests-and-hit-rate.md
+
+## [2026-12-17] ingest | VoiceStudio (debpalash/VoiceStudio)
+- Disposition: New
+- Raw: raw/speech-and-voice/voicestudio-readme.md
