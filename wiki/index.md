@@ -61,7 +61,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
-| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Nineteen AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-12 |
+| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Nineteen AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-17 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
 | [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
 | [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation | 2026-12-10 |
@@ -75,6 +75,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [Huobao Drama (火宝短剧)](ai-video-creation/huobao-drama.md) | TypeScript one-sentence-to-drama platform with Mastra agents and Electron app; CC BY-NC-SA (non-commercial) | 2026-12-10 |
 | [IV Studio](ai-video-creation/iv-studio.md) | Electron film studio on your own ComfyUI with MiniMax H3: characters, voices, music, editor, agent chat and MCP | 2026-12-10 |
 | [MiniMax H3 (video model)](ai-video-creation/minimax-h3.md) | Open-weight video model behind most tools here; capabilities, hardware and its region-restricted community licence | 2026-12-10 |
+| [MotionHarness](ai-video-creation/motionharness.md) | Motion-graphics workbench for coding agents: agent writes `src/scene.js` (any web tech), browser Studio gives preview, timeline, click-to-mark edits with time/coords/screenshot, versions, MP4/ProRes/GIF export, `.vmg` packs; hooks for Claude Code/Codex/Kimi Code; 0.1.x, free for now | 2026-12-17 |
 | [Nomi](ai-video-creation/nomi.md) | Local-first desktop video studio: agent splits stories into shots, storyboard, timeline, BYO models, MCP server | 2026-12-10 |
 | [Open AI Canvas (影策)](ai-video-creation/open-ai-canvas.md) | Go/TypeScript novel-to-film pipeline plus infinite canvas, canvas agent and admin/credits backend | 2026-12-10 |
 | [Openfield](ai-video-creation/openfield.md) | AI Power Grid's ComfyUI-based short-video studio: product shorts, restyle, swaps, effects; local GPU or Comfy Cloud | 2026-12-10 |

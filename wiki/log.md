@@ -341,3 +341,8 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-16-kidult-games-six-ai-agents-unity-mobile-games.md
 - Updated: AI game creation tools compared
+
+## [2026-12-17] ingest | MotionHarness
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-18-motionharness-agent-motion-graphics-workbench.md
+- Updated: AI video creation tools compared

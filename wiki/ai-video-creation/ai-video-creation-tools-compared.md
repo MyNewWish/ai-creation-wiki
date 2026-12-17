@@ -1,8 +1,8 @@
 # AI video creation tools compared
 
-> Sources: GitHub READMEs and repository metadata of the eighteen repos below, collected 2026-12-10; locraftapp LocAvatar README, collected 2026-12-12
-> Raw: [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [arcreel-readme](../../raw/ai-video-creation/arcreel-readme.md); [artcraft-readme](../../raw/ai-video-creation/artcraft-readme.md); [dramaclaw-readme](../../raw/ai-video-creation/dramaclaw-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [nomi-readme](../../raw/ai-video-creation/nomi-readme.md); [open-ai-canvas-readme](../../raw/ai-video-creation/open-ai-canvas-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md); [openmontage-readme](../../raw/ai-video-creation/openmontage-readme.md); [short-drama-factory-readme](../../raw/ai-video-creation/short-drama-factory-readme.md); [toonflow-app-readme](../../raw/ai-video-creation/toonflow-app-readme.md); [awesome-short-drama-skills-readme](../../raw/ai-video-creation/awesome-short-drama-skills-readme.md); [huobao-drama-readme](../../raw/ai-video-creation/huobao-drama-readme.md); [printfilm-readme](../../raw/ai-video-creation/printfilm-readme.md); [huashu-art-motion-readme](../../raw/ai-video-creation/huashu-art-motion-readme.md); [story-to-handdrawn-video-readme](../../raw/ai-video-creation/story-to-handdrawn-video-readme.md); [cs-board-readme](../../raw/ai-video-creation/cs-board-readme.md); [locavatar-readme](../../raw/ai-video-creation/locavatar-readme.md)
-> Updated: 2026-12-12
+> Sources: GitHub READMEs and repository metadata of the eighteen repos below, collected 2026-12-10; locraftapp LocAvatar README, collected 2026-12-12; 土著哥聊AI (WeChat) on MotionHarness, 2026-11-18
+> Raw: [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [arcreel-readme](../../raw/ai-video-creation/arcreel-readme.md); [artcraft-readme](../../raw/ai-video-creation/artcraft-readme.md); [dramaclaw-readme](../../raw/ai-video-creation/dramaclaw-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [nomi-readme](../../raw/ai-video-creation/nomi-readme.md); [open-ai-canvas-readme](../../raw/ai-video-creation/open-ai-canvas-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md); [openmontage-readme](../../raw/ai-video-creation/openmontage-readme.md); [short-drama-factory-readme](../../raw/ai-video-creation/short-drama-factory-readme.md); [toonflow-app-readme](../../raw/ai-video-creation/toonflow-app-readme.md); [awesome-short-drama-skills-readme](../../raw/ai-video-creation/awesome-short-drama-skills-readme.md); [huobao-drama-readme](../../raw/ai-video-creation/huobao-drama-readme.md); [printfilm-readme](../../raw/ai-video-creation/printfilm-readme.md); [huashu-art-motion-readme](../../raw/ai-video-creation/huashu-art-motion-readme.md); [story-to-handdrawn-video-readme](../../raw/ai-video-creation/story-to-handdrawn-video-readme.md); [cs-board-readme](../../raw/ai-video-creation/cs-board-readme.md); [locavatar-readme](../../raw/ai-video-creation/locavatar-readme.md); [2026-11-18-motionharness-agent-motion-graphics-workbench](../../raw/ai-video-creation/2026-11-18-motionharness-agent-motion-graphics-workbench.md)
+> Updated: 2026-12-17
 
 ## Overview
 
@@ -65,7 +65,7 @@ Star counts are GitHub's as of collection.
 | [CS Board](cs-board.md) | Local workbench | MIT | 819 | Whiteboard/infographic videos with local voice cloning (IndexTTS 2.5) |
 
 These add two patterns:
-- **Code-drawn animation.** huashu-art-motion and Story to Hand-drawn Video render with code (Remotion for the latter) instead of a video model.
+- **Code-drawn animation.** huashu-art-motion and Story to Hand-drawn Video render with code (Remotion for the latter) instead of a video model. [MotionHarness](motionharness.md), a free 0.1.x tool covered by a WeChat article rather than a README, adds the editing side. Its browser Studio offers preview, a timeline, click-to-mark change requests, version history and export, while the agent edits only the marked part of `src/scene.js`.
 - **Non-commercial licences.** Huobao Drama is not open source for commercial use, despite its popularity.
 
 ## Not ingested
@@ -77,5 +77,6 @@ These add two patterns:
 
 - [MiniMax H3](minimax-h3.md)
 - [Free repos for a code-built film studio](free-repos-film-studio-list.md)
+- [MotionHarness](motionharness.md)
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
 - [OpenGame](../ai-game-creation/opengame.md)
