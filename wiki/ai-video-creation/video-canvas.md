@@ -62,3 +62,4 @@ Atlas Cloud image and video channels were added in 0.8.5. A missing provider can
 - [Open AI Canvas (影策)](open-ai-canvas.md)
 - [Toonflow](toonflow-app.md)
 - [Huobao Drama](huobao-drama.md)
+- [OpenTV](opentv.md), an Apache-2.0 canvas workbench driven by your own coding agent

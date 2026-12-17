@@ -385,3 +385,9 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-16-roblox-build-one-million-games-a-day.md
 - Updated: AI game creation tools compared
+
+## [2026-12-17] ingest | OpenTV / OpenDesign TV (nexu-io/opentv)
+- Disposition: New; Disputed
+- Raw: raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md
+- Raw: raw/ai-video-creation/opentv-readme.md
+- Updated: AI video creation tools compared
