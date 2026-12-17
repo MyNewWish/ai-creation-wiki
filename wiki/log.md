@@ -328,3 +328,8 @@
 ## [2026-12-16] ingest | Claude Code Game Studios
 - Disposition: Update
 - Raw: raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md
+
+## [2026-12-17] ingest | Code Any Shape (dyfcalid/code-any-shape)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-16-code-any-shape-image-to-editable-blender-3d-code.md
+- Updated: AI 3D and motion tools compared

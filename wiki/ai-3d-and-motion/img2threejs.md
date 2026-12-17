@@ -38,3 +38,4 @@ To install it as a Claude Code skill, clone the repo into `~/.claude/skills/img2
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [3D Model Anything](3d-model-anything.md)
 - [Three.js Game Skills](../ai-game-creation/threejs-game-skills.md)
+- [Code Any Shape](code-any-shape.md), image to editable Blender code from a dedicated model
