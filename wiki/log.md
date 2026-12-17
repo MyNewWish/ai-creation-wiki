@@ -359,3 +359,24 @@
 - Disposition: New
 - Raw: raw/ai-video-creation/video-canvas-readme.md
 - Updated: AI video creation tools compared
+
+## [2026-12-17] ingest | Retention design for AI-made casual games
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md
+
+## [2026-12-17] ingest | Unity Spark and Unity's internal AI game jam
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-17-unity-spark-internal-ai-game-jam-winners.md
+- Updated: AI game creation tools compared
+
+## [2026-12-17] ingest | Defilade (RBGames): a solo-developed RTS tops Steam
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-16-defilade-solo-rts-tops-steam.md
+
+## [2026-12-17] ingest | Century Games (点点互动): mass-testing casual games and the real hit rate
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-09-century-games-sort-tests-and-hit-rate.md
+
+## [2026-12-17] ingest | VoiceStudio (debpalash/VoiceStudio)
+- Disposition: New
+- Raw: raw/speech-and-voice/voicestudio-readme.md

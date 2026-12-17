@@ -1,7 +1,7 @@
 # AI game creation tools compared
 
-> Sources: GitHub READMEs and repository metadata of Game-Anything, OhMyGame, OpenGame and nine agent game-dev skill/bridge repos, all collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; AI愚人众 (WeChat), AnfoGame, 2026-12-11; 游侠精灵 (WeChat), 2026-12-16
-> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md); [ohmygame-readme](../../raw/ai-game-creation/ohmygame-readme.md); [opengame-readme](../../raw/ai-game-creation/opengame-readme.md); [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [threejs-game-skills-readme](../../raw/ai-game-creation/threejs-game-skills-readme.md); [dsh-game-studio-readme](../../raw/ai-game-creation/dsh-game-studio-readme.md); [godot-ai-readme](../../raw/ai-game-creation/godot-ai-readme.md); [unreal-engine-skills-for-claude-code-readme](../../raw/ai-game-creation/unreal-engine-skills-for-claude-code-readme.md); [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md); [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [ai-yuren-anfogame](../../raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md); [2026-10-19-sac-little-prince-ai-3d-game-production-guide](../../raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md); [2026-12-16-kidult-games-six-ai-agents-unity-mobile-games](../../raw/ai-game-creation/2026-12-16-kidult-games-six-ai-agents-unity-mobile-games.md)
+> Sources: GitHub READMEs and repository metadata of Game-Anything, OhMyGame, OpenGame and nine agent game-dev skill/bridge repos, all collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; AI愚人众 (WeChat), AnfoGame, 2026-12-11; 游侠精灵 (WeChat), 2026-12-16; 游侠精灵 (WeChat) on Unity Spark, 2026-12-17
+> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md); [ohmygame-readme](../../raw/ai-game-creation/ohmygame-readme.md); [opengame-readme](../../raw/ai-game-creation/opengame-readme.md); [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [threejs-game-skills-readme](../../raw/ai-game-creation/threejs-game-skills-readme.md); [dsh-game-studio-readme](../../raw/ai-game-creation/dsh-game-studio-readme.md); [godot-ai-readme](../../raw/ai-game-creation/godot-ai-readme.md); [unreal-engine-skills-for-claude-code-readme](../../raw/ai-game-creation/unreal-engine-skills-for-claude-code-readme.md); [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md); [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [ai-yuren-anfogame](../../raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md); [2026-10-19-sac-little-prince-ai-3d-game-production-guide](../../raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md); [2026-12-16-kidult-games-six-ai-agents-unity-mobile-games](../../raw/ai-game-creation/2026-12-16-kidult-games-six-ai-agents-unity-mobile-games.md); [2026-12-17-unity-spark-internal-ai-game-jam-winners](../../raw/ai-game-creation/2026-12-17-unity-spark-internal-ai-game-jam-winners.md)
 > Updated: 2026-12-17
 
 ## Overview
@@ -82,6 +82,8 @@ The traditional-engine route works without any of these studios. In [Sac's Littl
 
 A hand-built alternative is [Kidult Games' six-agent workflow](kidult-games-six-agent-unity-workflow.md). It splits the work across six roles: a Haiku leader, two Opus designers, and Sonnet programmer, UI and reviewer agents. The programmer works through Unity MCP. Cards stop at two human locks, `SPEC_READY` and `REVIEW_READY`, and the reviewer cannot edit code.
 
+Unity also has its own hosted chat-to-game tool, [Unity Spark](unity-spark.md). In Unity's internal contest, one winner had a mobile game's core running in about 10 minutes, then spent another 10 to 12 hours polishing it. Spark is in a region-limited closed beta, is not open in mainland China, and its projects cannot yet be moved into the Unity Editor.
+
 ## See Also
 
 - [Game-Anything](game-anything.md)
@@ -90,6 +92,7 @@ A hand-built alternative is [Kidult Games' six-agent workflow](kidult-games-six-
 - [AnfoGame](anfogame.md)
 - [Sac's Little Prince AI 3D game workflow](sac-little-prince-ai-3d-game-workflow.md)
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md)
+- [Unity Spark](unity-spark.md)
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md), the same bring-your-own-agent/MCP pattern applied to video

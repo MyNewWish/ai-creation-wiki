@@ -84,3 +84,4 @@ FFmpeg extracts the audio track.
 - [LocAvatar (locraftapp)](../ai-video-creation/locavatar.md): a local avatar stack that also runs SenseVoice ASR, local TTS and voice cloning
 - [CS Board (白板声画工坊)](../ai-video-creation/cs-board.md): local video workbench with voice cloning
 - [VibeVoice (Microsoft)](vibevoice.md): open long-form, multi-speaker TTS with 10-second voice cloning (GPU, not CPU)
+- [VoiceStudio](voicestudio.md), a ready-made local voice app over many engines including sherpa-onnx

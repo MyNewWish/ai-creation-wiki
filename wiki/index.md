@@ -37,7 +37,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 | Article | Summary | Updated |
 |---------|---------|---------|
-| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses | 2026-12-17 |
+| [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses and Unity Spark | 2026-12-17 |
 | [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
 | [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |
 | [Claude Code Game Studios](ai-game-creation/claude-code-game-studios.md) | Clone-and-go Claude Code template: `/prototype` brief → checked browser game → grow; studio mode with 49 agents, 75 skills (full roster and command catalog); rigor test: 1 doc vs 30 docs, the lighter build won; writes asset prompts only, no image/audio/video generation | 2026-12-16 |
@@ -51,6 +51,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [pixelfx](ai-game-creation/pixelfx.md) | 244 code-only pixel-art effects for browser games and sprite sheets, plus an effect-making skill | 2026-12-10 |
 | [Sac's Little Prince AI 3D game workflow](ai-game-creation/sac-little-prince-ai-3d-game-workflow.md) | Case study + guide (Mycelium Protocol): PRD → image refs → Tripo H3.1/P2.0 → Blender/Auto-Rig Pro/Mixamo → coding agents in Unity via official Unity CLI/Pipeline/MCP; asset contracts, review cameras, interaction contract; original source not yet released | 2026-12-15 |
 | [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
+| [Unity Spark](ai-game-creation/unity-spark.md) | Unity's chat-to-game tool (closed beta, not in mainland China, no Editor export yet); internal contest winners Hyperwash (core in ~10 min, then 10–12 h), Brock & Hazel, Biscuit Hill; spec and A/B lessons | 2026-12-17 |
 | [Universal Modder](ai-game-creation/universal-modder.md) | Skills + fal MCP + `um` CLI so an agent can mod PC games you own | 2026-12-10 |
 | [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
 | [Viral AI-made web games (late 2026)](ai-game-creation/viral-ai-made-web-games-2026.md) | Six instant-play browser hits from a WeChat roundup: Aftershock, Saltline (one Fable 5.2 prompt, 8 hours, 1.4MB HTML), Swingverse, 1 in 8 billion (Claude, 4 hours), Streamer Brawl, hand-made Baper Rasta; traction figures unverified | 2026-12-17 |
@@ -102,7 +103,10 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Century Games (点点互动): mass-testing casual games](game-design-cases/century-games-casual-horse-racing.md) | 18+ overseas tests in 2026 incl. 7 Sort/Screw/Jam; took 3 of the 11 Merge-2 games (of 661) passing US$1M; SLG playbook (patience, reused UA, 10-year view), parallel theme/art horse racing, hard stop-losses; estimated hit rate 3%–5% per greenlit project | 2026-12-17 |
+| [Defilade (RBGames)](game-design-cases/defilade.md) | Solo modern-war base-building RTS: #1 Steam top seller by revenue on its 2026年12月15日 launch, 16,195 peak CCU, 84% positive, 20万 wishlists; keeps base building but hands micro to autonomous soldiers; AI only for peripheral assets (disputed by players); readability and scope risks | 2026-12-17 |
 | [Dirt Town (Skyturns)](game-design-cases/dirt-town.md) | Solo Swedish dev's earthmoving sandbox: 22.3万 copies, 360万美元 in about ten days (VGI estimate), 27079 peak CCU; deep soil and water simulation, felt road-building, demo first, editor and Workshop for retention | 2026-12-17 |
+| [Retention design for AI-made casual games](game-design-cases/retention-design-for-ai-made-games.md) | KKLeoAI essay: AI solved development, not design; lessons from 羊了个羊 (daily challenge, social failure), Gossip Harbor (meta game, LiveOps) and Royal Match (polish, ~100 levels per two weeks, 61.5% paid UA); four-layer retention pyramid; solo-dev LiveOps stack | 2026-12-17 |
 
 ## game-engines
 
@@ -137,4 +141,5 @@ Local speech AI: recognition, synthesis, voice cloning, speaker ID and diarizati
 |---------|---------|---------|
 | [VibeVoice (Microsoft)](speech-and-voice/vibevoice.md) | MIT speech model: 10-second voice cloning, four-speaker dialogue, 90-minute single runs, ~200 ms streaming; once pulled over deepfakes, back with watermarks; 8GB/16GB VRAM; single-article claims | 2026-12-14 |
 | [Haru-4B (Higurashi AI)](speech-and-voice/haru-4b.md) | Open 4B full-duplex spoken dialogue model on Qwen3.5-4B: three summed streams, 7.5Hz continuous latents, one-step MeanFlow head; 4000 万 hours of real speech, 160+ languages; ~65 ms on an M1 Max; PyTorch/MLX/vLLM-Omni | 2026-12-14 |
+| [VoiceStudio (debpalash)](speech-and-voice/voicestudio.md) | AGPL local-first voice studio (Electron + mobile + Docker): cloning, voice design, video dubbing, dictation, transcription, audiobooks over dozens of engines (default OmniVoice, CosyVoice 3, IndexTTS 2.5…); local API + MCP; claims 646 languages; default weights CC-BY-NC; Pro/Cloud paid tiers | 2026-12-17 |
 | [mica-voice and a local Java voice lab](speech-and-voice/mica-voice-local-voice-lab.md) | Java SDK over sherpa-onnx; a week-long build of an offline family-video archiver: seven int8 CPU models (~846MB), video→speaker-labelled transcript pipeline, facade gaps and workarounds, honest accuracy limits | 2026-12-14 |
