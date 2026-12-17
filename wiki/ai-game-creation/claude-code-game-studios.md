@@ -1,8 +1,8 @@
 # Claude Code Game Studios
 
-> Sources: Donchitos, Claude-Code-Game-Studios GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05
-> Raw: [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md)
-> Updated: 2026-12-11
+> Sources: Donchitos, Claude-Code-Game-Studios GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; 一人AI作坊 (WeChat), "49个游戏代理人帮你开发各种小游戏", 2026-12-15
+> Raw: [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [yiren-ai-zuofang-49-agents](../../raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md)
+> Updated: 2026-12-16
 
 ## Overview
 
@@ -20,6 +20,8 @@ After that you can:
 - **Share a clean copy.**
 - **Grow it into a Vite + TypeScript project,** adding one feature per sitting with a seeded replay after each.
 - **Finish it** with `/cut`.
+
+A vague idea such as "a racing game" first gets two or three one-line pitches to pick from. At around nine stories or features it offers to switch to studio mode (一人AI作坊, 2026-12-15).
 
 ## Studio mode
 
@@ -45,7 +47,42 @@ The README reports its own limited testing:
 - In a blind comparison, briefs generated from its questions beat hand-written briefs on three game ideas.
 - One game was grown through six stories into a game the tester would keep building.
 - The engine route is "Not yet shown".
+- **Rigor levels.** In the README's own comparison, `minimal` (the default) wrote 1 document (the one-page brief) before coding, taking 0 min. `standard` wrote 30 documents and took 58 min. Both games ran and passed tests, but two blind reviewers and a human playtest ranked the `standard` build last: the extra 29 documents bought traceability, not fun. `system_overrides` raises the rigor for a single system. Any visible change still needs the game launched, looked at, and a screenshot kept in `production/qa/evidence/`, even under `minimal`.
 - A third-party review (AI愚人众, 2026-12-05) cites another README comparison: the same requirement was built as four games at different levels of rigour. The version that wrote 30 documents before starting was ranked last by two blind reviewers and one human playtest, which is why the default is the lightest level.
+
+## Roster and command catalog (一人AI作坊, 2026-12-15)
+
+The article names all 49 agents and all 75 commands, in five agent groups and eight command groups. It says the command groups are the official categories from `studio-tests/catalog.yaml`.
+
+| Agent group | Count | Examples |
+|---|---|---|
+| Directors | 4 | creative-director, technical-director, producer, art-director |
+| Department leads | 7 | lead-programmer, qa-lead, narrative-director, audio-director, game-designer |
+| Specialists | 15 | gameplay-programmer, ai-programmer, technical-artist, prototyper, world-builder |
+| Engine specialists | 15 | five each for Godot (GDScript, C#, shaders, GDExtension), Unity (UI, shaders, DOTS, Addressables), Unreal (Blueprint, GAS, UMG, replication) |
+| Operations and support | 8 | devops-engineer, release-manager, live-ops-designer, economy-designer, localization-lead |
+
+The article counts art-director as a director. The README's model note names only three directors (the ones that request Opus), so the two sources group the top tier differently.
+
+| Command group | Count | Examples |
+|---|---|---|
+| Gates and reviews | 4 | `/gate-check` (PASS, CONCERNS or FAIL), `/design-review` |
+| Story readiness | 2 | `/story-readiness`, `/story-done` |
+| Scaffolding | 7 | `/create-epics`, `/create-stories`, `/dev-story`, `/vertical-slice` |
+| Documents | 7 | `/design-system`, `/art-bible`, `/create-architecture` |
+| Checks | 12 | `/balance-check`, `/scope-check`, `/perf-profile`, `/security-audit` |
+| Sprints | 6 | `/sprint-plan`, `/milestone-review`, `/patch-notes` |
+| Team orchestration | 9 | `/team-combat`, `/team-audio`, `/team-release`, `/team-qa` |
+| Everyday tasks | 28 | `/prototype`, `/next-step`, `/setup-engine`, `/asset-spec`, `/hotfix`, `/day-one-patch` |
+
+## What it does not generate (一人AI作坊, 2026-12-15)
+
+- **No generation APIs.** The core work (code, design, tests, release) needs no image or video API.
+- **Images:** `/asset-spec` writes no images. It writes a prompt per asset (shape language, palette, composition, exclusions), which you paste into Midjourney, Stable Diffusion or a similar tool and pay for there. The project lists calling image APIs as future work. Its plan is to read any API key from an environment variable, never from project config, but none of that code exists yet.
+- **Audio:** `/team-audio` designs the mix (buses, volume sliders, ducking music under dialogue) but generates no sound.
+- **Video:** none of the 49 agents or 75 commands produce video.
+
+For generated art, pair it with an asset pipeline such as those in [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md).
 
 ## Practical notes (AI愚人众, 2026-12-05)
 
