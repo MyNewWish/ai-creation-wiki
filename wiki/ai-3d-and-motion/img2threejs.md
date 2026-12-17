@@ -39,3 +39,4 @@ To install it as a Claude Code skill, clone the repo into `~/.claude/skills/img2
 - [3D Model Anything](3d-model-anything.md)
 - [Three.js Game Skills](../ai-game-creation/threejs-game-skills.md)
 - [Code Any Shape](code-any-shape.md), image to editable Blender code from a dedicated model
+- [Papercraft](papercraft.md), a skill that builds pop-up paper worlds in three.js

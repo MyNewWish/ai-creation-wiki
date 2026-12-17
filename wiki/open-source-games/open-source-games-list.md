@@ -41,3 +41,4 @@ Awesome Game Remakes, Awesome Open Source Games, Games on GitHub (leereilly), Li
 
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
+- [Water Sort Puzzle (Evgeny-/water-sort)](water-sort.md), an MIT browser puzzle with solver-measured difficulty

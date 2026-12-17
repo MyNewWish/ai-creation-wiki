@@ -52,3 +52,4 @@ The article closes by promoting the author's open-source "创意决策系统" (a
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md), on Royal Match, Gossip Harbor and LiveOps
 - [Dirt Town](dirt-town.md)
 - [Defilade](defilade.md)
+- [Water Sort Puzzle (Evgeny-/water-sort)](../open-source-games/water-sort.md), an open-source water-sort game whose difficulty is measured by a solver

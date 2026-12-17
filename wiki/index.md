@@ -8,7 +8,7 @@ AI tools for 3D assets and character motion: image-to-3D, Blender automation, mo
 |---------|---------|---------|
 | [3D Model Anything (Wes Bos)](ai-3d-and-motion/3d-model-anything.md) | LiDAR iPhone app + `scan-to-threejs` agent skill: scan a room, agent rebuilds an editable Three.js scene checked against posed photos; MIT code, five browser views | 2026-12-14 |
 | [3AGameFactory-Motion (OpenDCAI)](ai-3d-and-motion/3agamefactory-motion.md) | PKU agentic framework: one sentence to rigging + controlled motion for six body types; DivDynBench; LLM motion programs beat motion models and video recovery | 2026-12-11 |
-| [AI 3D and motion tools compared](ai-3d-and-motion/ai-3d-and-motion-tools-compared.md) | Fifteen 3D/motion tools side by side (incl. 2D line-art SVG animation, the Sculta modeling engine, Code Any Shape image-to-Blender-code, teardown simulators, 3D Model Anything room scans and LiteReality-Agent real-to-sim): what they make, form, hardware, licences | 2026-12-17 |
+| [AI 3D and motion tools compared](ai-3d-and-motion/ai-3d-and-motion-tools-compared.md) | Sixteen 3D/motion tools side by side (incl. 2D line-art SVG animation, the Sculta modeling engine, Code Any Shape image-to-Blender-code, Papercraft pop-up paper worlds, teardown simulators, 3D Model Anything room scans and LiteReality-Agent real-to-sim): what they make, form, hardware, licences | 2026-12-17 |
 | [AssetFurnace (image-to-3dlab)](ai-3d-and-motion/assetfurnace.md) | Local studio: sentence or picture to rigged, animated GLB on Apple Silicon or NVIDIA | 2026-12-10 |
 | [Blender Skills](ai-3d-and-motion/blender-skills.md) | Director-routed Blender skill pack over Blender MCP, blockout to engine export | 2026-12-10 |
 | [Code Any Shape (dyfcalid)](ai-3d-and-motion/code-any-shape.md) | JHU/UIUC/Stanford 4B VLM (Qwen3.5-4B, Apache-2.0): image or mesh → editable GeoFunc script with named constants, built in Blender 5.0.1; CAS-Bench 80.7% success vs 47.5% best closed model; Linux + 16GB GPU locally, HF demo | 2026-12-17 |
@@ -21,6 +21,7 @@ AI tools for 3D assets and character motion: image-to-3D, Blender automation, mo
 | [MotionBricks (NVIDIA)](ai-3d-and-motion/motionbricks.md) | Real-time modular latent motion in-betweening for SOMA humans and G1 robots | 2026-12-10 |
 | [Sculta (wrong-nebula)](ai-3d-and-motion/sculta.md) | GPL pure-Rust headless modeling engine for agents (CLI/WASM/MCP) replacing Blender `bpy`, formerly Forma; declarative Sculta-Pipe, strict booleans, zero-GPU renders; self-reported benchmarks (Pass@3 95.5%, Pass@1 67.2%); GPL with a possible move to MIT/Apache; size and schema figures disputed | 2026-12-14 |
 | [teardown (elvarofficial)](ai-3d-and-motion/teardown.md) | MIT agent skill: one sentence to an interactive three.js machine teardown simulator in one offline HTML (live gauges, per-part buttons, auto tour, 60fps MP4); teaching tool, not CAD | 2026-12-14 |
+| [Papercraft (xikhar)](ai-3d-and-motion/papercraft.md) | MIT agent skill distilled from a three.js pop-up game: builds walkable pop-up paper worlds, pages and MP4s from a brief; twelve numeric material rules (card 1.5-3 % thickness, 100-250 pieces in frame, 8-15 % overshoot hinge motion), JS kit with procedural paper foley and music, deterministic `capture.py` rendering | 2026-12-17 |
 | [SCAIL-2](ai-3d-and-motion/scail-2.md) | End-to-end controlled character animation and replacement in video | 2026-12-10 |
 
 ## ai-coding-agents
@@ -134,6 +135,7 @@ Catalogues of open-source games, remakes and engine re-implementations.
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Open source games list (bobeff/open-source-games)](open-source-games/open-source-games-list.md) | Curated CC0 list by genre; engine re-implementations, decompilations, official source releases and original FOSS games | 2026-12-10 |
+| [Water Sort Puzzle (Evgeny-/water-sort)](open-source-games/water-sort.md) | MIT browser water-sort game (TypeScript, Three.js): 3D water, four 25-level difficulty tracks, six mechanics (jar, orders, locks, valve, mini flask, hidden layers); levels generated once, solver-checked and hardened to a planning-effort curve | 2026-12-17 |
 
 ## speech-and-voice
 
