@@ -333,3 +333,6 @@
 - Disposition: New
 - Raw: raw/ai-3d-and-motion/2026-12-16-code-any-shape-image-to-editable-blender-3d-code.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-17] ingest | no material: raw/speech-and-voice/2026-11-16-haru-4b-full-duplex-speech-model.md
+- Disposition: No material
