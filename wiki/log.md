@@ -368,3 +368,7 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-17-unity-spark-internal-ai-game-jam-winners.md
 - Updated: AI game creation tools compared
+
+## [2026-12-17] ingest | Defilade (RBGames): a solo-developed RTS tops Steam
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-16-defilade-solo-rts-tops-steam.md
