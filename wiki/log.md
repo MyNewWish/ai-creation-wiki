@@ -350,3 +350,7 @@
 ## [2026-12-17] ingest | Viral AI-made web games (late 2026)
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-17-six-viral-web-games-ai-made.md
+
+## [2026-12-17] ingest | Dirt Town (Skyturns): a solo-developed earthmoving hit on Steam
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-16-dirt-town-solo-dev-24m-in-ten-days.md

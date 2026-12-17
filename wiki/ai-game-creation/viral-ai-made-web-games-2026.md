@@ -42,3 +42,4 @@ What each game is:
 - [Claude Code Game Studios](claude-code-game-studios.md), which also targets one-file browser games first
 - [Open-source games list](../open-source-games/open-source-games-list.md)
 - [img2threejs](../ai-3d-and-motion/img2threejs.md), assets as code for Three.js
+- [Dirt Town](../game-design-cases/dirt-town.md), a hand-built solo hit carried by simulation depth

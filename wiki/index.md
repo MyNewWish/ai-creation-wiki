@@ -95,6 +95,14 @@ Tools for collecting, monitoring and publishing social-media content.
 |---------|---------|---------|
 | [CreatorHub (multi-platform content workbench)](content-tools/creatorhub.md) | Local FastAPI panel to monitor, scrape, download and publish across Douyin, Xiaohongshu, TikTok, Bilibili, YouTube and more; source-available license | 2026-12-10 |
 
+## game-design-cases
+
+Case studies of individual games (AI-made or not): design choices, launch tactics and market results worth learning from.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [Dirt Town (Skyturns)](game-design-cases/dirt-town.md) | Solo Swedish dev's earthmoving sandbox: 22.3万 copies, 360万美元 in about ten days (VGI estimate), 27079 peak CCU; deep soil and water simulation, felt road-building, demo first, editor and Workshop for retention | 2026-12-17 |
+
 ## game-engines
 
 Game engines and their runtimes, editors and tooling.
