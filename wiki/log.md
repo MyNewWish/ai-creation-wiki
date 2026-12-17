@@ -363,3 +363,8 @@
 ## [2026-12-17] ingest | Retention design for AI-made casual games
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md
+
+## [2026-12-17] ingest | Unity Spark and Unity's internal AI game jam
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-17-unity-spark-internal-ai-game-jam-winners.md
+- Updated: AI game creation tools compared
