@@ -31,3 +31,4 @@ Needs Bun and Go 1.25 (and Docker Compose for container development). The fronte
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [AID Studio](aid-studio.md)
 - [Toonflow](toonflow-app.md)
+- [连镜 (video-canvas)](video-canvas.md), a similar MIT canvas workbench with multi-user credits

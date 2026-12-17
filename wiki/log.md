@@ -354,3 +354,8 @@
 ## [2026-12-17] ingest | Dirt Town (Skyturns): a solo-developed earthmoving hit on Steam
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-16-dirt-town-solo-dev-24m-in-ten-days.md
+
+## [2026-12-17] ingest | 连镜 (Lianjing; zaylora/video-canvas)
+- Disposition: New
+- Raw: raw/ai-video-creation/video-canvas-readme.md
+- Updated: AI video creation tools compared
