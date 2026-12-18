@@ -65,3 +65,4 @@ It runs fully on CPU, just slower. For agents, you can have a coding agent insta
 - [Haru-4B](haru-4b.md)
 - [mica-voice and a local Java voice lab](mica-voice-local-voice-lab.md), also built on sherpa-onnx
 - [CS Board](../ai-video-creation/cs-board.md), local voice cloning with IndexTTS 2.5 for videos
+- [Ming Voice (JMS1717)](ming-voice.md), a local real-time voice assistant for AMD GPUs

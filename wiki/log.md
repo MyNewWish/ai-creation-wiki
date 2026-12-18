@@ -401,3 +401,8 @@
 - Raw: raw/ai-3d-and-motion/2026-12-04-papercraft-skill-3d-paper-game-worlds.md
 - Raw: raw/ai-3d-and-motion/papercraft-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-18] ingest | Ming Voice: local real-time voice assistant (JMS1717/ming-voice)
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-06-ming-voice-local-realtime-voice-assistant.md
+- Raw: raw/speech-and-voice/ming-voice-readme.md
