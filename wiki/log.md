@@ -406,3 +406,9 @@
 - Disposition: New
 - Raw: raw/speech-and-voice/2026-11-06-ming-voice-local-realtime-voice-assistant.md
 - Raw: raw/speech-and-voice/ming-voice-readme.md
+
+## [2026-12-18] ingest | tibo.dog and pstack: poteto's four-day agent-built game
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-poteto-tibo-dog-four-days-pstack.md
+- Raw: raw/ai-game-creation/pstack-readme.md
+- Updated: AI game creation tools compared

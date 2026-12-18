@@ -48,3 +48,4 @@ The code is MIT, but the T3 Code name, logos and icons are trademarks of T3 Tool
 ## See Also
 
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md) — game-making toolchains built on the same coding agents (Claude Code, Codex, pi)
+- [tibo.dog and pstack](../ai-game-creation/tibo-dog-pstack.md), poteto's MIT skill pack for Cursor and Claude Code

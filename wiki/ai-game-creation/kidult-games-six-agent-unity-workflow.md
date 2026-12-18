@@ -69,3 +69,4 @@ The article's one-evening suggestion: take the rule that keeps breaking. Have on
 - [Sac's Little Prince AI 3D game workflow](sac-little-prince-ai-3d-game-workflow.md), another Unity pipeline driven by coding agents
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Unity Spark](unity-spark.md), Unity's own chat-to-game tool
+- [tibo.dog and pstack](tibo-dog-pstack.md), agents gated by lint, TLA+ and replay checks while the human only play-tests
