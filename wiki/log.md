@@ -412,3 +412,8 @@
 - Raw: raw/ai-game-creation/2026-12-18-poteto-tibo-dog-four-days-pstack.md
 - Raw: raw/ai-game-creation/pstack-readme.md
 - Updated: AI game creation tools compared
+
+## [2026-12-18] ingest | OpenTV passes 1000 stars; Codex as short-drama producer
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md
+- Updated: OpenTV / OpenDesign TV (nexu-io/opentv)
