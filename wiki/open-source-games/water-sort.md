@@ -55,3 +55,4 @@ Neither README says AI tools built the game. The only trace is the lab's report 
 - [Century Games (点点互动): mass-testing casual games](../game-design-cases/century-games-casual-horse-racing.md), which tested 7 Sort-style games in 2026 and stopped a water sort title
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), on the daily challenges and meta layers this game has not built yet
 - [Open source games list](open-source-games-list.md)
+- [Don't generate the whole game first](../ai-game-creation/eight-stage-ai-game-workflow.md), whose generator → solver → difficulty-evaluator stage this game implements

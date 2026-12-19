@@ -54,3 +54,4 @@ The article also notes that cloning your own voice is fine, but cloning anyone e
 - [CS Board (白板声画工坊)](../ai-video-creation/cs-board.md)
 - [Haru-4B (Higurashi AI)](haru-4b.md): open full-duplex spoken dialogue model that listens and speaks at once
 - [VoiceStudio](voicestudio.md), a local voice studio that manages many open TTS/ASR engines
+- [Ming Voice (JMS1717)](ming-voice.md), a local real-time voice assistant with 5–15 s voice cloning

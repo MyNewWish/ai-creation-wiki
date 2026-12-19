@@ -73,3 +73,4 @@ The article's rule of thumb: for one picture an image model is faster; for a wor
 - [teardown](teardown.md), agent-built Three.js interactive simulators
 - [Papermorph](../interactive-learning/papermorph.md), a skill that turns stories into narrated, animated web lessons and puppet picture books
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Making real pixel-art games with AI](../ai-game-creation/pixel-art-games-with-ai.md), on the same author's pixel engine pixelcore and the Emberwick demo

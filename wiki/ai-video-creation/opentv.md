@@ -1,8 +1,8 @@
 # OpenTV / OpenDesign TV (nexu-io/opentv)
 
-> Sources: nexu-io, opentv GitHub README and repository files, collected 2026-12-17; AI导航 (WeChat), "OpenDesign TV：把短剧生产线搬上画布的开源 AI 影视工作台", 2026-12-17
-> Raw: [opentv-readme](../../raw/ai-video-creation/opentv-readme.md); [2026-12-17-opendesign-tv-open-source-ai-film-canvas](../../raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md)
-> Updated: 2026-12-17
+> Sources: nexu-io, opentv GitHub README and repository files, collected 2026-12-17; AI导航 (WeChat), "OpenDesign TV：把短剧生产线搬上画布的开源 AI 影视工作台", 2026-12-17; 终将Ai行 (WeChat), GitHub突破1000 Star！开源AI短剧工作台OpenTV, 2026-12-18
+> Raw: [opentv-readme](../../raw/ai-video-creation/opentv-readme.md); [2026-12-17-opendesign-tv-open-source-ai-film-canvas](../../raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md); [2026-12-18-opentv-1000-stars-codex-short-drama](../../raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md)
+> Updated: 2026-12-18
 
 ## Overview
 
@@ -40,7 +40,7 @@ Cost of one 60-second episode, in model calls only (no rework, no labour):
 The "10× cheaper" claim compares the cheapest mix with closed studios. A local MiniMax H3 / ComfyUI runtime at $0 per second is still on the roadmap.
 
 > **Status: Disputed**
-> The 2026-12-17 WeChat article says 41 MCP tools, 600+ models and 17 skills. The README collected the same day (commit of 2026-12-17) says 49 MCP tools and 631+ models, and the repo holds 18 skill folders, of which the README's roadmap table calls "3 built-in Skills" shipped today. The project is moving fast; prefer the README figures.
+> The 2026-12-17 WeChat article says 41 MCP tools, 600+ models and 17 skills. The README collected the same day (commit of 2026-12-17) says 49 MCP tools and 631+ models, and the repo holds 18 skill folders, of which the README's roadmap table calls "3 built-in Skills" shipped today. The project is moving fast; prefer the README figures. A second WeChat article (终将Ai行, 12月18日) also cites 49项 MCP tools and 210多个模板 from the latest official material, which supports the README figures.
 
 ## Agent integration
 
@@ -51,6 +51,8 @@ The "10× cheaper" claim compares the cheapest mix with closed studios. A local 
 
 ## Caveats
 
+- **Adoption.** As of 12月18日 the repo had passed 1000 GitHub stars, per 终将Ai行.
+- **Not free, not one-click.** Video model calls, agent quotas and local hardware all cost money, and script, taste and production experience still decide quality. That article suggests starting with a 15至30秒 original short to check character consistency, image quality and real cost before a full drama.
 - **Marketing claims.** The README pitches it as an open-source alternative to Higgsfield and LibTV that cuts video cost 10× and ships million-view hits and $100K dramas. The WeChat article notes that Higgsfield and LibTV remain closed SaaS, so this is an open implementation of similar features, not an open-sourcing of them. Views and revenue depend on platforms, not the tool.
 - **Many roadmap items.** Local $0 generation, the Skill Marketplace, plugins for importing scripts and GPT-6.3 Astra frame reading are all listed as in progress.
 

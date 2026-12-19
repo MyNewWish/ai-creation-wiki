@@ -401,3 +401,82 @@
 - Raw: raw/ai-3d-and-motion/2026-12-04-papercraft-skill-3d-paper-game-worlds.md
 - Raw: raw/ai-3d-and-motion/papercraft-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-18] ingest | Ming Voice: local real-time voice assistant (JMS1717/ming-voice)
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-06-ming-voice-local-realtime-voice-assistant.md
+- Raw: raw/speech-and-voice/ming-voice-readme.md
+
+## [2026-12-18] ingest | tibo.dog and pstack: poteto's four-day agent-built game
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-poteto-tibo-dog-four-days-pstack.md
+- Raw: raw/ai-game-creation/pstack-readme.md
+- Updated: AI game creation tools compared
+
+## [2026-12-18] ingest | OpenTV passes 1000 stars; Codex as short-drama producer
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md
+- Updated: OpenTV / OpenDesign TV (nexu-io/opentv)
+
+## [2026-12-19] ingest | Vidu S3: real-time avatar, editing and game video models
+- Disposition: New; Disputed
+- Raw: raw/ai-video-creation/2026-12-19-vidu-s3-real-time-avatar-editing-game.md
+- Raw: raw/ai-video-creation/vidu-s3-readme.md
+- Updated: AI video creation tools compared
+
+## [2026-12-19] ingest | Where a solo AI-made game earns money: four platforms compared
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md
+
+## [2026-12-19] ingest | Don't generate the whole game first: an eight-stage AI game workflow
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md
+
+## [2026-12-19] ingest | awesome-gpt-6.3-astra-games: 295 browser games made with GPT-6.3 Astra
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-295-gpt-6.3-astra-browser-games.md
+- Raw: raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme.md
+
+## [2026-12-19] ingest | OpenBot: CopilotKit's self-hostable AI coworker workspace
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-18-openbot-self-hosted-ai-employee-workbench.md
+- Raw: raw/ai-coding-agents/openbot-readme.md
+
+## [2026-12-19] ingest | Scenario for Blender: cloud generation and MCP inside Blender
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-02-scenario-blender-plugin-ai-studio-in-blender.md
+- Raw: raw/ai-3d-and-motion/scenario-blender-plugin-readme.md
+- Updated: AI 3D and motion tools compared
+
+## [2026-12-19] ingest | Making real pixel-art games with AI: eight rules
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-17-how-to-make-real-pixel-art-games-with-ai.md
+
+## [2026-12-19] ingest | Rattle: Anthropic's language for AI-written, machine-proved code
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-19-rattle-ai-writes-code-and-proofs.md
+- Raw: raw/ai-coding-agents/rattle-readme.md
+
+## [2026-12-19] ingest | Astra 3D Studio and a 20-repo open 3D studio stack
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-19-20-open-source-tools-3d-studio.md
+- Raw: raw/ai-3d-and-motion/astra-3d-studio-readme.md
+
+## [2026-12-19] ingest | 电学实验沙盒: junior-high electricity lab sandbox
+- Disposition: New
+- Raw: raw/interactive-learning/2026-12-08-junior-high-electricity-lab-sandbox.md
+
+## [2026-12-19] ingest | 《卷尺人》 Tape Man: jam prototype to Steam
+- Disposition: New
+- Raw: raw/game-design-cases/2026-11-29-tape-man-from-game-jam-to-steam.md
+
+## [2026-12-19] ingest | Electronics 101: 68 lessons, idealised teaching model
+- Disposition: Update
+- Raw: raw/interactive-learning/2026-11-27-electronics-101-68-lessons-in-browser.md
+- Updated: Interactive 3D textbooks and learning sites
+
+## [2026-12-19] ingest | sand3d: 3D models as short Python programs for LLMs
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md
+- Raw: raw/ai-3d-and-motion/sand3d-readme.md
+- Updated: AI 3D and motion tools compared

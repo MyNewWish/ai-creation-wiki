@@ -68,3 +68,4 @@ All three need a reference voice you are authorised to use: a clean, single-spea
 
 - [VibeVoice (Microsoft)](vibevoice.md): long-form multi-speaker TTS with voice cloning, turn-based rather than full duplex
 - [mica-voice and a local Java voice lab](mica-voice-local-voice-lab.md)
+- [Ming Voice (JMS1717)](ming-voice.md), a local always-on assistant that gets ~0.23 s replies from a turn-based speech-to-speech model via speculation and rollback

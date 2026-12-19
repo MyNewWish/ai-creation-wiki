@@ -45,3 +45,6 @@ What each game is:
 - [Dirt Town](../game-design-cases/dirt-town.md), a hand-built solo hit carried by simulation depth
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), why launch spikes fade
 - [Roblox Build](roblox-build.md), the flood these hits stand out from
+- [tibo.dog and pstack](tibo-dog-pstack.md), poteto's four-day agent-built survivors game
+- [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), comparing four publishing routes
+- [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), a 295-entry list of browser games made with GPT-6.3 Astra, plus their public prompts
