@@ -23,3 +23,4 @@ pixelfx (patch-gg/pixelfx, MIT, JavaScript) is a library of **244 pixel-art effe
 ## See Also
 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
+- [Making real pixel-art games with AI](pixel-art-games-with-ai.md), eight rules (grid, scaling, palette, light, layers, motion, snapping, numbers)

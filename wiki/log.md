@@ -447,3 +447,7 @@
 - Raw: raw/ai-3d-and-motion/2026-12-02-scenario-blender-plugin-ai-studio-in-blender.md
 - Raw: raw/ai-3d-and-motion/scenario-blender-plugin-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-19] ingest | Making real pixel-art games with AI: eight rules
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-17-how-to-make-real-pixel-art-games-with-ai.md

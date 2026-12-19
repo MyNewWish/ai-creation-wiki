@@ -83,3 +83,4 @@ The author adds that the stages are not a rigid waterfall, and that small experi
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), hundreds of one-shot browser games, the pattern this essay warns against
+- [Making real pixel-art games with AI](pixel-art-games-with-ai.md), an art-direction spec written as numbers
