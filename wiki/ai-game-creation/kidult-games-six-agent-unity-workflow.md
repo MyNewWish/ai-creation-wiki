@@ -70,3 +70,4 @@ The article's one-evening suggestion: take the rule that keeps breaking. Have on
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Unity Spark](unity-spark.md), Unity's own chat-to-game tool
 - [tibo.dog and pstack](tibo-dog-pstack.md), agents gated by lint, TLA+ and replay checks while the human only play-tests
+- [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)

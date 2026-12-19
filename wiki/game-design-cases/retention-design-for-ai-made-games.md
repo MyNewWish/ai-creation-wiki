@@ -87,3 +87,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Century Games' casual horse racing](century-games-casual-horse-racing.md), how a big publisher funds the failures
 - [Roblox Build](../ai-game-creation/roblox-build.md), a million games a day and most unplayed
 - [Where a solo AI-made game earns money](four-platforms-for-solo-ai-games.md), platform shares, fees and tax for WeChat, Steam, App Store and Poki/CrazyGames
+- [Don't generate the whole game first: an eight-stage AI game workflow](../ai-game-creation/eight-stage-ai-game-workflow.md), vertical slice before scale

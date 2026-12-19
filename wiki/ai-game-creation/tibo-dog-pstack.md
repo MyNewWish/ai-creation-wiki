@@ -92,3 +92,4 @@ She turned down pstack's `interrogate` skill and said she might remove it. She n
 - [Claude Code Game Studios](claude-code-game-studios.md), a role-based agent studio, against pstack's check-based approach
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
+- [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)

@@ -427,3 +427,7 @@
 ## [2026-12-19] ingest | Where a solo AI-made game earns money: four platforms compared
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md
+
+## [2026-12-19] ingest | Don't generate the whole game first: an eight-stage AI game workflow
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md
