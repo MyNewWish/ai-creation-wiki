@@ -451,3 +451,8 @@
 ## [2026-12-19] ingest | Making real pixel-art games with AI: eight rules
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-17-how-to-make-real-pixel-art-games-with-ai.md
+
+## [2026-12-19] ingest | Rattle: Anthropic's language for AI-written, machine-proved code
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-19-rattle-ai-writes-code-and-proofs.md
+- Raw: raw/ai-coding-agents/rattle-readme.md

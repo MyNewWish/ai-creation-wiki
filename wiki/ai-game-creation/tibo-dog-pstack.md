@@ -93,3 +93,4 @@ She turned down pstack's `interrogate` skill and said she might remove it. She n
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
+- [Rattle (Anthropic)](../ai-coding-agents/rattle.md), a language where agents write code together with machine-checked proofs

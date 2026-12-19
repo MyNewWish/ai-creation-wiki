@@ -33,6 +33,7 @@ Coding-agent clients and control planes: tools that run, orchestrate and supervi
 |---------|---------|---------|
 | [T3 Code](ai-coding-agents/t3code.md) | MIT control plane for local coding agents (Claude Code, Codex, ACP…): one server, desktop/web/phone clients, worktrees, remote | 2026-12-10 |
 | [OpenBot (CopilotKit)](ai-coding-agents/openbot.md) | Self-hostable AI-coworker workspace: Bots with their own computers, tools and routines; any AG-UI agent (15 framework examples), MCP tools, Cedar policies, approvals, audit, take-over; MIT template but needs separately licensed CopilotKit Intelligence (free locally); example: a three-agent weekly repo-review team | 2026-12-19 |
+| [Rattle (Anthropic)](ai-coding-agents/rattle.md) | Apache-2.0 research-preview Rust-like dependently typed language: requires/ensures contracts in the AnTT proof assistant, proofs carried from MIR down to x86 bytes; demos: verified compiler, zlib (~1.5× libdeflate), ray tracer; not audited; proofs check rules, not whether rules are complete | 2026-12-19 |
 
 ## ai-game-creation
 
