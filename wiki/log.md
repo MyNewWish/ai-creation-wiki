@@ -431,3 +431,8 @@
 ## [2026-12-19] ingest | Don't generate the whole game first: an eight-stage AI game workflow
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md
+
+## [2026-12-19] ingest | awesome-gpt-6.3-astra-games: 295 browser games made with GPT-6.3 Astra
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-295-gpt-6.3-astra-browser-games.md
+- Raw: raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme.md

@@ -82,3 +82,4 @@ The author adds that the stages are not a rigid waterfall, and that small experi
 - [Sac's Little Prince: AI-assisted 3D game workflow](sac-little-prince-ai-3d-game-workflow.md)
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
+- [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), hundreds of one-shot browser games, the pattern this essay warns against
