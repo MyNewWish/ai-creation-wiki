@@ -48,3 +48,4 @@ What each game is:
 - [tibo.dog and pstack](tibo-dog-pstack.md), poteto's four-day agent-built survivors game
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), comparing four publishing routes
 - [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), a 295-entry list of browser games made with GPT-6.3 Astra, plus their public prompts
+- [Web game monetization platforms (11 routes)](../game-design-cases/web-game-monetization-platforms.md)

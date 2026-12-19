@@ -81,3 +81,4 @@ This article is by a Chinese solo developer who launched two WeChat mini games w
 - [Century Games (点点互动): mass-testing casual games](century-games-casual-horse-racing.md), the hit-rate view from a large studio
 - [Dirt Town (Skyturns)](dirt-town.md) and [Defilade (RBGames)](defilade.md), solo Steam successes
 - [OpenGame](../ai-game-creation/opengame.md), which can publish to WeChat Mini Games and CrazyGames
+- [Web game monetization platforms (11 routes)](web-game-monetization-platforms.md): CrazyGames Basic Launch, Poki Playtesting, Coolmath licensing, distribution networks and Arkadium

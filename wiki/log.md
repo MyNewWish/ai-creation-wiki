@@ -480,3 +480,7 @@
 - Raw: raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md
 - Raw: raw/ai-3d-and-motion/sand3d-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-19] ingest | Web game monetization platforms: 11 routes to a first payout
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-17-11-web-game-monetization-platforms.md
