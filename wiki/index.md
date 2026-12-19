@@ -31,6 +31,7 @@ Coding-agent clients and control planes: tools that run, orchestrate and supervi
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [T3 Code](ai-coding-agents/t3code.md) | MIT control plane for local coding agents (Claude Code, Codex, ACP…): one server, desktop/web/phone clients, worktrees, remote | 2026-12-10 |
+| [OpenBot (CopilotKit)](ai-coding-agents/openbot.md) | Self-hostable AI-coworker workspace: Bots with their own computers, tools and routines; any AG-UI agent (15 framework examples), MCP tools, Cedar policies, approvals, audit, take-over; MIT template but needs separately licensed CopilotKit Intelligence (free locally); example: a three-agent weekly repo-review team | 2026-12-19 |
 
 ## ai-game-creation
 

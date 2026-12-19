@@ -436,3 +436,8 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-18-295-gpt-6.3-astra-browser-games.md
 - Raw: raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme.md
+
+## [2026-12-19] ingest | OpenBot: CopilotKit's self-hostable AI coworker workspace
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-18-openbot-self-hosted-ai-employee-workbench.md
+- Raw: raw/ai-coding-agents/openbot-readme.md
