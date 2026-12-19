@@ -417,3 +417,9 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md
 - Updated: OpenTV / OpenDesign TV (nexu-io/opentv)
+
+## [2026-12-19] ingest | Vidu S3: real-time avatar, editing and game video models
+- Disposition: New; Disputed
+- Raw: raw/ai-video-creation/2026-12-19-vidu-s3-real-time-avatar-editing-game.md
+- Raw: raw/ai-video-creation/vidu-s3-readme.md
+- Updated: AI video creation tools compared

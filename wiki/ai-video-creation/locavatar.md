@@ -121,3 +121,4 @@ Three framings in the post need qualifying:
 - [FreeVideo](freevideo.md): another local video inference engine tuned for consumer GPUs
 - [IV Studio](iv-studio.md): local voices with lip-synced lines
 - [mica-voice and a local Java voice lab](../speech-and-voice/mica-voice-local-voice-lab.md): SenseVoice, Kokoro, ZipVoice and pyannote on CPU from Java
+- [Vidu S3 (Shengshu Technology and Tsinghua)](vidu-s3.md), the upstream model family, with Pro/Mini sizes, licence terms and benchmarks
