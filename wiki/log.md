@@ -441,3 +441,9 @@
 - Disposition: New
 - Raw: raw/ai-coding-agents/2026-12-18-openbot-self-hosted-ai-employee-workbench.md
 - Raw: raw/ai-coding-agents/openbot-readme.md
+
+## [2026-12-19] ingest | Scenario for Blender: cloud generation and MCP inside Blender
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-02-scenario-blender-plugin-ai-studio-in-blender.md
+- Raw: raw/ai-3d-and-motion/scenario-blender-plugin-readme.md
+- Updated: AI 3D and motion tools compared

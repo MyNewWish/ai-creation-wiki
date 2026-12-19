@@ -26,3 +26,4 @@ Blender Skills (arjun988/blender-skills, MIT) is a skill pack that turns Cursor,
 
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
+- [Scenario for Blender](scenario-blender-plugin.md), a Blender extension with cloud generation and a local MCP server for agents
