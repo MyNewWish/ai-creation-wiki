@@ -52,3 +52,4 @@ Code Any Shape instead trains a small dedicated model to write a constrained Ble
 - [Sculta](sculta.md)
 - [img2threejs](img2threejs.md)
 - [Blender Skills](blender-skills.md)
+- [sand3d (Sandflow)](sand3d.md): short, named-part Python modelling programs for LLMs, with six program datasets

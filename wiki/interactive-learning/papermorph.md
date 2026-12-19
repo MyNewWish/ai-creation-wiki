@@ -64,3 +64,4 @@ Audio is also cut per beat. The physics chapter has one file per topic, such as 
 - [huashu-art-motion](../ai-video-creation/huashu-art-motion.md): agent skill for explainer animation in code
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md)
 - [Papercraft](../ai-3d-and-motion/papercraft.md), a skill for pop-up paper scenes, pages and films
+- [电学实验沙盒](electricity-lab-sandbox.md)

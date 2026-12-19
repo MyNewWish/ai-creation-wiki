@@ -75,3 +75,4 @@ All of these come from the README and were not independently checked:
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
 - [Code Any Shape](code-any-shape.md), a 4B model that writes a constrained Blender DSL from an image
 - [OpenTV](../ai-video-creation/opentv.md), which uses Sculta for 3D blockouts of film shots
+- [sand3d (Sandflow)](sand3d.md): Apache-2.0 Python library over `bpy` with named parts and joints, aimed at the same LLM-modelling problem

@@ -67,3 +67,4 @@ The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop,
 - [cpp-3d-styles](cpp-3d-styles.md): 630 code-built 3D animation styles in C++
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [MotionHarness](motionharness.md), an agent workbench for editing code-built motion graphics
+- [Astra 3D Studio and a 20-repo open 3D studio stack](../ai-3d-and-motion/astra-3d-studio-and-20-tool-stack.md): the 3D-studio counterpart list

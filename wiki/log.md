@@ -456,3 +456,27 @@
 - Disposition: New
 - Raw: raw/ai-coding-agents/2026-12-19-rattle-ai-writes-code-and-proofs.md
 - Raw: raw/ai-coding-agents/rattle-readme.md
+
+## [2026-12-19] ingest | Astra 3D Studio and a 20-repo open 3D studio stack
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-19-20-open-source-tools-3d-studio.md
+- Raw: raw/ai-3d-and-motion/astra-3d-studio-readme.md
+
+## [2026-12-19] ingest | 电学实验沙盒: junior-high electricity lab sandbox
+- Disposition: New
+- Raw: raw/interactive-learning/2026-12-08-junior-high-electricity-lab-sandbox.md
+
+## [2026-12-19] ingest | 《卷尺人》 Tape Man: jam prototype to Steam
+- Disposition: New
+- Raw: raw/game-design-cases/2026-11-29-tape-man-from-game-jam-to-steam.md
+
+## [2026-12-19] ingest | Electronics 101: 68 lessons, idealised teaching model
+- Disposition: Update
+- Raw: raw/interactive-learning/2026-11-27-electronics-101-68-lessons-in-browser.md
+- Updated: Interactive 3D textbooks and learning sites
+
+## [2026-12-19] ingest | sand3d: 3D models as short Python programs for LLMs
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md
+- Raw: raw/ai-3d-and-motion/sand3d-readme.md
+- Updated: AI 3D and motion tools compared

@@ -51,3 +51,4 @@ A Steam reviewer with nearly 47 hours said motivation faded once the equipment g
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
 - [Defilade](defilade.md), another solo Steam hit from the same week
+- [《卷尺人》 Tape Man](tape-man.md): jam prototype to Steam puzzle game
