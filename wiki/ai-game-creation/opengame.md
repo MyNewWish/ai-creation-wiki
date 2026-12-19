@@ -95,3 +95,4 @@ Every asset layer has a zero-key fallback: procedural sprites, Web Audio synthes
 - [OpenMontage](../ai-video-creation/openmontage.md), which also builds on HyperFrames for video composition
 - [3AGameFactory-Motion](../ai-3d-and-motion/3agamefactory-motion.md), OpenDCAI's agentic rigging and motion framework from the GameFactory-3A repo
 - [OpenTV](../ai-video-creation/opentv.md), the same team's AI film workbench
+- [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), the economics of the WeChat and web-portal routes it publishes to

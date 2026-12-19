@@ -423,3 +423,7 @@
 - Raw: raw/ai-video-creation/2026-12-19-vidu-s3-real-time-avatar-editing-game.md
 - Raw: raw/ai-video-creation/vidu-s3-readme.md
 - Updated: AI video creation tools compared
+
+## [2026-12-19] ingest | Where a solo AI-made game earns money: four platforms compared
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md

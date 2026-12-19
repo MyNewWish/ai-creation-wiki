@@ -46,3 +46,4 @@ What each game is:
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), why launch spikes fade
 - [Roblox Build](roblox-build.md), the flood these hits stand out from
 - [tibo.dog and pstack](tibo-dog-pstack.md), poteto's four-day agent-built survivors game
+- [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), comparing four publishing routes
