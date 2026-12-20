@@ -34,3 +34,4 @@ It can feed a downstream storyboard/video tool such as [ArcReel](arcreel.md), [D
 ## See Also
 
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [shuohao-skills](shuohao-skills.md): novel-to-storyboard skills with script-checked quality gates

@@ -74,7 +74,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
-| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-20 |
+| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-one AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-20 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
 | [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
 | [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation | 2026-12-10 |
@@ -99,6 +99,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [OpenMontage](ai-video-creation/openmontage.md) | Agentic video production system where your coding agent is the orchestrator; pipelines, skills, governance, budgets | 2026-12-10 |
 | [PRINTFILM](ai-video-creation/printfilm.md) | Comic-drama and marketing short-video platform: script, storyboard, image-to-video, composite | 2026-12-10 |
 | [SeaArt (海艺互娱)](ai-video-creation/seaart.md) | Closed commercial AI image/video platform and community (6500万+ users): no own base model; open Flux/SDXL/Wan/HunyuanVideo plus resold Kling/Veo/GPT Image; earns from subscriptions, Stamina credits and a Remix/creator community | 2026-12-14 |
+| [shuohao-skills (eternityspring)](ai-video-creation/shuohao-skills.md) | Apache-2.0, agent-agnostic: seven short-drama skills from novel to H3/Seedance storyboard packs (outline, characters, character-refs, art, script, staging, storyboard); 60+6 quality gates checked by zero-dependency Node scripts, each with a breaking test (1559 assertions); draggable top-view opening staging; no API key; Chinese-first, macOS-only verified, author sells a paid studio | 2026-12-20 |
 | [Short-Drama Factory](ai-video-creation/short-drama-factory.md) | Script-only agent skill for Douyin/Hongguo short dramas with format tiers, genre tracks and automated compliance checks | 2026-12-10 |
 | [Story to Hand-drawn Video](ai-video-creation/story-to-handdrawn-video.md) | Skill + Remotion renderer turning Chinese stories into hand-drawn diary-comic animation | 2026-12-10 |
 | [Toonflow](ai-video-creation/toonflow-app.md) | MIT short-drama/comic video platform: infinite canvas, 3D previs, per-shot generation, MCP/A2A, plugins | 2026-12-10 |

@@ -76,3 +76,4 @@ A second choice, the purpose, decides the kind of film:
 - [Free repos for a code-built film studio](free-repos-film-studio-list.md)
 - [Papercraft](../ai-3d-and-motion/papercraft.md): another deterministic three.js-to-MP4 skill
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [shuohao-skills](shuohao-skills.md): short-drama skills whose quality gates are code

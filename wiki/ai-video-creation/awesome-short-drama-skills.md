@@ -27,3 +27,4 @@ Unusually for an awesome-list, it runs **blind comparisons**:
 
 - [Short-Drama Factory](short-drama-factory.md), a script-only skill of this kind
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [shuohao-skills](shuohao-skills.md): the top full-pipeline entry, with 60+ script-checked quality gates

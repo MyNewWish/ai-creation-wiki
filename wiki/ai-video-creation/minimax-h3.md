@@ -40,3 +40,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [SeaArt (海艺互娱)](seaart.md): commercial platform that offers MiniMax H3 among many hosted models
 - [OpenTV](opentv.md), which routes cheap shot rendering to MiniMax H3
+- [shuohao-skills](shuohao-skills.md): storyboard skill exporting H3 production packs

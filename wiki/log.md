@@ -500,3 +500,9 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap.md
 - Updated: OpenTV / OpenDesign TV
+
+## [2026-12-20] ingest | shuohao-skills: AI short-drama skills with script-checked quality gates
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-20-shuohao-skills-script-quality-gates.md
+- Raw: raw/ai-video-creation/shuohao-skills-readme.md
+- Updated: AI video creation tools compared

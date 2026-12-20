@@ -74,3 +74,4 @@ The "10× cheaper" claim compares the cheapest mix with closed studios. A launch
 - [连镜 (video-canvas)](video-canvas.md), another canvas workbench for short dramas
 - [Toonflow](toonflow-app.md)
 - [MiniMax H3](minimax-h3.md)
+- [shuohao-skills](shuohao-skills.md): agent skills from novel to H3/Seedance storyboard packs
