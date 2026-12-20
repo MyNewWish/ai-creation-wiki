@@ -484,3 +484,8 @@
 ## [2026-12-19] ingest | Web game monetization platforms: 11 routes to a first payout
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-17-11-web-game-monetization-platforms.md
+
+## [2026-12-20] ingest | Defilade: the musician developer and behaviour-tree soldiers
+- Disposition: Update
+- Raw: raw/game-design-cases/2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers.md
+- Updated: Defilade (RBGames)
