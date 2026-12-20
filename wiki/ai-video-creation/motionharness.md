@@ -65,3 +65,4 @@ The author's habits for less rework:
 - [huashu-art-motion](huashu-art-motion.md), agent-drawn art-style animation
 - [OpenMontage](openmontage.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model

@@ -21,3 +21,4 @@ story-to-handdrawn-video (gnipbao/story-to-handdrawn-video, MIT) is an agent ski
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [huashu-art-motion](huashu-art-motion.md)
 - [cs-board](cs-board.md)
+- [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model

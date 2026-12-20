@@ -489,3 +489,14 @@
 - Disposition: Update
 - Raw: raw/game-design-cases/2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers.md
 - Updated: Defilade (RBGames)
+
+## [2026-12-20] ingest | cinecode: an agent skill that renders films from code
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-18-cinecode-skill-renders-animated-films-in-code.md
+- Raw: raw/ai-video-creation/cinecode-readme.md
+- Updated: AI video creation tools compared
+
+## [2026-12-20] ingest | OpenDesign TV launch-day review: shipped today vs roadmap
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap.md
+- Updated: OpenTV / OpenDesign TV

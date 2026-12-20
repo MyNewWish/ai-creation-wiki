@@ -1,8 +1,8 @@
 # OpenTV / OpenDesign TV (nexu-io/opentv)
 
-> Sources: nexu-io, opentv GitHub README and repository files, collected 2026-12-17; AI导航 (WeChat), "OpenDesign TV：把短剧生产线搬上画布的开源 AI 影视工作台", 2026-12-17; 终将Ai行 (WeChat), GitHub突破1000 Star！开源AI短剧工作台OpenTV, 2026-12-18
-> Raw: [opentv-readme](../../raw/ai-video-creation/opentv-readme.md); [2026-12-17-opendesign-tv-open-source-ai-film-canvas](../../raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md); [2026-12-18-opentv-1000-stars-codex-short-drama](../../raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md)
-> Updated: 2026-12-18
+> Sources: nexu-io, opentv GitHub README and repository files, collected 2026-12-17; AI导航 (WeChat), "OpenDesign TV：把短剧生产线搬上画布的开源 AI 影视工作台", 2026-12-17; 终将Ai行 (WeChat), GitHub突破1000 Star！开源AI短剧工作台OpenTV, 2026-12-18; AI老算盘 (WeChat), 刚开源就把 Higgsfield 和 LibTV 掀了，这个影视工作台有点东西。, 2026-12-16
+> Raw: [opentv-readme](../../raw/ai-video-creation/opentv-readme.md); [2026-12-17-opendesign-tv-open-source-ai-film-canvas](../../raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md); [2026-12-18-opentv-1000-stars-codex-short-drama](../../raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md); [2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap](../../raw/ai-video-creation/2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap.md)
+> Updated: 2026-12-20
 
 ## Overview
 
@@ -32,15 +32,16 @@ Cost of one 60-second episode, in model calls only (no rework, no labour):
 
 | Setup | Cost per episode |
 |---|---|
+| Cloud flagships (Runway / Artlist) | $25–$50+ |
 | Closed canvas studios (Higgsfield / OpenArt / LibTV) | $15–$25+ (the article quotes $15–50) |
 | Seedance 2.5 flagship baseline | about $8.50 |
 | OpenTV standard mix (HappyWan, MAGI-2) | about $3.00–$5.10 |
 | OpenTV 1/10-cost mix (MiniMax H3 + Nano Banana 3) | about $1.50–$3.50 |
 
-The "10× cheaper" claim compares the cheapest mix with closed studios. A local MiniMax H3 / ComfyUI runtime at $0 per second is still on the roadmap.
+The "10× cheaper" claim compares the cheapest mix with closed studios. A launch-day review (AI老算盘) checked this table and found that it adds up at the cloud-API level: the savings come from BYOK with no platform markup, plus parallel jobs across several keys. A local MiniMax H3 / ComfyUI runtime at $0 per second is still on the roadmap.
 
 > **Status: Disputed**
-> The 2026-12-17 WeChat article says 41 MCP tools, 600+ models and 17 skills. The README collected the same day (commit of 2026-12-17) says 49 MCP tools and 631+ models, and the repo holds 18 skill folders, of which the README's roadmap table calls "3 built-in Skills" shipped today. The project is moving fast; prefer the README figures. A second WeChat article (终将Ai行, 12月18日) also cites 49项 MCP tools and 210多个模板 from the latest official material, which supports the README figures.
+> The 2026-12-17 WeChat article (and the 12月16日 launch-day review) says 41 MCP tools, 600+ models and 17 skills. The README collected the same day (commit of 2026-12-17) says 49 MCP tools and 631+ models, and the repo holds 18 skill folders, of which the README's roadmap table calls "3 built-in Skills" shipped today. The project is moving fast; prefer the README figures. A second WeChat article (终将Ai行, 12月18日) also cites 49项 MCP tools and 210多个模板 from the latest official material, which supports the README figures.
 
 ## Agent integration
 
@@ -50,6 +51,15 @@ The "10× cheaper" claim compares the cheapest mix with closed studios. A local 
 - **Running from source.** Needs Node.js ≥ 22.19.0 and FFmpeg/FFprobe.
 
 ## Caveats
+
+- **Shipped today vs. roadmap.** The launch-day review read the README's "Shipped Today vs. Roadmap" table, which the README itself confirms:
+  - Only 4 built-in templates ship today, plus Save Any Canvas and `.opentv.zip`. The TOP 100 drama, comic and ad templates are roadmap items, even though the README advertises 210+ templates.
+  - Today's dedicated LLM nodes are `text`, `script` and `director`.
+  - GPT-6.3 Astra frame reading and Sculta/Blender blockout *rendering* are listed as in progress. However, the README also lists the `opentv-3d-sculta` skill and `opentv_build_3d_sculta` MCP tools, so some Sculta blocking appears to exist already.
+
+  The review's advice: worth installing as a local scheduler if you already run a short-drama pipeline with a coding agent and API keys; beginners should wait a couple of weeks.
+- **Launch-day state.** On release day the repo had 89 stars and an empty Issues list. The marketing claims 48 小时 and 25 万行代码, so expect early bugs. The review links the repo as `nexu-io/opendesign-tv`; the README was collected from `nexu-io/opentv`.
+- **Packaging.** Native installers exist for macOS (Apple silicon and Intel) and Windows.
 
 - **Adoption.** As of 12月18日 the repo had passed 1000 GitHub stars, per 终将Ai行.
 - **Not free, not one-click.** Video model calls, agent quotas and local hardware all cost money, and script, taste and production experience still decide quality. That article suggests starting with a 15至30秒 original short to check character consistency, image quality and real cost before a full drama.
