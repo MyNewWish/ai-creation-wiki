@@ -517,3 +517,9 @@
 - Raw: raw/ai-3d-and-motion/2026-11-26-trellis-2-3-second-pbr-3d-with-training-code.md
 - Raw: raw/ai-3d-and-motion/trellis-2-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-21] ingest | GNM: Google's Apache-2.0 3D head model with monocular fitting
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-20-google-gnm-3d-head-model-teeth-and-tongue.md
+- Raw: raw/ai-3d-and-motion/gnm-readme.md
+- Updated: AI 3D and motion tools compared
