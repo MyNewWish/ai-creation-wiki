@@ -630,3 +630,9 @@
 - Raw: raw/ai-video-creation/lemo-animi-readme.md; raw/ai-video-creation/2026-12-21-lemo-animi-one-line-stop-motion.md
 - Created: lemo-animi
 - Cascade: AI video creation tools compared (row), cinecode, Story to Hand-drawn Video, huashu-art-motion, Papercraft (See Also)
+
+## [2026-12-21] ingest | CurseForge creator rewards
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-21-curseforge-creator-rewards-real-ledger.md
+- Created: CurseForge creator rewards
+- Cascade: 小猫补光灯, TRELLIS.2 (See Also)

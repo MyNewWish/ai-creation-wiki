@@ -33,3 +33,4 @@ His own framing is that people who know a business can't build, and people who c
 
 - [The first AI app casualties (14 projects)](first-ai-app-casualties.md)
 - [Viral AI-made web games](../ai-game-creation/viral-ai-made-web-games-2026.md)
+- [CurseForge creator rewards](../game-design-cases/curseforge-creator-rewards.md): long-tail income from free game mods and custom content

@@ -69,3 +69,4 @@ The article's point for small game teams: you can fine-tune on your own asset li
 - [img2threejs](img2threejs.md): image to procedural Three.js, an alternative to generated meshes
 - [Code Any Shape](code-any-shape.md): image to editable Blender code
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [CurseForge creator rewards](../game-design-cases/curseforge-creator-rewards.md): a channel that pays for small game assets
