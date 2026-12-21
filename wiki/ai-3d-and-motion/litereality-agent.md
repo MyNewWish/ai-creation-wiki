@@ -65,3 +65,4 @@ The data was 10 self-captured indoor scenes with 620 camera views: offices, meet
 - [3D Model Anything (Wes Bos)](3d-model-anything.md): open-source iPhone LiDAR + RoomPlan capture with an agent rebuilding a Three.js room by comparing renders with the original photos
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Sculta](sculta.md)
+- [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code

@@ -511,3 +511,9 @@
 - Disposition: New
 - Raw: raw/ai-game-creation/2026-12-04-aaaworld-how-far-from-aaa-games-single-prompt.md
 - Raw: raw/ai-game-creation/aaaworld-readme.md
+
+## [2026-12-21] ingest | TRELLIS.2: image-to-3D with PBR materials and training code
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-26-trellis-2-3-second-pbr-3d-with-training-code.md
+- Raw: raw/ai-3d-and-motion/trellis-2-readme.md
+- Updated: AI 3D and motion tools compared

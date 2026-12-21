@@ -53,3 +53,4 @@ Code Any Shape instead trains a small dedicated model to write a constrained Ble
 - [img2threejs](img2threejs.md)
 - [Blender Skills](blender-skills.md)
 - [sand3d (Sandflow)](sand3d.md): short, named-part Python modelling programs for LLMs, with six program datasets
+- [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code

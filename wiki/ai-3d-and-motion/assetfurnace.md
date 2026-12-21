@@ -29,3 +29,4 @@ Very fast: 0.4.0 (2026-10-08) added rigged characters, and 0.7.0 (2026-12-03) ad
 
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [img2threejs](img2threejs.md)
+- [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code
