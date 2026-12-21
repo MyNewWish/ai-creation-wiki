@@ -71,6 +71,14 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
 | [Viral AI-made web games (late 2026)](ai-game-creation/viral-ai-made-web-games-2026.md) | Six instant-play browser hits from a WeChat roundup: Aftershock, Saltline (one Fable 5.2 prompt, 8 hours, 1.4MB HTML), Swingverse, 1 in 8 billion (Claude, 4 hours), Streamer Brawl, hand-made Baper Rasta; traction figures unverified | 2026-12-17 |
 
+## ai-industry
+
+Market shifts around AI apps and tools: shutdowns, pivots, acquisitions and what they mean for creators.
+
+| Article | Summary | Updated |
+|---------|---------|---------|
+| [The first AI app casualties (14 projects)](ai-industry/first-ai-app-casualties.md) | One-infographic list of 14 AI star products shut down, pivoted, bankrupt or absorbed: Sora standalone app, Atlas, Notion Mail, Arc, Neeva, Yupp, Rabbit R1, Humane, Relay, Character.ai (bankruptcy), Tome→CRM, Jasper→B2B, Rewind→Meta, Pi→Microsoft; unverified, no per-item sources | 2026-12-21 |
+
 ## ai-video-creation
 
 AI video, short-drama and film-making tools: agent pipelines, drama workbenches, desktop studios and the models behind them.

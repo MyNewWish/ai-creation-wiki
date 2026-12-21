@@ -541,3 +541,7 @@
 ## [2026-12-21] ingest | Casual-game mechanic mashups (一周游语 Vol.168)
 - Disposition: New
 - Raw: raw/game-design-cases/2026-11-27-weekly-casual-games-vol-168-smash-fest-likes.md
+
+## [2026-12-21] ingest | The first AI app casualties: 14 shutdowns, pivots and acqui-hires
+- Disposition: New (new topic: ai-industry)
+- Raw: raw/ai-industry/2026-12-18-first-ai-app-casualties-14-star-projects.md
