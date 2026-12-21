@@ -2,7 +2,7 @@
 
 > Sources: 游侠精灵 (WeChat), "没碰一行代码！Unity工程师用AI，10分钟做出手游核心玩法", 2026-12-17 (based on Unity's December 15 contest recap and Unity Play pages)
 > Raw: [2026-12-17-unity-spark-internal-ai-game-jam-winners](../../raw/ai-game-creation/2026-12-17-unity-spark-internal-ai-game-jam-winners.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -47,3 +47,4 @@ Spark is Unity's own hosted chat-to-game route. Agents can also drive the full e
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), the human playtest gate in a hand-built harness
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), the case for validating feel before content volume
 - [Roblox Build](roblox-build.md), prompt-to-game for players at platform scale
+- [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): Unity 中国 agent; design doc to itch.io demo; four-part change briefs

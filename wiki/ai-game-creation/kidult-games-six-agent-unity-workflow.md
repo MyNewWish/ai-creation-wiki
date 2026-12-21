@@ -2,7 +2,7 @@
 
 > Sources: 游侠精灵 (WeChat), "一个人带6个AI做手游，策划、程序、UI和测试怎么分工？", 2026-12-16
 > Raw: [2026-12-16-kidult-games-six-ai-agents-unity-mobile-games](../../raw/ai-game-creation/2026-12-16-kidult-games-six-ai-agents-unity-mobile-games.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -71,3 +71,4 @@ The article's one-evening suggestion: take the rule that keeps breaking. Have on
 - [Unity Spark](unity-spark.md), Unity's own chat-to-game tool
 - [tibo.dog and pstack](tibo-dog-pstack.md), agents gated by lint, TLA+ and replay checks while the human only play-tests
 - [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
+- [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): Unity 中国 agent; design doc to itch.io demo; four-part change briefs

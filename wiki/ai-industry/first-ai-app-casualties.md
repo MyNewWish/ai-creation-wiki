@@ -45,3 +45,4 @@ For creators the list matters for two reasons. Several entries are tools people 
 - [Where a solo AI-made game earns money (4 platforms)](../game-design-cases/four-platforms-for-solo-ai-games.md): business models for small AI-made products
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md): AI made development easy but not design
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md): open tools that don't depend on one vendor's app
+- [小猫补光灯](kitten-fill-light-app.md): a copied app that won anyway, by staying close to users

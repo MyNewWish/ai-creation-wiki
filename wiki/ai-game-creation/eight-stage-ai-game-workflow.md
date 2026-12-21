@@ -2,7 +2,7 @@
 
 > Sources: 宠物归宿朵朵, “用 AI 做游戏，千万不要上来就生成完整游戏”, 2026-12-19
 > Raw: [2026-12-19-dont-generate-the-whole-game-eight-stages](../../raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -85,3 +85,4 @@ The author adds that the stages are not a rigid waterfall, and that small experi
 - [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), hundreds of one-shot browser games, the pattern this essay warns against
 - [Making real pixel-art games with AI](pixel-art-games-with-ai.md), an art-direction spec written as numbers
 - [AAAWorld](aaaworld.md): benchmark evidence that player feedback beats checklist self-scoring when revising AI-made games
+- [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): Unity 中国 agent; design doc to itch.io demo; four-part change briefs

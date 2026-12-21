@@ -2,7 +2,7 @@
 
 > Sources: 轩窗拾瑾 (WeChat), "不会代码，AI造出百万访问游戏，你敢信？下面游戏你玩过几个", 2026-12-17
 > Raw: [2026-12-17-six-viral-web-games-ai-made](../../raw/ai-game-creation/2026-12-17-six-viral-web-games-ai-made.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -50,3 +50,4 @@ What each game is:
 - [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), a 295-entry list of browser games made with GPT-6.3 Astra, plus their public prompts
 - [Web game monetization platforms (11 routes)](../game-design-cases/web-game-monetization-platforms.md)
 - [《沙威玛传奇》 Shawarma Legend](../game-design-cases/shawarma-legend.md): solo cooking game whose AI-cloned multilingual greeting went viral in China
+- [小猫补光灯](../ai-industry/kitten-fill-light-app.md): no-code app, 小红书 posts as the launch engine

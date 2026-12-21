@@ -559,3 +559,20 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/2026-11-28-godogen-from-idea-to-playable-game.md
 - Updated: Godogen
+
+## [2026-12-21] ingest | Defilade: sales estimate and AI acceptance
+- Disposition: Update
+- Raw: raw/game-design-cases/2026-12-18-defilade-sales-and-ai-acceptance.md
+- Updated: Defilade
+
+## [2026-12-21] ingest | TJ Codely in Unity: 《豆豆 Dusty》
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-11-27-tj-codely-unity-dusty-zero-code-game.md
+- Created: TJ Codely in Unity: 《豆豆 Dusty》
+- Cascade: Unity Spark, Kidult six-agent Unity workflow, Eight-stage workflow, AI game creation tools compared (See Also)
+
+## [2026-12-21] ingest | 小猫补光灯 fill-light app
+- Disposition: New
+- Raw: raw/ai-industry/2026-12-15-kitten-fill-light-app-four-steps.md
+- Created: 小猫补光灯
+- Cascade: First AI app casualties, Viral AI-made web games (See Also)

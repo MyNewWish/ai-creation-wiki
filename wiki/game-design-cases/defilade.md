@@ -1,8 +1,8 @@
 # Defilade (RBGames): a solo-developed RTS tops Steam
 
-> Sources: 游戏陀螺 (WeChat), "一人做RTS登顶Steam畅销榜，我们正式进入了"对话即可做游戏"时代", 2026-12-16; 游戏葡萄 (WeChat), 全球畅销榜Top 1新游仅一人开发：他一边全球音乐巡演，一边做游戏？, 2026-12-19
-> Raw: [2026-12-16-defilade-solo-rts-tops-steam](../../raw/game-design-cases/2026-12-16-defilade-solo-rts-tops-steam.md); [2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers](../../raw/game-design-cases/2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers.md)
-> Updated: 2026-12-20
+> Sources: 游戏陀螺 (WeChat), "一人做RTS登顶Steam畅销榜，我们正式进入了"对话即可做游戏"时代", 2026-12-16; 游戏葡萄 (WeChat), 全球畅销榜Top 1新游仅一人开发：他一边全球音乐巡演，一边做游戏？, 2026-12-19; 游漫天下事 (WeChat), RTS《掩蔽》两天登顶 Steam 榜，做它的就一个人, 2026-12-18
+> Raw: [2026-12-16-defilade-solo-rts-tops-steam](../../raw/game-design-cases/2026-12-16-defilade-solo-rts-tops-steam.md); [2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers](../../raw/game-design-cases/2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers.md); [2026-12-18-defilade-sales-and-ai-acceptance](../../raw/game-design-cases/2026-12-18-defilade-sales-and-ai-acceptance.md)
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -13,6 +13,8 @@ A second article (游戏葡萄) adds who made it and how. RBGames is Reinhardt, 
 ## Results
 
 - **Launch:** peak concurrent players 16,195; over a thousand Steam reviews at 84% positive (Very Positive).
+- **Sales (third article):** SteamDB estimated 六万份出头 (just over 60,000) copies in the first two days. At 19美元 that is over 百万美元 (one million dollars). This is an estimate, not a figure from the developer.
+- **Reviews slipping:** reports on the 16th had it at 特别好评 (Very Positive) with 一千五百多条 reviews. By the 18th the positive rate was 78%, with over a fifth of reviews negative.
 - **Wishlists:** the store page went live on 2026年9月21日. It gathered 100K (10万) wishlists in two weeks and over 200K (20万) before launch, all without ad spend.
 - **Wishlist pace (second article):**
   - 2万 within a day and a half;
@@ -63,6 +65,9 @@ A second article (游戏葡萄) adds who made it and how. RBGames is Reinhardt, 
 - **Hand-made:** all soldier and vehicle models; about 99% of animation is motion capture; most explosions and smoke come from an in-house particle tool.
 - **AI-assisted:** some text, building assets, translation, and a few effects and animations. No real-time AI-generated content runs in the game.
 - **Disputed by players.** The disclosure names no models and does not mention AI coding. Some Reddit players suspect "vibe coding" and say the UI text reads like Claude-style LLM writing. Others say they don't mind if the game fills a real gap.
+
+- **Explosions tuned, not generated.** Per the developer's statement, most explosions and smoke are simulated by his own 3D particle software. AI was used only to tune them against footage of real explosions.
+- **Industry voices shrugged.** Cliff Bleszinski (Gears of War) tweeted that he had predicted someone would make a great game with AI and players would suddenly stop caring, and that this might be the moment. Daniel Vávra (Mafia, Kingdom Come: Deliverance) asked whether anti-AI voices speak for players or a loud minority, and called the game excellent. The third article notes the comment sections were mostly calm. Its view is that whether a game is fun comes first and whether it used AI comes after. A small developer complaining that nobody played their "AI game" got the top reply 「别怪人家ai，你这游戏，我看了也不想玩」 (don't blame the AI; I wouldn't play your game either).
 
 ## Risks the article flags
 
