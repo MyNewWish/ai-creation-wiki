@@ -34,3 +34,4 @@ Three.js Game Skills (majidmanzarpour/threejs-game-skills, MIT) is a shared pack
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Godogen](godogen.md)
 - [img2threejs](../ai-3d-and-motion/img2threejs.md)
+- [AAAWorld](aaaworld.md)

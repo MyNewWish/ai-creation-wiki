@@ -62,3 +62,4 @@ The prompts show two styles:
 - [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
+- [AAAWorld](aaaworld.md): human-rated benchmark of one-prompt Three.js games (GPT-6 Astra, Opus 5.5, Fable 5.2)

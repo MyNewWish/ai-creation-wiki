@@ -101,3 +101,4 @@ Roblox ships the same idea to players at platform scale with [Roblox Build](robl
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md), the same bring-your-own-agent/MCP pattern applied to video
+- [AAAWorld](aaaworld.md): benchmark for one-prompt game generation, with human ratings

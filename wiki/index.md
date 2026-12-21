@@ -43,6 +43,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [AAAWorld (Cardinal AI Lab, NUS)](ai-game-creation/aaaworld.md) | Benchmark: 1,001 Steam-referenced tasks → original Three.js scenes, rated by 63 vetted players (11,794 ratings, RA 0–100 + four S–D dimensions); GPT-6 Astra tops single-prompt RA, Fable 5.2 tops Elo; checklist Auto vs human Spearman 0.174; only player feedback steadily improves revisions (+5.06), Auto-driven self-improvement hurts (−3.35); trained GRA reviewer MAE ~7 | 2026-12-21 |
 | [AI game creation tools compared](ai-game-creation/ai-game-creation-tools-compared.md) | Game-Anything vs OhMyGame vs OpenGame; third-party OhMyGame vs OpenGame vs Claude Code Game Studios pick by engine/code axes; plus the wider agent toolchain: skill packs, engine bridges, effects, modding, and the traditional Tripo/Blender/Unity route and hand-built Unity agent harnesses Unity Spark and Roblox Build | 2026-12-18 |
 | [AnfoGame (longjiahui/ai-godot)](ai-game-creation/anfogame.md) | Windows Godot workbench: chat with an agent on the left, play the real embedded game on the right; bundles Godot AI + Cline SDK; 1-star, unverified | 2026-12-11 |
 | [Awesome GameDev Agent Skills](ai-game-creation/awesome-gamedev-agent-skills.md) | 79 game-dev skills + router across 12 engines, pinned to current engine releases; model-graded routing eval by group; no image/video generation, some paid MCP skills | 2026-12-14 |

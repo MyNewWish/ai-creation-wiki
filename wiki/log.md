@@ -506,3 +506,8 @@
 - Raw: raw/ai-video-creation/2026-12-20-shuohao-skills-script-quality-gates.md
 - Raw: raw/ai-video-creation/shuohao-skills-readme.md
 - Updated: AI video creation tools compared
+
+## [2026-12-21] ingest | AAAWorld: a human-rated benchmark for one-prompt game generation
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-04-aaaworld-how-far-from-aaa-games-single-prompt.md
+- Raw: raw/ai-game-creation/aaaworld-readme.md
