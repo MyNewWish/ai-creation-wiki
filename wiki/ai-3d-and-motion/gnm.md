@@ -55,3 +55,4 @@ Google says the models were trained only on consented or synthetic data. It also
 - [Motion2MixamoRig](motion2mixamorig.md): video motion retargeted onto rigged characters
 - [Kimodo](kimodo.md): body motion generation
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Humanoit](humanoit.md): browser editor for whole characters (body, face, strand hair, pattern clothing), MCP-drivable

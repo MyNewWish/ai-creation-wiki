@@ -576,3 +576,9 @@
 - Raw: raw/ai-industry/2026-12-15-kitten-fill-light-app-four-steps.md
 - Created: 小猫补光灯
 - Cascade: First AI app casualties, Viral AI-made web games (See Also)
+
+## [2026-12-21] ingest | Humanoit browser 3D character editor
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/humanoit-readme.md; raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md
+- Created: Humanoit
+- Cascade: AI 3D and motion tools compared (row), GNM, Motion2MixamoRig, Kimodo (See Also)

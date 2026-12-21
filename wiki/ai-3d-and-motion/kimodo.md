@@ -2,7 +2,7 @@
 
 > Sources: NVIDIA Toronto AI Lab (nv-tlabs), kimodo GitHub README and repository metadata, collected 2026-12-10
 > Raw: [kimodo-readme](../../raw/ai-3d-and-motion/kimodo-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -29,3 +29,4 @@ Kimodo (nv-tlabs/kimodo, Apache-2.0 code) is a **ki**nematic **mo**tion **d**iff
 
 - [MotionBricks](motionbricks.md), NVIDIA's real-time motion model on the same SOMA body
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Humanoit](humanoit.md): browser character editor exporting rigged and animation GLBs
