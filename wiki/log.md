@@ -545,3 +545,12 @@
 ## [2026-12-21] ingest | The first AI app casualties: 14 shutdowns, pivots and acqui-hires
 - Disposition: New (new topic: ai-industry)
 - Raw: raw/ai-industry/2026-12-18-first-ai-app-casualties-14-star-projects.md
+
+## [2026-12-21] ingest | 3AGameFactory-Motion: baselines, framework score and game-use advice
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-08-3agamefactory-motion-rigging-and-motion-for-games.md
+- Updated: 3AGameFactory-Motion (OpenDCAI)
+
+## [2026-12-21] ingest | Dear Passengers: 2 million wishlists and a video-first Android UA playbook
+- Disposition: New
+- Raw: raw/game-design-cases/2026-10-23-dear-passengers-wishlists-and-android-ua.md

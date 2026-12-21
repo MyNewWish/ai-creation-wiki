@@ -1,0 +1,17 @@
+# 一句话给角色绑骨骼、生成动作，北大开源Agentic 3D动画框架！
+
+> Source: https://mp.weixin.qq.com/s/00bgQO4b-VduZpxbRRSA4g (WeChat article by 游侠精灵)
+> Collected: 2026-12-21
+> Published: 2026-12-08
+
+> **Note:** The full article is copyrighted by its author and is not reproduced here. This file keeps the facts the wiki cites, paraphrased in English, with names and numbers verbatim. The article reuses paper figures by Bohan Zeng et al. under CC BY 4.0 and links arxiv.org/html/2611.30013v1 and github.com/OpenDCAI/GameFactory-3A.
+
+## Facts
+
+- Research from Peking University, NTU, CAS Institute of Automation, Tencent Hunyuan and others: 850 项 animation tasks on 50 个 3D assets, six asset types (humanoid, multi-legged, winged, mechanical…). Motion comparisons use a provided reference skeleton to separate rig quality from motion orchestration.
+- Combo task (left punch, right punch, turning back-kick within 2.2 秒): dedicated motion model route used GPT-6.1 Sol with MoMask — guard and crouch, no turning back-kick; video route used Seedance 2.5 to generate motion video, recovered with DuoMo — leg lift and lunge but the first two punches missing; Claude directly — unnatural poses and interpenetration; Claude plus the motion framework (LLM writes per-phase targets, program solves each frame) — guard, two punches, turn, back-kick, recovery.
+- Scorpion task: circle a target halfway, claws open toward the centre, stab twice toward the centre en route. Claude alone: near half-circle route but tail stays curled up; video recovery and UniMate groups moved only a short way; with the framework the half-circle route is kept and the tail shows an inward, downward strike. The figure shows key poses only; the full two stabs and timing need checking in continuous playback.
+- Game use example (the article's illustration, not the paper's): for a scorpion boss, delay the second tail stab to give players more dodge time by changing that phase's timing and letting the executor re-solve, then realign hit detection, sound and effects.
+- Rigging pipeline for a bare mesh: (1) view the model from several angles to label body, tail and moving parts, joints and bone chains — a nine-tailed fox's tails overlap from the front, top view separates them; (2) rebuild a 3D skeleton and compute skin weights — soft parts bend along bone chains, rigid parts like a door panel rotate as a whole around a hinge; (3) write the instruction as phased motion — route, moving part, target position, trigger time — the executor solves poses and checks contact and interpenetration on the deformed mesh; (4) export animated GLB and verify in the project — foot sliding, readable anticipation, recovery back to idle, collision and damage triggers.
+- Scores on 422 numeric-constraint tasks (Claude groups, 100-point, reference skeleton): dedicated motion model 7.36, video recovery 11.00, Claude direct 47.03, with the motion framework 50.72. In a humanoid-only comparison, MotionBricks with trajectory guidance scored 49.09 overall.
+- Advice: standard humanoid actions — try dedicated motion models first; to explore performance and rhythm, video is more intuitive but check extraction completeness; odd bosses, mechanical props, or combos that must trigger on a beat — prefer methods with explicit trajectory, joint and timing controls. The real test is whether a designer's "make the second hit later" can be found, changed, synced with damage and re-exported to the same skeleton.

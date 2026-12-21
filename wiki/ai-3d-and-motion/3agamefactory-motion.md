@@ -1,14 +1,14 @@
 # 3AGameFactory-Motion (OpenDCAI)
 
-> Sources: 智猩猩AI (contributed by the PKU OpenDCAI team), 2026-12-05
-> Raw: [2026-12-05-3agamefactory-motion-agentic-rigging-and-motion](../../raw/ai-3d-and-motion/2026-12-05-3agamefactory-motion-agentic-rigging-and-motion.md)
-> Updated: 2026-12-11
+> Sources: 智猩猩AI (contributed by the PKU OpenDCAI team), 2026-12-05; 游侠精灵 (WeChat), 一句话给角色绑骨骼、生成动作，北大开源Agentic 3D动画框架！, 2026-12-08
+> Raw: [2026-12-05-3agamefactory-motion-agentic-rigging-and-motion](../../raw/ai-3d-and-motion/2026-12-05-3agamefactory-motion-agentic-rigging-and-motion.md); [2026-12-08-3agamefactory-motion-rigging-and-motion-for-games](../../raw/ai-3d-and-motion/2026-12-08-3agamefactory-motion-rigging-and-motion-for-games.md)
+> Updated: 2026-12-21
 
 ## Overview
 
 3AGameFactory-Motion is an agentic framework that rigs a 3D asset and generates controlled motion for it from one natural-language instruction. It comes from a paper, *3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets*. Peking University wrote it together with Nanyang Technological University, the CAS Institute of Automation, Tencent Hunyuan and others. The paper compares three ways of generating 3D animation and concludes that an LLM writing a motion program works best. It also introduces a benchmark, DivDynBench. The framework is implemented in the open-source 3AGameFactory repository.
 
-- Paper: huggingface.co/papers/2611.30013
+- Paper: huggingface.co/papers/2611.30013 (also arxiv.org/html/2611.30013v1)
 - Code: github.com/OpenDCAI/GameFactory-3A
 
 ## The wider 3AGameFactory project
@@ -32,6 +32,15 @@ Numeric accuracy was compared with the same reference skeleton and Claude in the
 | Dedicated motion model | 7.36 |
 | Video recovery | 11.00 |
 | LLM generates directly | 47.03 |
+| LLM + the motion framework | 50.72 |
+
+These scores come from 422 numeric-constraint tasks. A second article (游侠精灵) names the baselines and adds two numbers:
+- **Motion-model route:** GPT-6.1 Sol planned the phases and MoMask generated the motion.
+- **Video route:** Seedance 2.5 made the motion video, and DuoMo recovered it.
+- **With the framework:** 50.72, against Claude alone at 47.03.
+- **Humanoid-only comparison:** MotionBricks, with trajectory guidance, scored 49.09, so dedicated models still have their strengths.
+
+The figures come from specific model pairings on a reference skeleton, not from general rankings.
 
 ## DivDynBench
 
@@ -74,6 +83,20 @@ Rigging was evaluated separately on 49 assets. Averaged by category, both base m
 - **Mixed-limb:** a centaur rears. Its hind hooves hold its weight while the forehooves paw in turn and the arms lift. It then lands forehooves in order and stands steady.
 
 ## Why it matters for games
+
+The second article frames the choice of route practically:
+- **Dedicated motion models** suit standard humanoid actions such as starts, waves and dodges.
+- **Video** is the quickest way to explore a performance's rhythm, but check that the extracted animation contains every move.
+- **Explicit phases, joints and timing** suit odd-shaped bosses, mechanical props and combos that must hit on a beat.
+
+Its example is a scorpion boss whose second tail stab comes too early. You change that phase's timing, let the executor re-solve, then realign hit detection, sound and effects. This is the article's illustration, not an experiment from the paper.
+
+Its acceptance checklist for exported GLBs:
+- no foot sliding;
+- a readable wind-up;
+- a clean return to idle;
+- collision and damage triggers that keep up with the motion.
+
 
 A game idea that depends on character motion often has to be playable before you know whether it is fun. Rigging and animating before that point is a real up-front cost for solo developers and small teams. The authors pitch the framework as a way to cut that cost, so more ideas reach a playable first version.
 

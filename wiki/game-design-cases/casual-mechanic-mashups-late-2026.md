@@ -43,3 +43,4 @@ None of these games is AI-made. The page is here as a reference for the mechanic
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
 - [Water Sort Puzzle](../open-source-games/water-sort.md): an open-source sort game
 - [Web game monetization platforms](web-game-monetization-platforms.md)
+- [Dear Passengers (FLEXUS Games)](dear-passengers.md): co-op physics game's Android UA breakdown

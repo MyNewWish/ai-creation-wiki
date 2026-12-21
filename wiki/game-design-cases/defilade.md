@@ -89,3 +89,4 @@ Compare [Dirt Town](dirt-town.md): another solo Steam hit from the same week. It
 - [Viral AI-made web games](../ai-game-creation/viral-ai-made-web-games-2026.md)
 - [《卷尺人》 Tape Man](tape-man.md): another small-team Steam game grown from one mechanic
 - [《沙威玛传奇》 Shawarma Legend](shawarma-legend.md): solo Jordanian dev; AI voice cloning for 14 languages
+- [Dear Passengers (FLEXUS Games)](dear-passengers.md): 200万 wishlists and a video-first Android UA playbook
