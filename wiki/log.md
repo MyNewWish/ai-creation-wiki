@@ -642,3 +642,9 @@
 - Raw: raw/game-design-cases/2026-12-18-sandcastle-cozy-wet-sand-physics.md
 - Created: 《沙堡 / Sandcastle》
 - Cascade: Browser games roundup, Retention design, Defilade (See Also)
+
+## [2026-12-21] ingest | 12 free online game sites
+- Disposition: Update
+- Raw: raw/game-design-cases/2026-12-08-12-free-online-game-sites.md
+- Updated: Browser games, toys and portals roundup
+- Cascade: Web game monetization platforms (See Also)
