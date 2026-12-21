@@ -62,3 +62,4 @@ For everyday AI coding the article offers a lighter substitute: a prompt asking 
 - [tibo.dog and pstack](../ai-game-creation/tibo-dog-pstack.md), TLA+ formal verification of game state machines
 - [Don't generate the whole game first](../ai-game-creation/eight-stage-ai-game-workflow.md), evidence-based acceptance for agents
 - [T3 Code](t3code.md)
+- [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode

@@ -66,3 +66,4 @@ OpenBot is not a creative tool. It is a general agent-ops layer for scheduled, m
 - [T3 Code](t3code.md)
 - [tibo.dog and pstack](../ai-game-creation/tibo-dog-pstack.md), agent work gated by machine checks
 - [OpenTV / OpenDesign TV](../ai-video-creation/opentv.md), another workspace that coding agents drive
+- [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode

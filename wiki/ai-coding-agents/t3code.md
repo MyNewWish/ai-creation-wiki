@@ -51,3 +51,4 @@ The code is MIT, but the T3 Code name, logos and icons are trademarks of T3 Tool
 - [tibo.dog and pstack](../ai-game-creation/tibo-dog-pstack.md), poteto's MIT skill pack for Cursor and Claude Code
 - [OpenBot (CopilotKit)](openbot.md), a self-hostable workspace for scheduled, governed multi-agent work
 - [Rattle (Anthropic)](rattle.md), a verified programming language for AI-written code
+- [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode

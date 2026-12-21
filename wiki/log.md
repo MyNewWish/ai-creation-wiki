@@ -532,3 +532,8 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-20-toonflow-novel-to-drama-3d-previs.md
 - Updated: Toonflow
+
+## [2026-12-21] ingest | Muse Glimmer 1.5: Meta's open-weight local coding model
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-20-meta-muse-glimmer-1-5-local-coding-model.md
+- Raw: raw/ai-coding-agents/muse-inference-readme.md
