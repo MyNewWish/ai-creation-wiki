@@ -2,7 +2,7 @@
 
 > Sources: Abhishek Barali (gamedev-skills), awesome-gamedev-agent-skills GitHub README and repository metadata, collected 2026-12-10; 一人AI作坊 (WeChat), "79个游戏skill帮你开发微信小游戏", 2026-12-14
 > Raw: [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [2026-12-14-79-game-skills-for-wechat-mini-games](../../raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -54,3 +54,4 @@ From the WeChat article's Q&A:
 - [Godogen](godogen.md)
 - [Three.js Game Skills](threejs-game-skills.md)
 - [Claude Code Game Studios](claude-code-game-studios.md)
+- [Ten popular agent skills for making small games](ten-popular-game-skills.md): ranked shortlist incl. game-feel and threejs-game-ui-designer

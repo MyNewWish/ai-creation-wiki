@@ -612,3 +612,9 @@
 - Raw: raw/ai-video-creation/2026-12-20-artcraft-17-rust-crafting-apps-for-ai.md
 - Updated: ArtCraft
 - Cascade: Humanoit, Sculta (See Also)
+
+## [2026-12-21] ingest | Ten popular agent skills for making small games
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-10-15-ten-practical-skills-for-ai-mini-games.md
+- Created: Ten popular agent skills for making small games
+- Cascade: Awesome GameDev Agent Skills, three.js game skills (See Also)

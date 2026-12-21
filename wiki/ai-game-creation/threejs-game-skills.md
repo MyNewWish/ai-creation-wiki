@@ -36,3 +36,4 @@ Three.js Game Skills (majidmanzarpour/threejs-game-skills, MIT) is a shared pack
 - [img2threejs](../ai-3d-and-motion/img2threejs.md)
 - [AAAWorld](aaaworld.md)
 - [Three.js skill VFX in xianmen](../game-engines/threejs-skill-vfx-xianmen.md): ninety GLSL spells from one ability-class engine
+- [Ten popular agent skills for making small games](ten-popular-game-skills.md): ranked shortlist incl. game-feel and threejs-game-ui-designer
