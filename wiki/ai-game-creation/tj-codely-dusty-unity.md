@@ -71,3 +71,4 @@ The article follows a team that turned a written design document into a playable
 - [Kidult games: six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md)
 - [Eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
+- [mini-browser-games](mini-browser-games.md): audit pipeline for 106 vibe-coded games

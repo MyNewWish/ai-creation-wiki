@@ -582,3 +582,21 @@
 - Raw: raw/ai-3d-and-motion/humanoit-readme.md; raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md
 - Created: Humanoit
 - Cascade: AI 3D and motion tools compared (row), GNM, Motion2MixamoRig, Kimodo (See Also)
+
+## [2026-12-21] ingest | Three.js skill VFX in xianmen
+- Disposition: New
+- Raw: raw/game-engines/2026-12-20-threejs-web-game-devlog-03-skill-vfx.md
+- Created: Three.js skill VFX in xianmen
+- Cascade: three.js game skills, Cocos Engine (See Also)
+
+## [2026-12-21] ingest | mini-browser-games
+- Disposition: New
+- Raw: raw/ai-game-creation/mini-browser-games-readme.md; raw/ai-game-creation/2026-12-19-mini-browser-games-106-web-games.md
+- Created: mini-browser-games
+- Cascade: Viral AI-made web games, Retention design, Open-source games list, TJ Codely Dusty (See Also)
+
+## [2026-12-21] ingest | Popost
+- Disposition: New
+- Raw: raw/ai-video-creation/popost-readme.md; raw/ai-video-creation/2026-12-20-popost-remake-viral-social-posts.md
+- Created: Popost
+- Cascade: AI video creation tools compared (row), cinecode, huashu-art-motion, CreatorHub (See Also)

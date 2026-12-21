@@ -2,7 +2,7 @@
 
 > Sources: sarpstar, cinecode GitHub README (English edition), collected 2026-12-20; AI开源无界 (WeChat), 又一个神级 Skill：不靠视频模型，一句话让 AI 靠代码渲染出一部动画片, 2026-11-18
 > Raw: [cinecode-readme](../../raw/ai-video-creation/cinecode-readme.md); [2026-11-18-cinecode-skill-renders-animated-films-in-code](../../raw/ai-video-creation/2026-11-18-cinecode-skill-renders-animated-films-in-code.md)
-> Updated: 2026-12-20
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -77,3 +77,4 @@ A second choice, the purpose, decides the kind of film:
 - [Papercraft](../ai-3d-and-motion/papercraft.md): another deterministic three.js-to-MP4 skill
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [shuohao-skills](shuohao-skills.md): short-drama skills whose quality gates are code
+- [Popost](popost.md): remake viral videos and carousels as editable HTML projects

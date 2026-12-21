@@ -68,6 +68,7 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 | [Three.js Game Skills](ai-game-creation/threejs-game-skills.md) | Ten Three.js browser-game skills led by a director skill, with VFX kit, scaffold and QA | 2026-12-10 |
 | [tibo.dog and pstack (poteto)](ai-game-creation/tibo-dog-pstack.md) | Survivors-like web game made in 4 days (~1,150 PRs, no CI server, 201 万 views) by Cursor agents directed through a Grok Bot while the developer play-tested; .hot.ts no-allocation lint, no-comments lint, TLA+ state machines (11 bugs), replay anti-cheat, 124 KB budget; MIT pstack skill pack (`/poteto-mode`, `/correct`, verification skills) | 2026-12-18 |
 | [TJ Codely in Unity: 《豆豆 Dusty》](ai-game-creation/tj-codely-dusty-unity.md) | Unity 中国 game agent (TJ Cowork + Kimi K3.1 Pro) turns a music-adventure design doc into an itch.io demo: minimum slice, 28 auto checks, blend-shape bug, scope cut, four-part change briefs, seven-stage workflow | 2026-12-21 |
+| [mini-browser-games](ai-game-creation/mini-browser-games.md) | 106 vibe-coded single-file HTML games (MIT), SSS–E tiers, 18 archived as samey; Playwright desktop/mobile audit, real-input regressions, save tests, reviewer-role pass | 2026-12-21 |
 | [Unity Spark](ai-game-creation/unity-spark.md) | Unity's chat-to-game tool (closed beta, not in mainland China, no Editor export yet); internal contest winners Hyperwash (core in ~10 min, then 10–12 h), Brock & Hazel, Biscuit Hill; spec and A/B lessons | 2026-12-17 |
 | [Universal Modder](ai-game-creation/universal-modder.md) | Skills + fal MCP + `um` CLI so an agent can mod PC games you own | 2026-12-10 |
 | [Unreal Engine Skills for Claude Code (Epic Games)](ai-game-creation/unreal-engine-skills-for-claude-code.md) | Epic's official Claude Code plugin driving the Unreal Editor over MCP; strong security caveats | 2026-12-10 |
@@ -89,7 +90,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
-| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-one AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-20 |
+| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-two AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-21 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
 | [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
 | [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation | 2026-12-10 |
@@ -112,6 +113,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [Open AI Canvas (影策)](ai-video-creation/open-ai-canvas.md) | Go/TypeScript novel-to-film pipeline plus infinite canvas, canvas agent and admin/credits backend | 2026-12-10 |
 | [Openfield](ai-video-creation/openfield.md) | AI Power Grid's ComfyUI-based short-video studio: product shorts, restyle, swaps, effects; local GPU or Comfy Cloud | 2026-12-10 |
 | [OpenMontage](ai-video-creation/openmontage.md) | Agentic video production system where your coding agent is the orchestrator; pipelines, skills, governance, budgets | 2026-12-10 |
+| [Popost](ai-video-creation/popost.md) | Agent skill that remakes viral social videos and carousels from a link into editable HTML projects (canvas editor, video Studio, CapCut draft); 14 platforms, 200+ templates; Apache-2.0 plus no-SaaS/resale terms | 2026-12-21 |
 | [PRINTFILM](ai-video-creation/printfilm.md) | Comic-drama and marketing short-video platform: script, storyboard, image-to-video, composite | 2026-12-10 |
 | [SeaArt (海艺互娱)](ai-video-creation/seaart.md) | Closed commercial AI image/video platform and community (6500万+ users): no own base model; open Flux/SDXL/Wan/HunyuanVideo plus resold Kling/Veo/GPT Image; earns from subscriptions, Stamina credits and a Remix/creator community | 2026-12-14 |
 | [shuohao-skills (eternityspring)](ai-video-creation/shuohao-skills.md) | Apache-2.0, agent-agnostic: seven short-drama skills from novel to H3/Seedance storyboard packs (outline, characters, character-refs, art, script, staging, storyboard); 60+6 quality gates checked by zero-dependency Node scripts, each with a breaking test (1559 assertions); draggable top-view opening staging; no API key; Chinese-first, macOS-only verified, author sells a paid studio | 2026-12-20 |
@@ -150,6 +152,7 @@ Game engines and their runtimes, editors and tooling.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Three.js skill VFX in xianmen](game-engines/threejs-skill-vfx-xianmen.md) | Dev log: ninety spells from three vendored three.js reference engines; 16 ability classes + flat derive() params; GLSL ice in world/local space; instances store dice not sizes; log-depth, ground-height and renderer-state patches | 2026-12-21 |
 | [Cocos Engine (Cocos Creator runtime)](game-engines/cocos-engine.md) | Open-source C++/TypeScript runtime behind the Cocos Creator editor: platforms, GFX backends, render pipeline, build and contribution workflow | 2026-12-10 |
 
 ## interactive-learning

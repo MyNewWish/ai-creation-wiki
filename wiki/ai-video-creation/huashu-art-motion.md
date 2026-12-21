@@ -2,7 +2,7 @@
 
 > Sources: alchaincyf (Huashu), huashu-art-motion GitHub README and repository metadata, collected 2026-12-10
 > Raw: [huashu-art-motion-readme](../../raw/ai-video-creation/huashu-art-motion-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -29,3 +29,4 @@ The skill instructions and most reference docs are in Chinese.
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [Story to Hand-drawn Video](story-to-handdrawn-video.md)
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
+- [Popost](popost.md): remake viral videos and carousels as editable HTML projects

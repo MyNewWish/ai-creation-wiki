@@ -2,7 +2,7 @@
 
 > Sources: bobeff, bobeff/open-source-games GitHub README and repository metadata, collected 2026-12-10
 > Raw: [open-source-games-list-readme](../../raw/open-source-games/open-source-games-list-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -42,3 +42,4 @@ Awesome Game Remakes, Awesome Open Source Games, Games on GitHub (leereilly), Li
 - [Cocos Engine](../game-engines/cocos-engine.md)
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
 - [Water Sort Puzzle (Evgeny-/water-sort)](water-sort.md), an MIT browser puzzle with solver-measured difficulty
+- [mini-browser-games](../ai-game-creation/mini-browser-games.md): 106 MIT single-file HTML games

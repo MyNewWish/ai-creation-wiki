@@ -2,7 +2,7 @@
 
 > Sources: Majid Manzarpour, threejs-game-skills GitHub README and repository metadata, collected 2026-12-10
 > Raw: [threejs-game-skills-readme](../../raw/ai-game-creation/threejs-game-skills-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -35,3 +35,4 @@ Three.js Game Skills (majidmanzarpour/threejs-game-skills, MIT) is a shared pack
 - [Godogen](godogen.md)
 - [img2threejs](../ai-3d-and-motion/img2threejs.md)
 - [AAAWorld](aaaworld.md)
+- [Three.js skill VFX in xianmen](../game-engines/threejs-skill-vfx-xianmen.md): ninety GLSL spells from one ability-class engine
