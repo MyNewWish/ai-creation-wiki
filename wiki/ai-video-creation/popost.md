@@ -59,3 +59,4 @@ Popost is under Apache 2.0 **plus additional terms that take precedence**.
 - [huashu-art-motion](huashu-art-motion.md)
 - [CreatorHub](../content-tools/creatorhub.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [AiToEarn](../content-tools/aitoearn.md): mass creation, scheduling and publishing across 14+ platforms

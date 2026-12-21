@@ -129,6 +129,7 @@ Tools for collecting, monitoring and publishing social-media content.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [AiToEarn](content-tools/aitoearn.md) | MIT agent platform (30780 stars): create with video/image models, publish to 14+ CN and global platforms, auto-engage via browser extension, CPS/CPE/CPM promotion marketplace; MCP + Codex/豆包 plugins; Relay uses vendor OAuth credentials | 2026-12-21 |
 | [CreatorHub (multi-platform content workbench)](content-tools/creatorhub.md) | Local FastAPI panel to monitor, scrape, download and publish across Douyin, Xiaohongshu, TikTok, Bilibili, YouTube and more; source-available license | 2026-12-10 |
 
 ## game-design-cases

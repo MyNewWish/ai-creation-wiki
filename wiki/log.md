@@ -648,3 +648,9 @@
 - Raw: raw/game-design-cases/2026-12-08-12-free-online-game-sites.md
 - Updated: Browser games, toys and portals roundup
 - Cascade: Web game monetization platforms (See Also)
+
+## [2026-12-21] ingest | AiToEarn
+- Disposition: New
+- Raw: raw/content-tools/aitoearn-readme.md
+- Created: AiToEarn
+- Cascade: CreatorHub, Popost (See Also)

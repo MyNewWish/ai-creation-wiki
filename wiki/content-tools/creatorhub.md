@@ -45,3 +45,4 @@ Douyin, Xiaohongshu (RED), international Xiaohongshu (rednote), Kuaishou, WeChat
 
 - 4908 stars; created 2026-07-03; last push 2026-12-10.
 - [Popost](../ai-video-creation/popost.md): remake viral social posts into editable projects
+- [AiToEarn](aitoearn.md): agent-driven publishing to 14+ platforms, engagement bots and paid promotion tasks
