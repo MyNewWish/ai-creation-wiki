@@ -554,3 +554,8 @@
 ## [2026-12-21] ingest | Dear Passengers: 2 million wishlists and a video-first Android UA playbook
 - Disposition: New
 - Raw: raw/game-design-cases/2026-10-23-dear-passengers-wishlists-and-android-ua.md
+
+## [2026-12-21] ingest | Godogen: a worked cat-courier example
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-11-28-godogen-from-idea-to-playable-game.md
+- Updated: Godogen

@@ -1,8 +1,8 @@
 # Godogen
 
-> Sources: htdt (Alex Ermolov), godogen GitHub README and repository metadata, collected 2026-12-10
-> Raw: [godogen-readme](../../raw/ai-game-creation/godogen-readme.md)
-> Updated: 2026-12-10
+> Sources: htdt (Alex Ermolov), godogen GitHub README and repository metadata, collected 2026-12-10; AI技能图鉴 (WeChat), 从点子到能玩的小游戏，Godogen 能帮什么忙？, 2026-11-28
+> Raw: [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [2026-11-28-godogen-from-idea-to-playable-game](../../raw/ai-game-creation/2026-11-28-godogen-from-idea-to-playable-game.md)
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -24,6 +24,27 @@ Its philosophy is deliberately minimal: "The agent is already a capable develope
   - paid APIs for the rest
 
   Your brief sets the spend. Without a stated budget, the agent asks before its first paid call.
+
+## A worked example (second source)
+
+A WeChat walkthrough (AI技能图鉴) follows a small browser game from start to finish: a top-down alley where a cat carries a box to the door matching its house number, and a doorbell rings when it delivers.
+
+- **Pick the engine.** The HTML guide puts orders and buttons in the page and draws the cat and street on a Canvas. It also covers a quiet trap: browsers start audio only after the player's first click or key press, so audio is switched on in the "start delivery" button.
+- **Make the assets with asset-gen:**
+  - transparent sprites layered over the map, with several walking poses cycled so the tail sways;
+  - separate sound effects for the doorbell and the footsteps;
+  - the cat drawn first, then used as a reference image so the boxes and signs share its style.
+- **Keep an asset manifest.** Each asset's in-game size, file path and cost go into the project notes. A cute cat image can end up taller than the door, and the size column also tells you how big a replacement must be.
+- **Check progress visually.** The agent takes screenshots, which show whether the door numbers are readable, and records clips, which show whether the box follows the cat around corners.
+- **Go further with `godogen_assets`:**
+  - 3D models from reference images;
+  - Blender-built shelves made to exact size;
+  - rigged humanoids that walk and run;
+  - voice lines with lip sync.
+- **Pick an engine by goal.**
+  - GDScript Godot projects for desktop games you keep editing in the editor; Bevy for Rust.
+  - Babylon.js when you want built-in physics and particles; three.js for fine control of materials and lighting.
+  - Godot can also lay out shots and record frame by frame, scene audio included, to make a short film.
 
 ## Install
 
