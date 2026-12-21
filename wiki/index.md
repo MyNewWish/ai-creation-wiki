@@ -91,7 +91,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
-| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-two AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-21 |
+| [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-three AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-21 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
 | [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
 | [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation; plus 17 native Rust Crafting Apps (PhotoCraft, FilmCraft, CADCraft…) each drivable by CLI/JSON/MCP, all alpha or in development; Studio credit pricing | 2026-12-21 |
@@ -100,6 +100,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [CS Board (白板声画工坊)](ai-video-creation/cs-board.md) | Local whiteboard/infographic video workbench with IndexTTS voice cloning and stroke animation | 2026-12-10 |
 | [DramaClaw](ai-video-creation/dramaclaw.md) | Source-available drama production line: Xia Director agent, infinite canvas, series pipeline, 3D previz, interactive stories | 2026-12-10 |
 | [FreeVideo](ai-video-creation/freevideo.md) | Local MiniMax H3 inference engine (ComfyUI plugin) for consumer GPUs, down to 8 GB VRAM | 2026-12-10 |
+| [lemo-animi](ai-video-creation/lemo-animi.md) | Codex/Claude Code plugin: one sentence → stop-motion short in clay, felt, puppet and five other materials; image sheets animated in code (no video model), sampled score, frame-pinned review; CC BY-NC | 2026-12-21 |
 | [LocAvatar (locraftapp)](ai-video-creation/locavatar.md) | Real-time local AI avatar (数字人): native C++/CUDA Vidu S3 Avatar port + local VAD/ASR/TTS/NanoVSR; 40.66 fps 768×1280 on RTX 5090; territory-restricted Vidu S3 licence, not OSI open source | 2026-12-12 |
 | [huashu-art-motion](ai-video-creation/huashu-art-motion.md) | Agent skill that animates art styles in code: styles, explainer grammars, narrated films | 2026-12-10 |
 | [Huobao Drama (火宝短剧)](ai-video-creation/huobao-drama.md) | TypeScript one-sentence-to-drama platform with Mastra agents and Electron app; CC BY-NC-SA (non-commercial) | 2026-12-10 |

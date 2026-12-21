@@ -78,3 +78,4 @@ A second choice, the purpose, decides the kind of film:
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [shuohao-skills](shuohao-skills.md): short-drama skills whose quality gates are code
 - [Popost](popost.md): remake viral videos and carousels as editable HTML projects
+- [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model

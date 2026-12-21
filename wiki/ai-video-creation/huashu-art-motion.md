@@ -30,3 +30,4 @@ The skill instructions and most reference docs are in Chinese.
 - [Story to Hand-drawn Video](story-to-handdrawn-video.md)
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
 - [Popost](popost.md): remake viral videos and carousels as editable HTML projects
+- [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model

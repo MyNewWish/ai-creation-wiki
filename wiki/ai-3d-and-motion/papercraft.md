@@ -2,7 +2,7 @@
 
 > Sources: xikhar, xikhar/papercraft README and SKILL.md, collected 2026-12-17; 旧光与新知, 又一神级skill：自动生成无限场景的3D纸艺游戏世界，绝了！, 2026-12-04
 > Raw: [papercraft-readme](../../raw/ai-3d-and-motion/papercraft-readme.md); [2026-12-04-papercraft-skill-3d-paper-game-worlds](../../raw/ai-3d-and-motion/2026-12-04-papercraft-skill-3d-paper-game-worlds.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -75,3 +75,4 @@ The article's rule of thumb: for one picture an image model is faster; for a wor
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Making real pixel-art games with AI](../ai-game-creation/pixel-art-games-with-ai.md), on the same author's pixel engine pixelcore and the Emberwick demo
 - [cinecode](../ai-video-creation/cinecode.md): a film-making skill rendering three.js/Canvas pages to MP4
+- [lemo-animi](../ai-video-creation/lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model
