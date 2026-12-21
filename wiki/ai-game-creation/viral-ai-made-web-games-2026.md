@@ -52,3 +52,4 @@ What each game is:
 - [《沙威玛传奇》 Shawarma Legend](../game-design-cases/shawarma-legend.md): solo cooking game whose AI-cloned multilingual greeting went viral in China
 - [小猫补光灯](../ai-industry/kitten-fill-light-app.md): no-code app, 小红书 posts as the launch engine
 - [mini-browser-games](mini-browser-games.md): 106 vibe-coded single-file games with a Playwright audit and rating gates
+- [Starglade](../game-design-cases/starglade.md): browser MOBA, a scope ceiling for web games

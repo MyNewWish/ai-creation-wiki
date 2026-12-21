@@ -79,3 +79,4 @@ The showcase clips were not screen recordings. The author stopped the frame loop
 
 - [three.js game skills](../ai-game-creation/threejs-game-skills.md)
 - [Cocos Engine](cocos-engine.md)
+- [Starglade](../game-design-cases/starglade.md): another large Three.js game (MOBA, 200 Pilots)

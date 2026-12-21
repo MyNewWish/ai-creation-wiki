@@ -136,6 +136,7 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Starglade](game-design-cases/starglade.md) | Three.js browser 5v5 MOBA: 200 Pilots, three reskinnable arenas, local bots, optional online rooms with bot takeover on disconnect, offline PWA; source public but no licence | 2026-12-21 |
 | [Browser games and creative toys roundup](game-design-cases/browser-games-and-toys-roundup.md) | Free no-install sites as reference designs: 60-game arcade, OGS Go, PhET, Stålberg's Planet, Paint Toys, 归线 cave diving, Draw Sumo | 2026-12-21 |
 | [Casual-game mechanic mashups (一周游语 Vol.168)](game-design-cases/casual-mechanic-mashups-late-2026.md) | Weekly review of seven new hybrid-casual mobile games stacking Jam, Loop, Block Out, Sort, car-jam and pixel-blast with Smash Fest-like move limits; Melt Blocks! top (8/10, ASMR feel); theme swaps read as pseudo-innovation; physics feel decides scores | 2026-12-21 |
 | [Century Games (点点互动): mass-testing casual games](game-design-cases/century-games-casual-horse-racing.md) | 18+ overseas tests in 2026 incl. 7 Sort/Screw/Jam; took 3 of the 11 Merge-2 games (of 661) passing US$1M; SLG playbook (patience, reused UA, 10-year view), parallel theme/art horse racing, hard stop-losses; estimated hit rate 3%–5% per greenlit project | 2026-12-17 |

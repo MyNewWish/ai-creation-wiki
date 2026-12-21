@@ -95,3 +95,4 @@ Compare [Dirt Town](dirt-town.md): another solo Steam hit from the same week. It
 - [《卷尺人》 Tape Man](tape-man.md): another small-team Steam game grown from one mechanic
 - [《沙威玛传奇》 Shawarma Legend](shawarma-legend.md): solo Jordanian dev; AI voice cloning for 14 languages
 - [Dear Passengers (FLEXUS Games)](dear-passengers.md): 200万 wishlists and a video-first Android UA playbook
+- [Starglade](starglade.md): a browser 5v5 MOBA with 200 Pilots, bots and online rooms

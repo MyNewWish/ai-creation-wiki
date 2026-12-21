@@ -618,3 +618,9 @@
 - Raw: raw/ai-game-creation/2026-10-15-ten-practical-skills-for-ai-mini-games.md
 - Created: Ten popular agent skills for making small games
 - Cascade: Awesome GameDev Agent Skills, three.js game skills (See Also)
+
+## [2026-12-21] ingest | Starglade browser MOBA
+- Disposition: New
+- Raw: raw/game-design-cases/starglade-readme.md; raw/game-design-cases/2026-12-15-starglade-browser-moba.md
+- Created: Starglade
+- Cascade: Defilade, Viral AI-made web games, Three.js skill VFX in xianmen (See Also)
