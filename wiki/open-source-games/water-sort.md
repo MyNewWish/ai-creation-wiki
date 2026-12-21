@@ -56,3 +56,4 @@ Neither README says AI tools built the game. The only trace is the lab's report 
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md), on the daily challenges and meta layers this game has not built yet
 - [Open source games list](open-source-games-list.md)
 - [Don't generate the whole game first](../ai-game-creation/eight-stage-ai-game-workflow.md), whose generator → solver → difficulty-evaluator stage this game implements
+- [Casual-game mechanic mashups (一周游语 Vol.168)](../game-design-cases/casual-mechanic-mashups-late-2026.md): commercial sort/jam hybrids

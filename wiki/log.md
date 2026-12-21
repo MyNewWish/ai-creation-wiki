@@ -537,3 +537,7 @@
 - Disposition: New
 - Raw: raw/ai-coding-agents/2026-12-20-meta-muse-glimmer-1-5-local-coding-model.md
 - Raw: raw/ai-coding-agents/muse-inference-readme.md
+
+## [2026-12-21] ingest | Casual-game mechanic mashups (一周游语 Vol.168)
+- Disposition: New
+- Raw: raw/game-design-cases/2026-11-27-weekly-casual-games-vol-168-smash-fest-likes.md

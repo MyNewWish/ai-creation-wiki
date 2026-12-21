@@ -53,3 +53,4 @@ The article closes by promoting the author's open-source "创意决策系统" (a
 - [Dirt Town](dirt-town.md)
 - [Defilade](defilade.md)
 - [Water Sort Puzzle (Evgeny-/water-sort)](../open-source-games/water-sort.md), an open-source water-sort game whose difficulty is measured by a solver
+- [Casual-game mechanic mashups (一周游语 Vol.168)](casual-mechanic-mashups-late-2026.md): seven new Jam/Loop/Sort/Smash Fest-like hybrids reviewed
