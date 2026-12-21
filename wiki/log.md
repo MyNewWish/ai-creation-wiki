@@ -600,3 +600,15 @@
 - Raw: raw/ai-video-creation/popost-readme.md; raw/ai-video-creation/2026-12-20-popost-remake-viral-social-posts.md
 - Created: Popost
 - Cascade: AI video creation tools compared (row), cinecode, huashu-art-motion, CreatorHub (See Also)
+
+## [2026-12-21] ingest | Browser games and creative toys roundup
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-19-online-games-and-sites-roundup.md
+- Created: Browser games and creative toys roundup
+- Cascade: mini-browser-games, Electricity lab sandbox (See Also)
+
+## [2026-12-21] ingest | ArtCraft: 17 Crafting Apps
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-20-artcraft-17-rust-crafting-apps-for-ai.md
+- Updated: ArtCraft
+- Cascade: Humanoit, Sculta (See Also)

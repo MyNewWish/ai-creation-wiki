@@ -102,3 +102,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [Motion2MixamoRig](motion2mixamorig.md)
 - [Kimodo](kimodo.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [ArtCraft](../ai-video-creation/artcraft.md): 17 agent-drivable native Rust apps, incl. TextureCraft and MaterialCraft

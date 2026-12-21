@@ -75,3 +75,4 @@ Automated results can prove content, rules, compatibility and stability, but the
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [Open-source games list](../open-source-games/open-source-games-list.md)
 - [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): another case where passing automated checks was not the same as playing well
+- [Browser games and creative toys roundup](../game-design-cases/browser-games-and-toys-roundup.md)

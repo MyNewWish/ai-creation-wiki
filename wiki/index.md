@@ -93,7 +93,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-two AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-21 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
 | [ArcReel](ai-video-creation/arcreel.md) | Agent-driven self-hosted workspace: novel/script/product to consistent short video, cost tracking, JianYing draft export | 2026-12-10 |
-| [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation | 2026-12-10 |
+| [ArtCraft](ai-video-creation/artcraft.md) | "IDE for artists": Rust desktop app for 2D/3D compositing, posing and scene blocking before image/video generation; plus 17 native Rust Crafting Apps (PhotoCraft, FilmCraft, CADCraft…) each drivable by CLI/JSON/MCP, all alpha or in development; Studio credit pricing | 2026-12-21 |
 | [Awesome Short Drama Skills](ai-video-creation/awesome-short-drama-skills.md) | Curated short-drama agent skills with blind AI-judged screenwriting evaluations | 2026-12-10 |
 | [cpp-3d-styles](ai-video-creation/cpp-3d-styles.md) | 630 3D animation styles as C++ code (6-second demo + source each) and a Code to Video agent skill: edit scene/camera/lighting in code, render MP4; from a WeChat post, owner/licence unknown | 2026-12-14 |
 | [CS Board (白板声画工坊)](ai-video-creation/cs-board.md) | Local whiteboard/infographic video workbench with IndexTTS voice cloning and stroke animation | 2026-12-10 |
@@ -135,6 +135,7 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Browser games and creative toys roundup](game-design-cases/browser-games-and-toys-roundup.md) | Free no-install sites as reference designs: 60-game arcade, OGS Go, PhET, Stålberg's Planet, Paint Toys, 归线 cave diving, Draw Sumo | 2026-12-21 |
 | [Casual-game mechanic mashups (一周游语 Vol.168)](game-design-cases/casual-mechanic-mashups-late-2026.md) | Weekly review of seven new hybrid-casual mobile games stacking Jam, Loop, Block Out, Sort, car-jam and pixel-blast with Smash Fest-like move limits; Melt Blocks! top (8/10, ASMR feel); theme swaps read as pseudo-innovation; physics feel decides scores | 2026-12-21 |
 | [Century Games (点点互动): mass-testing casual games](game-design-cases/century-games-casual-horse-racing.md) | 18+ overseas tests in 2026 incl. 7 Sort/Screw/Jam; took 3 of the 11 Merge-2 games (of 661) passing US$1M; SLG playbook (patience, reused UA, 10-year view), parallel theme/art horse racing, hard stop-losses; estimated hit rate 3%–5% per greenlit project | 2026-12-17 |
 | [Dear Passengers (FLEXUS Games)](game-design-cases/dear-passengers.md) | "Airline Overcooked" physics co-op game: 200万 Steam wishlists (#3 most-wishlisted), Android-first launch in Sensor Tower's August top 7 by download growth; Insightrackr UA estimates: Admob 37.2% + Mintegral 32.32%, 88.98% video, Brazil/Japan/US spread; crisis → teamwork → punchline creatives, streamer split-screens | 2026-12-21 |

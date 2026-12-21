@@ -2,7 +2,7 @@
 
 > Sources: 小彬老师用物理 (WeChat), 一个网页，解决电学教学的所有麻烦(免费开源), 2026-12-08
 > Raw: [2026-12-08-junior-high-electricity-lab-sandbox](../../raw/interactive-learning/2026-12-08-junior-high-electricity-lab-sandbox.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-21
 
 ## Overview
 
@@ -55,3 +55,4 @@ It is part of the author's junior-high physics virtual-lab platform, which has 2
 - [Interactive 3D textbooks and learning sites](interactive-3d-textbooks.md): includes Electronics 101, a beginner electronics workbench with stated model limits
 - [Papermorph (DozenTwelve)](papermorph.md)
 - [teardown (elvarofficial)](../ai-3d-and-motion/teardown.md)
+- [Browser games and creative toys roundup](../game-design-cases/browser-games-and-toys-roundup.md): includes PhET
