@@ -30,3 +30,4 @@ A WeChat roundup of free sites that play in the browser with no install. None is
 - [mini-browser-games](../ai-game-creation/mini-browser-games.md)
 - [Viral AI-made web games](../ai-game-creation/viral-ai-made-web-games-2026.md)
 - [Electricity lab sandbox](../interactive-learning/electricity-lab-sandbox.md)
+- [《沙堡 / Sandcastle》](sandcastle.md): a Steam no-fail sandbox in the Townscaper family

@@ -636,3 +636,9 @@
 - Raw: raw/game-design-cases/2026-12-21-curseforge-creator-rewards-real-ledger.md
 - Created: CurseForge creator rewards
 - Cascade: 小猫补光灯, TRELLIS.2 (See Also)
+
+## [2026-12-21] ingest | 《沙堡 / Sandcastle》
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-18-sandcastle-cozy-wet-sand-physics.md
+- Created: 《沙堡 / Sandcastle》
+- Cascade: Browser games roundup, Retention design, Defilade (See Also)

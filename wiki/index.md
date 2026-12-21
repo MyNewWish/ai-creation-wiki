@@ -137,6 +137,7 @@ Case studies of individual games (AI-made or not): design choices, launch tactic
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [《沙堡 / Sandcastle》](game-design-cases/sandcastle.md) | Cozy Steam sandbox (Bubblebird, 25 元): wet-sand physics where moisture and pressure decide collapse, waves erode walls, sluice-gate moats, starfish unlock 10 beach layouts; 97% of 180 day-one reviews | 2026-12-21 |
 | [Starglade](game-design-cases/starglade.md) | Three.js browser 5v5 MOBA: 200 Pilots, three reskinnable arenas, local bots, optional online rooms with bot takeover on disconnect, offline PWA; source public but no licence | 2026-12-21 |
 | [Browser games and creative toys roundup](game-design-cases/browser-games-and-toys-roundup.md) | Free no-install sites as reference designs: 60-game arcade, OGS Go, PhET, Stålberg's Planet, Paint Toys, 归线 cave diving, Draw Sumo | 2026-12-21 |
 | [Casual-game mechanic mashups (一周游语 Vol.168)](game-design-cases/casual-mechanic-mashups-late-2026.md) | Weekly review of seven new hybrid-casual mobile games stacking Jam, Loop, Block Out, Sort, car-jam and pixel-blast with Smash Fest-like move limits; Melt Blocks! top (8/10, ASMR feel); theme swaps read as pseudo-innovation; physics feel decides scores | 2026-12-21 |
