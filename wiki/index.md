@@ -105,7 +105,7 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 | [shuohao-skills (eternityspring)](ai-video-creation/shuohao-skills.md) | Apache-2.0, agent-agnostic: seven short-drama skills from novel to H3/Seedance storyboard packs (outline, characters, character-refs, art, script, staging, storyboard); 60+6 quality gates checked by zero-dependency Node scripts, each with a breaking test (1559 assertions); draggable top-view opening staging; no API key; Chinese-first, macOS-only verified, author sells a paid studio | 2026-12-20 |
 | [Short-Drama Factory](ai-video-creation/short-drama-factory.md) | Script-only agent skill for Douyin/Hongguo short dramas with format tiers, genre tracks and automated compliance checks | 2026-12-10 |
 | [Story to Hand-drawn Video](ai-video-creation/story-to-handdrawn-video.md) | Skill + Remotion renderer turning Chinese stories into hand-drawn diary-comic animation | 2026-12-10 |
-| [Toonflow](ai-video-creation/toonflow-app.md) | MIT short-drama/comic video platform: infinite canvas, 3D previs, per-shot generation, MCP/A2A, plugins | 2026-12-10 |
+| [Toonflow](ai-video-creation/toonflow-app.md) | MIT short-drama/comic video platform: infinite canvas, 3D previs, per-shot generation, MCP/A2A, plugins; 3D grey-box previs (64 sets, 8 万多件 assets) before paid generation; three-layer director/crew/QC agents; port 3000 has no auth | 2026-12-21 |
 
 ## content-tools
 

@@ -527,3 +527,8 @@
 ## [2026-12-21] ingest | 《沙威玛传奇》 Shawarma Legend: solo cooking game voiced with AI
 - Disposition: New
 - Raw: raw/game-design-cases/2026-12-18-shawarma-legend-solo-dev-ai-voices.md
+
+## [2026-12-21] ingest | Toonflow: previs-first novel-to-drama workflow
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-20-toonflow-novel-to-drama-3d-previs.md
+- Updated: Toonflow
