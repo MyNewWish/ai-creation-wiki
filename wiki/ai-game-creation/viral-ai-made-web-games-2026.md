@@ -49,3 +49,4 @@ What each game is:
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), comparing four publishing routes
 - [awesome-gpt-6.3-astra-games](awesome-gpt-6.3-astra-games.md), a 295-entry list of browser games made with GPT-6.3 Astra, plus their public prompts
 - [Web game monetization platforms (11 routes)](../game-design-cases/web-game-monetization-platforms.md)
+- [《沙威玛传奇》 Shawarma Legend](../game-design-cases/shawarma-legend.md): solo cooking game whose AI-cloned multilingual greeting went viral in China

@@ -523,3 +523,7 @@
 - Raw: raw/ai-3d-and-motion/2026-12-20-google-gnm-3d-head-model-teeth-and-tongue.md
 - Raw: raw/ai-3d-and-motion/gnm-readme.md
 - Updated: AI 3D and motion tools compared
+
+## [2026-12-21] ingest | 《沙威玛传奇》 Shawarma Legend: solo cooking game voiced with AI
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-18-shawarma-legend-solo-dev-ai-voices.md

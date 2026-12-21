@@ -89,3 +89,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Where a solo AI-made game earns money](four-platforms-for-solo-ai-games.md), platform shares, fees and tax for WeChat, Steam, App Store and Poki/CrazyGames
 - [Don't generate the whole game first: an eight-stage AI game workflow](../ai-game-creation/eight-stage-ai-game-workflow.md), vertical slice before scale
 - [AAAWorld](../ai-game-creation/aaaworld.md): playability drives human ratings of AI-made games more than visuals
+- [《沙威玛传奇》 Shawarma Legend](shawarma-legend.md)
