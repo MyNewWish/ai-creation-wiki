@@ -691,3 +691,9 @@
 - Updated: AI 3D and motion tools compared (row and overview; now twenty-two tools)
 - Cascade: Sculta, Rattle, Blender Skills (See Also)
 - Note: post's 1.15 MB / 217.4x / 109.8x figures predate the README's 1.22 MB / 189x / 110x; README figures used
+
+## [2026-12-22] ingest | Game vs graphics vs rendering engines
+- Disposition: New
+- Raw: raw/game-engines/2026-11-04-open-source-game-graphics-rendering-engines-landscape.md
+- Created: Game vs graphics vs rendering engines: an open-source landscape
+- Cascade: Cocos Engine, Three.js skill VFX in xianmen, Bob (See Also)

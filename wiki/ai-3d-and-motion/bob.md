@@ -89,3 +89,4 @@ The WeChat post quotes an earlier version of the same test: a 1.15 MB binary, 21
 - [Rattle (Anthropic)](../ai-coding-agents/rattle.md): the verified language Bob is written in
 - [Blender Skills](blender-skills.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Game vs graphics vs rendering engines](../game-engines/game-graphics-rendering-engines-landscape.md): open-source landscape incl. Cycles, PBRT, Mitsuba

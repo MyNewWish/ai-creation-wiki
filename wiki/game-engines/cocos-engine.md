@@ -2,7 +2,7 @@
 
 > Sources: Cocos, cocos/cocos-engine GitHub README and repository metadata, collected 2026-12-10; nexu-io, OpenGame README, collected 2026-12-10
 > Raw: [cocos-engine-readme](../../raw/game-engines/cocos-engine-readme.md); [opengame-readme](../../raw/ai-game-creation/opengame-readme.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -64,3 +64,4 @@ Windows, Mac, iOS, Android, HarmonyOS, Web, Facebook Instant Games, WeChat Mini 
 - [AI game creation tools compared](../ai-game-creation/ai-game-creation-tools-compared.md)
 - [Open source games list](../open-source-games/open-source-games-list.md)
 - [Three.js skill VFX in xianmen](threejs-skill-vfx-xianmen.md)
+- [Game vs graphics vs rendering engines](game-graphics-rendering-engines-landscape.md): where Cocos sits among open-source engines

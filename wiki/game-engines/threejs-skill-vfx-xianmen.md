@@ -81,3 +81,4 @@ The showcase clips were not screen recordings. The author stopped the frame loop
 - [Cocos Engine](cocos-engine.md)
 - [Starglade](../game-design-cases/starglade.md): another large Three.js game (MOBA, 200 Pilots)
 - [Alderford game skills](../ai-game-creation/mengto-alderford-game-skills.md): Muse Video 2 spell studies rebuilt in three.js
+- [Game vs graphics vs rendering engines](game-graphics-rendering-engines-landscape.md): Three.js as a graphics engine, not a game engine
