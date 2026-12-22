@@ -1,8 +1,8 @@
 # Humanoit: shape, groom and dress 3D characters in the browser
 
-> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21
-> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md)
-> Updated: 2026-12-21
+> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on)
+> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md)
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -44,6 +44,24 @@ Unlike most entries in this wiki, it is not a generator. Characters stay editabl
 
 GLB output can go on to a game engine, Three.js, Blender or Unreal.
 
+### What the exports carry (hands-on, second source)
+
+A second article ran the local browser preview (not Companion) and read the export dialog closely:
+
+- **Game GLB:** neutral **A-pose, 52 Mixamo bones, 51 facial blendshapes**, at most 4 skin weights per vertex. To keep the pose you set, use the rigged-model export instead.
+- **Cloth does not travel.** The dialog says visible clothing goes into the GLB, but real-time cloth simulation stays in Humanoit. Folds and drape are not in the file.
+- Textures export at 2048 px. Native state is saved as `.body` and `.face.json`. Face maps cover base colour, normal, roughness, cavity and occlusion on UV tiles 1001 and 1002.
+- Legacy template export is unavailable; use the surface model for OBJ.
+
+**Other observations:**
+
+- The left column has 12 sections.
+- There are 11 pose presets, from A-pose and T-pose to Contrapposto and Kawaii. Posing recomputes measurements: Contrapposto moved the height readout from 168.8 cm to 167.6 cm.
+- The default Idle clip is 45.30 s at 30 fps, with contact data (Sole samples 886/886, Finger contacts 8).
+- The default outfit is two Cotton jersey layers, with Ease, Clearance and Peak stretch readouts.
+- The UI can switch to **简体中文** in Settings. The main panels are translated; Companion, MCP and some pro tools stay in English.
+- Settings lists **Nano Banana and Tripo** integrations, which send requests to Google or Tripo when enabled. The Companion-carried MCP bridge has three permissions: edit control, viewport capture and project file access.
+
 ## Companion and MCP
 
 **Humanoit Companion** is a local program for Mac and Windows. The browser stays light, and Companion does the heavier work:
@@ -82,6 +100,8 @@ Development scripts include `npm run test:public` (no character files needed), `
 | Companion | needed even on first use | the local preview opens the Petite body without Companion; native tools such as cloth simulation still need it |
 | Extra setup for the preview | not mentioned | a prepared private asset directory, set in `HUMANOIT_PREVIEW_HOME` |
 
+The second, hands-on article sides with the README: the dev server exits without the private asset directory (which needs `PrivateAssets/CharacterRuntime`, `Materials` and `Library`), and first use downloads about 83 MB.
+
 The MCP guide tells you to open `/editor` and run the Companion command. The article follows that guide.
 
 ## Licence: the code is MIT, most assets are not
@@ -92,7 +112,8 @@ The MIT licence covers the original code, the docs, the editor and Companion, an
 - Momentum Human Rig and pose data use Apache 2.0, with a Meta notice;
 - SAFE-Hair photo-to-hair generation is limited to **internal noncommercial research**;
 - cloth baking goes through a separately installed GPL-3.0-or-later Blender integration;
-- one stocking detail package is third-party material, with distribution pending review.
+- one stocking detail package is third-party material, with distribution pending review;
+- After Hours fabric detail maps have no redistribution permission (second article).
 
 For game or commercial use, the safe parts are the editor itself and your own MIT assets. Treat exported characters as carrying the terms of whatever packages built them.
 

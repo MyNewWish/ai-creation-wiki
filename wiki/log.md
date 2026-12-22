@@ -778,3 +778,8 @@
 - Created: Seven agent skills for explainer and motion video
 - Cascade: huashu-art-motion, Story to Hand-drawn Video, lemo-animi, VoiceStudio (See Also)
 - Note: anatomy's GitHub description (isometric illustrations) differs from the article (teardown animation); recorded
+
+## [2026-12-22] ingest | Humanoit hands-on (second article)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md
+- Updated: Humanoit (export contents: game GLB 52 Mixamo bones / 51 blendshapes, cloth sim not exported; poses, Chinese UI, integrations; first-use download discrepancy resolved toward README)
