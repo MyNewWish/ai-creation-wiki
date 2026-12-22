@@ -38,6 +38,7 @@ Coding-agent clients and control planes: tools that run, orchestrate and supervi
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Agent-skill supply-chain attacks (December)](ai-coding-agents/agent-skill-supply-chain-attacks.md) | Secondhand summary: LeaderboardCoup (5,000+ poisoned skills.sh packages, 1.01亿 fake installs, Windows stealer), AI-Hulud config worm, 1,100+ live secrets in public .claude/settings.local.json; read-only checks, four rules, T0–T3 trust tiers | 2026-12-22 |
 | [T3 Code](ai-coding-agents/t3code.md) | MIT control plane for local coding agents (Claude Code, Codex, ACP…): one server, desktop/web/phone clients, worktrees, remote | 2026-12-10 |
 | [Muse Glimmer 1.5 (Meta)](ai-coding-agents/muse-glimmer-1-5.md) | Apache-2.0 open-weight ~30B multimodal model retrained for coding agents; DeepSWE 4.4%→74.1% (Meta, different settings), AA index 31; 4-bit on 24–32GB GPUs or 32GB Macs; muse-inference engine (`pull glimmer_1_5`, `serve pi|opencode|hermes`), no API key, 1M+ context | 2026-12-21 |
 | [OpenBot (CopilotKit)](ai-coding-agents/openbot.md) | Self-hostable AI-coworker workspace: Bots with their own computers, tools and routines; any AG-UI agent (15 framework examples), MCP tools, Cedar policies, approvals, audit, take-over; MIT template but needs separately licensed CopilotKit Intelligence (free locally); example: a three-agent weekly repo-review team | 2026-12-19 |

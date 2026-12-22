@@ -53,3 +53,4 @@ The code is MIT, but the T3 Code name, logos and icons are trademarks of T3 Tool
 - [Rattle (Anthropic)](rattle.md), a verified programming language for AI-written code
 - [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode
 - [AgentOffice](agent-office.md): visual multi-agent team simulation
+- [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md): poisoned skills.sh packages, the AI-Hulud worm and leaked settings.local.json; how to vet a skill

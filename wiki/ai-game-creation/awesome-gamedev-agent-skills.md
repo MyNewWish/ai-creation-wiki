@@ -56,3 +56,4 @@ From the WeChat article's Q&A:
 - [Claude Code Game Studios](claude-code-game-studios.md)
 - [Ten popular agent skills for making small games](ten-popular-game-skills.md): ranked shortlist incl. game-feel and threejs-game-ui-designer
 - [Alderford game skills](mengto-alderford-game-skills.md): video-to-three.js spell VFX, multipart Tripo3D rigs, AAA visual QA loop
+- [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md): poisoned skills.sh packages, the AI-Hulud worm and leaked settings.local.json; how to vet a skill

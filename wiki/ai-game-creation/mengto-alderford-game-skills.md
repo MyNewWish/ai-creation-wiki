@@ -108,3 +108,4 @@ The post's three limits:
 - [Sac's Little Prince AI 3D game workflow](sac-little-prince-ai-3d-game-workflow.md): another Tripo-based pipeline
 - [Codex + Blender MCP ghost ship](../ai-3d-and-motion/codex-blender-mcp-ghost-ship.md): similar visual QA in Blender
 - [Eteru-ThreeJS-VFX](../game-engines/eteru-threejs-vfx.md): a ready-made spell library with a 24-tool MCP server
+- [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md): poisoned skills.sh packages, the AI-Hulud worm and leaked settings.local.json; how to vet a skill

@@ -733,3 +733,10 @@
 - Raw: raw/ai-game-creation/2026-11-21-cocos-creator-mcp-ai-builds-the-stage.md
 - Created: Cocos Creator + MCP: have the AI build the stage, not paint a canvas
 - Cascade: Cocos Engine, Godot AI, Codex + Blender MCP ghost ship (See Also)
+
+## [2026-12-22] ingest | Agent-skill supply-chain attacks
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-22-skills-sh-leaderboardcoup-poisoned-skills.md
+- Created: Agent-skill supply-chain attacks: LeaderboardCoup, AI-Hulud and leaked settings
+- Cascade: Awesome gamedev agent skills, Ten popular game skills, Meng To's agent skills, T3 Code (See Also)
+- Note: secondhand; JFrog / AIR Research Lab / Apiiro & GitGuardian reports not read
