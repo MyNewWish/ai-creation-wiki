@@ -166,6 +166,7 @@ Game engines and their runtimes, editors and tooling.
 | Article | Summary | Updated |
 |---------|---------|---------|
 | [Game vs graphics vs rendering engines](game-engines/game-graphics-rendering-engines-landscape.md) | Infographic survey: game ⊃ graphics ⊃ rendering engine, with a comparison matrix; open-source engines by layer with licences (Unreal, O3DE, Godot, Flax, Bevy, Cocos, Stride, Wicked; OGRE, OSG, VSG, Diligent, The Forge, Falcor, Three.js; Filament, OSPRay, Cycles, MoonRay, LuxCore, Appleseed, ProRender, PBRT, Mitsuba) | 2026-12-22 |
+| [Eteru-ThreeJS-VFX (SunneV)](game-engines/eteru-threejs-vfx.md) | Apache-2.0 zero-install browser VFX studio (Three.js/WebGL 2), vibe-coded for a Bevy game: 4,930 seeded presets, Creative/Combat/Scenes/Survival workspaces, LOD, export to Three.js, GIF/WebM and shader atlases for Bevy, Godot, Unity, Unreal; 24-tool MCP server | 2026-12-22 |
 | [Three.js skill VFX in xianmen](game-engines/threejs-skill-vfx-xianmen.md) | Dev log: ninety spells from three vendored three.js reference engines; 16 ability classes + flat derive() params; GLSL ice in world/local space; instances store dice not sizes; log-depth, ground-height and renderer-state patches | 2026-12-21 |
 | [Cocos Engine (Cocos Creator runtime)](game-engines/cocos-engine.md) | Open-source C++/TypeScript runtime behind the Cocos Creator editor: platforms, GFX backends, render pipeline, build and contribution workflow | 2026-12-10 |
 

@@ -76,3 +76,4 @@ Licence labels below are the post's own and were not re-checked project by proje
 - [Three.js skill VFX in xianmen](threejs-skill-vfx-xianmen.md)
 - [Bob](../ai-3d-and-motion/bob.md)
 - [Open-source games list](../open-source-games/open-source-games-list.md)
+- [Eteru-ThreeJS-VFX](eteru-threejs-vfx.md): effects built on Three.js, exported to Bevy, Godot, Unity and Unreal

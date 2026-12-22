@@ -710,3 +710,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-21-codex-blender-mcp-ghost-ship-animation.md
 - Created: Codex + Blender MCP: a poster turned into a 7-second ghost-ship animation
 - Cascade: Blender Skills, Astra 3D Studio, Alderford game skills (See Also)
+
+## [2026-12-22] ingest | Eteru-ThreeJS-VFX
+- Disposition: New
+- Raw: raw/game-engines/eteru-threejs-vfx-readme.md; raw/game-engines/2026-12-21-eteru-threejs-vfx-3000-effects-in-browser.md
+- Created: Eteru-ThreeJS-VFX (SunneV)
+- Cascade: xianmen spell VFX, Alderford game skills, Three.js Game Skills, Game vs graphics vs rendering engines (See Also)

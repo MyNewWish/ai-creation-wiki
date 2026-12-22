@@ -77,3 +77,4 @@ It names things that do **not** count as done: a finished build, a pretty still,
 - [img2threejs](../ai-3d-and-motion/img2threejs.md)
 - [Sac's Little Prince AI 3D game workflow](sac-little-prince-ai-3d-game-workflow.md): another Tripo-based pipeline
 - [Codex + Blender MCP ghost ship](../ai-3d-and-motion/codex-blender-mcp-ghost-ship.md): similar visual QA in Blender
+- [Eteru-ThreeJS-VFX](../game-engines/eteru-threejs-vfx.md): a ready-made spell library with a 24-tool MCP server
