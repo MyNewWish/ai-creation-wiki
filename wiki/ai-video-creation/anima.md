@@ -57,3 +57,4 @@ For game makers, generating sprites or art offline with Anima is allowed. Shippi
 - [SeaArt](seaart.md)
 - [Toonflow](toonflow-app.md): AI short-drama workbench with ComfyUI support
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [LangCore Live2D Studio](../ai-3d-and-motion/langcore-live2d-studio.md): turn an anime character sheet into a face-tracked 2.5D avatar

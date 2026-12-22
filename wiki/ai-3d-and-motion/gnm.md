@@ -57,3 +57,4 @@ Google says the models were trained only on consented or synthetic data. It also
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Humanoit](humanoit.md): browser editor for whole characters (body, face, strand hair, pattern clothing), MCP-drivable
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): app-level digital-human projects
+- [LangCore Live2D Studio](langcore-live2d-studio.md): 2.5D route: 47 AI-split layers, local ARKit-52 face tracking

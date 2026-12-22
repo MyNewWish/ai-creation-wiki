@@ -816,3 +816,11 @@
 - Created: ComfyTV (jtydhr88)
 - Updated: AI video creation tools compared (row; now twenty-four tools)
 - Cascade: OpenTV, MiniMax H3, Video Canvas (See Also)
+
+## [2026-12-22] ingest | LangCore Live2D Studio
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/langcore-live2d-studio-readme-excerpt.md (AGPL / CC BY-NC-ND, excerpt only); raw/ai-3d-and-motion/2026-12-11-langcore-live2d-47-layers-from-one-sheet.md
+- Created: LangCore Live2D Studio
+- Updated: AI 3D and motion tools compared (row; now twenty-four tools)
+- Cascade: Five open-source digital humans, GNM, Humanoit, Anima (See Also)
+- Note: pendulum chains 12 (README) vs 10 (article) recorded; README malware warning about fake installers included

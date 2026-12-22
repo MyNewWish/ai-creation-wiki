@@ -124,3 +124,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [Kimodo](kimodo.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [ArtCraft](../ai-video-creation/artcraft.md): 17 agent-drivable native Rust apps, incl. TextureCraft and MaterialCraft
+- [LangCore Live2D Studio](langcore-live2d-studio.md): browser 2.5D avatar rig from one anime sheet

@@ -47,3 +47,4 @@ The article describes each project but gives no benchmarks. The stars and licenc
 - [GNM](../ai-3d-and-motion/gnm.md)
 - [Voicebox](../speech-and-voice/voicebox.md)
 - [Five AI voiceover models](../speech-and-voice/five-ai-voiceover-models.md)
+- [LangCore Live2D Studio](../ai-3d-and-motion/langcore-live2d-studio.md): build a face-tracked Live2D-style avatar from one character sheet
