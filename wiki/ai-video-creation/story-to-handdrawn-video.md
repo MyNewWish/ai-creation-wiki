@@ -2,7 +2,7 @@
 
 > Sources: gnipbao, story-to-handdrawn-video GitHub README and repository metadata, collected 2026-12-10
 > Raw: [story-to-handdrawn-video-readme](../../raw/ai-video-creation/story-to-handdrawn-video-readme.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -23,3 +23,4 @@ story-to-handdrawn-video (gnipbao/story-to-handdrawn-video, MIT) is an agent ski
 - [cs-board](cs-board.md)
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
 - [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model
+- [Seven agent skills for explainer and motion video](seven-video-ai-skills.md): huashu, anatomy, sweety-handdraw, lemo-wake, simon-skills, vox-director, hand-drawn prompts

@@ -771,3 +771,10 @@
 - Raw: raw/ai-video-creation/2026-11-07-five-open-source-digital-human-projects.md
 - Created: Five open-source digital humans (AIRI, Open-LLM-VTuber, Fay, LiveTalking, Duix-Mobile)
 - Cascade: LocAvatar, Vidu S3, GNM (See Also)
+
+## [2026-12-22] ingest | Seven agent skills for explainer and motion video
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-18-seven-video-ai-skills.md
+- Created: Seven agent skills for explainer and motion video
+- Cascade: huashu-art-motion, Story to Hand-drawn Video, lemo-animi, VoiceStudio (See Also)
+- Note: anatomy's GitHub description (isometric illustrations) differs from the article (teardown animation); recorded
