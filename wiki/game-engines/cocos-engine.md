@@ -65,3 +65,4 @@ Windows, Mac, iOS, Android, HarmonyOS, Web, Facebook Instant Games, WeChat Mini 
 - [Open source games list](../open-source-games/open-source-games-list.md)
 - [Three.js skill VFX in xianmen](threejs-skill-vfx-xianmen.md)
 - [Game vs graphics vs rendering engines](game-graphics-rendering-engines-landscape.md): where Cocos sits among open-source engines
+- [Cocos Creator + MCP, stage first](../ai-game-creation/cocos-creator-mcp-stage-first.md): letting an agent build editable scenes in Cocos Creator

@@ -727,3 +727,9 @@
 - Raw: raw/speech-and-voice/2026-11-13-five-ai-voiceover-models.md
 - Created: Picking an AI voiceover model: five options and a consent checklist
 - Cascade: VibeVoice, Voicebox, VoiceStudio (See Also)
+
+## [2026-12-22] ingest | Cocos Creator + MCP, stage first
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-11-21-cocos-creator-mcp-ai-builds-the-stage.md
+- Created: Cocos Creator + MCP: have the AI build the stage, not paint a canvas
+- Cascade: Cocos Engine, Godot AI, Codex + Blender MCP ghost ship (See Also)
