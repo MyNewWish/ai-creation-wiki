@@ -2,7 +2,7 @@
 
 > Sources: nexu-io, opentv GitHub README and repository files, collected 2026-12-17; AI导航 (WeChat), "OpenDesign TV：把短剧生产线搬上画布的开源 AI 影视工作台", 2026-12-17; 终将Ai行 (WeChat), GitHub突破1000 Star！开源AI短剧工作台OpenTV, 2026-12-18; AI老算盘 (WeChat), 刚开源就把 Higgsfield 和 LibTV 掀了，这个影视工作台有点东西。, 2026-12-16
 > Raw: [opentv-readme](../../raw/ai-video-creation/opentv-readme.md); [2026-12-17-opendesign-tv-open-source-ai-film-canvas](../../raw/ai-video-creation/2026-12-17-opendesign-tv-open-source-ai-film-canvas.md); [2026-12-18-opentv-1000-stars-codex-short-drama](../../raw/ai-video-creation/2026-12-18-opentv-1000-stars-codex-short-drama.md); [2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap](../../raw/ai-video-creation/2026-12-16-opendesign-tv-reality-check-shipped-vs-roadmap.md)
-> Updated: 2026-12-20
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -75,3 +75,4 @@ The "10× cheaper" claim compares the cheapest mix with closed studios. A launch
 - [Toonflow](toonflow-app.md)
 - [MiniMax H3](minimax-h3.md)
 - [shuohao-skills](shuohao-skills.md): agent skills from novel to H3/Seedance storyboard packs
+- [ComfyTV](comfytv.md): TapNow/LibTV-style canvas that lives inside ComfyUI (GPL-3.0, 51-tool MCP)

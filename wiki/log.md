@@ -809,3 +809,10 @@
 - Raw: raw/ai-coding-agents/catbox-readme.md
 - Created: CatBox (猫窝)
 - Cascade: T3 Code, AgentOffice, OpenBot, 麦田 Maitian (See Also)
+
+## [2026-12-22] ingest | ComfyTV
+- Disposition: New
+- Raw: raw/ai-video-creation/comfytv-readme-excerpt.md (GPL-3.0, excerpt only); raw/ai-video-creation/2026-11-01-comfytv-open-source-tapnow.md
+- Created: ComfyTV (jtydhr88)
+- Updated: AI video creation tools compared (row; now twenty-four tools)
+- Cascade: OpenTV, MiniMax H3, Video Canvas (See Also)

@@ -2,7 +2,7 @@
 
 > Sources: hollisorg/iv-studio README; FlashML-org/FreeVideo README; shijue-aid/aid-studio README; AIPowerGrid/openfield README, all collected 2026-12-10
 > Raw: [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -41,3 +41,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [SeaArt (海艺互娱)](seaart.md): commercial platform that offers MiniMax H3 among many hosted models
 - [OpenTV](opentv.md), which routes cheap shot rendering to MiniMax H3
 - [shuohao-skills](shuohao-skills.md): storyboard skill exporting H3 production packs
+- [ComfyTV](comfytv.md): ComfyUI canvas shipping MiniMax H3 workflows and an h3-cinematic-director skill
