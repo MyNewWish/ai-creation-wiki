@@ -716,3 +716,8 @@
 - Raw: raw/game-engines/eteru-threejs-vfx-readme.md; raw/game-engines/2026-12-21-eteru-threejs-vfx-3000-effects-in-browser.md
 - Created: Eteru-ThreeJS-VFX (SunneV)
 - Cascade: xianmen spell VFX, Alderford game skills, Three.js Game Skills, Game vs graphics vs rendering engines (See Also)
+
+## [2026-12-22] ingest | MengTo/skills as an aesthetics library
+- Disposition: Update
+- Raw: raw/ai-game-creation/mengto-skills-readme-overview.md; raw/ai-game-creation/2026-12-22-mengto-skills-designer-aesthetics-library.md
+- Updated: Alderford game skills, retitled "Meng To's agent skills (MengTo/skills)", with a section on the wider repo (landing pages, Rain Hollow, Room 07)

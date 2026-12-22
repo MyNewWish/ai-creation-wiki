@@ -1,7 +1,7 @@
-# Alderford game skills (Meng To): spell VFX, multipart rigs and visual QA for three.js
+# Meng To's agent skills (MengTo/skills): Alderford, Rain Hollow, Room 07 and design-grade pages
 
-> Sources: Meng To, MengTo/skills GitHub README and three SKILL.md files, collected 2026-12-22; 十木木的探索日记 (WeChat), "7天做出带法术的3D游戏，三个AI分工", 2026-12-22
-> Raw: [mengto-alderford-game-skills](../../raw/ai-game-creation/mengto-alderford-game-skills.md); [2026-12-22-alderford-7-day-3d-spell-game-three-ais](../../raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md)
+> Sources: Meng To, MengTo/skills GitHub README and three SKILL.md files, collected 2026-12-22; 十木木的探索日记 (WeChat), "7天做出带法术的3D游戏，三个AI分工", 2026-12-22; 寅时三刻 (WeChat), "1.2万星开源！设计师给AI的审美库", 2026-12-22
+> Raw: [mengto-alderford-game-skills](../../raw/ai-game-creation/mengto-alderford-game-skills.md); [2026-12-22-alderford-7-day-3d-spell-game-three-ais](../../raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md); [mengto-skills-readme-overview](../../raw/ai-game-creation/mengto-skills-readme-overview.md); [2026-12-22-mengto-skills-designer-aesthetics-library](../../raw/ai-game-creation/2026-12-22-mengto-skills-designer-aesthetics-library.md)
 > Updated: 2026-12-22
 
 ## Overview
@@ -62,6 +62,36 @@ The loop has seven steps:
 7. **Continue** by trying to break the result.
 
 It names things that do **not** count as done: a finished build, a pretty still, a line count, and a score the agent gave itself.
+
+## The wider repo (second source)
+
+A second WeChat post (寅时三刻) frames MengTo/skills as **a designer's aesthetics library for AI**. Its target problem is AI-built pages that look like cheap templates: purple-blue gradient cards, stiff rounded corners, flat typography. Meng To founded the design-course platform DesignCode. Per the post, the repo gained 500+ stars in one day to pass 1.25万 (12,500), under MIT. It holds 310 SKILL.md files at the latest commit read.
+
+The README opens with three groups beyond Alderford:
+
+- **Design-grade landing pages.** Each page links to its live site and to separately installable skills:
+  - **Exuvia:** a 3D robot follows the cursor and scans the interface while rain drips off glass buttons. Coded with GPT-6.2 Astra.
+  - **Folvra:** an ink landscape revealed on hover. Designed with Seedream 5.0 Pro, with transparent layers from Seedream 5.5.
+  - **Saltmere:** 3D instruments and a crane that dissolves into particles. A prototype took 30 minutes; the finished page took **about 20 hours of agent time over four days**.
+  - **Cloud Pass:** an endless Three.js motorbike ride.
+- **Rain Hollow.** A Diablo-inspired dungeon game built with Astra 6.3, with three skills:
+  - Game Bosses: four fights, including a chain you can dodge, block or stop with a gate.
+  - Video to Animations: a five-second clip becomes a playable throw.
+  - Procedural Dungeons: five floor types, with every path tested.
+
+  Like Alderford, it used Muse Video 2 to study boss motion before rebuilding the attacks in Three.js.
+- **Room 07.** Five Three.js skills, each with a working example:
+  - a cyberpunk room lit by a warm lamp and a passing train;
+  - readable 3D books whose pages turn without stretching the print;
+  - a cartridge you can lift and turn 360°;
+  - retro consoles and a CRT PC;
+  - an animated station sign.
+
+The post's three limits:
+
+1. The skills raise the **floor**, but a polished page still takes many hours of agent work, not a 30-second prompt.
+2. Heavy Three.js is wasted on news sites and admin back-ends.
+3. **Install only the one or two skills you need**, not all of them, so they don't crowd the context.
 
 ## Why it matters
 

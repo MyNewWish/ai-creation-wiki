@@ -82,4 +82,4 @@ The showcase clips were not screen recordings. The author stopped the frame loop
 - [Starglade](../game-design-cases/starglade.md): another large Three.js game (MOBA, 200 Pilots)
 - [Alderford game skills](../ai-game-creation/mengto-alderford-game-skills.md): Muse Video 2 spell studies rebuilt in three.js
 - [Game vs graphics vs rendering engines](game-graphics-rendering-engines-landscape.md): Three.js as a graphics engine, not a game engine
-- [Eteru-ThreeJS-VFX](eteru-threejs-vfx.md): browser studio of 4,930 deterministic spell presets with engine export and MCP
+- [Eteru-ThreeJS-VFX](eteru-threejs-vfx.md): browser studio of seeded spell presets with engine export and MCP
