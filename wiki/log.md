@@ -831,3 +831,9 @@
 - Created: earshot
 - Updated: index section description for speech-and-voice (now includes mastering and sound effects)
 - Cascade: cctv-voice-mastering, Ten popular game skills, Awesome gamedev agent skills, CineCode (See Also)
+
+## [2026-12-22] ingest | Overseas new mobile games to watch, No.4
+- Disposition: New
+- Raw: raw/game-design-cases/2026-11-11-overseas-new-games-hit-prototypes-no4.md
+- Created: Overseas new mobile games to watch, No.4
+- Cascade: Casual mechanic mashups, Century Games casual horse racing, The other half of an AI-game jackpot, Retention design (See Also)

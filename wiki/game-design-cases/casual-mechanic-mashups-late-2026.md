@@ -2,7 +2,7 @@
 
 > Sources: GAME游意思 (WeChat), 【一周游语Vol.168】Smash Fest-like继续衍生各种创意新游挪车、货柜、Block Out、打砖块迎来全新组合……, 2026-11-27
 > Raw: [2026-11-27-weekly-casual-games-vol-168-smash-fest-likes](../../raw/game-design-cases/2026-11-27-weekly-casual-games-vol-168-smash-fest-likes.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -44,3 +44,4 @@ None of these games is AI-made. The page is here as a reference for the mechanic
 - [Water Sort Puzzle](../open-source-games/water-sort.md): an open-source sort game
 - [Web game monetization platforms](web-game-monetization-platforms.md)
 - [Dear Passengers (FLEXUS Games)](dear-passengers.md): co-op physics game's Android UA breakdown
+- [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each

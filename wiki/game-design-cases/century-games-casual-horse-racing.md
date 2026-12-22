@@ -2,7 +2,7 @@
 
 > Sources: DennisLook (WeChat), "点点互动也来抢休闲小游戏饭碗了？一口气测7款 Sort 新游", 2026-12-09
 > Raw: [2026-12-09-century-games-sort-tests-and-hit-rate](../../raw/game-design-cases/2026-12-09-century-games-sort-tests-and-hit-rate.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -54,3 +54,4 @@ The article closes by promoting the author's open-source "创意决策系统" (a
 - [Defilade](defilade.md)
 - [Water Sort Puzzle (Evgeny-/water-sort)](../open-source-games/water-sort.md), an open-source water-sort game whose difficulty is measured by a solver
 - [Casual-game mechanic mashups (一周游语 Vol.168)](casual-mechanic-mashups-late-2026.md): seven new Jam/Loop/Sort/Smash Fest-like hybrids reviewed
+- [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each

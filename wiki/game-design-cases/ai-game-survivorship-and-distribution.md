@@ -62,3 +62,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [Defilade](defilade.md)
 - [Retention design for AI-made games](retention-design-for-ai-made-games.md)
 - [Web game monetization platforms](web-game-monetization-platforms.md)
+- [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each

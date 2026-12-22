@@ -95,3 +95,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [《沙堡 / Sandcastle》](sandcastle.md): no-fail sandbox kept tense by erosion; collectibles unlock beaches
 - [Why some AI-made Steam games sell](ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
+- [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
