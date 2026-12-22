@@ -2,7 +2,7 @@
 
 > Sources: Google, GNM GitHub README and package docs, collected 2026-12-21; GH开源捕手 (WeChat), Google开源3D数字人GNM登顶榜一！能复刻到牙齿和舌头, 2026-12-20
 > Raw: [gnm-readme](../../raw/ai-3d-and-motion/gnm-readme.md); [2026-12-20-google-gnm-3d-head-model-teeth-and-tongue](../../raw/ai-3d-and-motion/2026-12-20-google-gnm-3d-head-model-teeth-and-tongue.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -56,3 +56,4 @@ Google says the models were trained only on consented or synthetic data. It also
 - [Kimodo](kimodo.md): body motion generation
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Humanoit](humanoit.md): browser editor for whole characters (body, face, strand hair, pattern clothing), MCP-drivable
+- [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): app-level digital-human projects

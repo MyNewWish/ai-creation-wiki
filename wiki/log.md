@@ -765,3 +765,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-11-13-sand3d-100k-code-built-models-asset-library.md
 - Updated: sand3d (Sandflow) (exact model, articulated and joint counts; companion repos comfyui-dust and sandflow-evals)
+
+## [2026-12-22] ingest | Five open-source digital humans
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-11-07-five-open-source-digital-human-projects.md
+- Created: Five open-source digital humans (AIRI, Open-LLM-VTuber, Fay, LiveTalking, Duix-Mobile)
+- Cascade: LocAvatar, Vidu S3, GNM (See Also)

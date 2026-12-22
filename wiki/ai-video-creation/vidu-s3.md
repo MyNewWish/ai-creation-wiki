@@ -2,7 +2,7 @@
 
 > Sources: shengshu-ai, Vidu-S3 GitHub README and LICENSE, collected 2026-12-19; AIGC Studio, 可以与数字人实时对话了！清华&生数科技开源 Vidu S3, 2026-12-19
 > Raw: [vidu-s3-readme](../../raw/ai-video-creation/vidu-s3-readme.md); [2026-12-19-vidu-s3-real-time-avatar-editing-game](../../raw/ai-video-creation/2026-12-19-vidu-s3-real-time-avatar-editing-game.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -91,3 +91,4 @@ The licence is the Vidu S3 Community Model License Agreement (dated December 6, 
 - [Ming Voice](../speech-and-voice/ming-voice.md), real-time local voice interaction without video
 - [MiniMax H3 (video model)](minimax-h3.md), an open-weight offline video model
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Five open-source digital humans](open-source-digital-humans.md): open-source alternatives for real-time avatars
