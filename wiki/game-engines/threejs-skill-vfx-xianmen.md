@@ -2,7 +2,7 @@
 
 > Sources: 开发者全栈之路 (WeChat), ThreeJS Web游戏开发日志03-关于在web端如何实现酷炫技能特效, 2026-12-20
 > Raw: [2026-12-20-threejs-web-game-devlog-03-skill-vfx](../../raw/game-engines/2026-12-20-threejs-web-game-devlog-03-skill-vfx.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -80,3 +80,4 @@ The showcase clips were not screen recordings. The author stopped the frame loop
 - [three.js game skills](../ai-game-creation/threejs-game-skills.md)
 - [Cocos Engine](cocos-engine.md)
 - [Starglade](../game-design-cases/starglade.md): another large Three.js game (MOBA, 200 Pilots)
+- [Alderford game skills](../ai-game-creation/mengto-alderford-game-skills.md): Muse Video 2 spell studies rebuilt in three.js

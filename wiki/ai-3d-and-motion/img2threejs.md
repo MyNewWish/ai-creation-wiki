@@ -2,7 +2,7 @@
 
 > Sources: img2threejs, img2threejs GitHub README and repository metadata, collected 2026-12-10; AI提效赋能 (WeChat), "一张图变 3D 代码：这个开源项目狂揽 21K Star", 2026-11-17
 > Raw: [img2threejs-readme](../../raw/ai-3d-and-motion/img2threejs-readme.md); [2026-11-17-img2threejs-image-to-threejs-code-21k-star](../../raw/ai-3d-and-motion/2026-11-17-img2threejs-image-to-threejs-code-21k-star.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -41,3 +41,4 @@ To install it as a Claude Code skill, clone the repo into `~/.claude/skills/img2
 - [Code Any Shape](code-any-shape.md), image to editable Blender code from a dedicated model
 - [Papercraft](papercraft.md), a skill that builds pop-up paper worlds in three.js
 - [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code
+- [Alderford game skills](../ai-game-creation/mengto-alderford-game-skills.md): multipart rigging of Tripo3D characters

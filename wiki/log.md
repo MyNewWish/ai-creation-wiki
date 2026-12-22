@@ -660,3 +660,9 @@
 - Raw: raw/speech-and-voice/voicebox-readme.md
 - Created: Voicebox
 - Cascade: VoiceStudio, VibeVoice, Shawarma Legend (See Also)
+
+## [2026-12-22] ingest | Alderford game skills (MengTo/skills)
+- Disposition: New
+- Raw: raw/ai-game-creation/mengto-alderford-game-skills.md; raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md
+- Created: Alderford game skills (Meng To)
+- Cascade: Three.js Game Skills, Ten popular game skills, Awesome gamedev agent skills, xianmen spell VFX, img2threejs (See Also)

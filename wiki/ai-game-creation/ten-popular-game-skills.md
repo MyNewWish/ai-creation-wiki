@@ -2,7 +2,7 @@
 
 > Sources: 库米工具 (WeChat picture post), AI做小游戏的10个实用Skills, 2026-10-15
 > Raw: [2026-10-15-ten-practical-skills-for-ai-mini-games](../../raw/ai-game-creation/2026-10-15-ten-practical-skills-for-ai-mini-games.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -33,3 +33,4 @@ A one-image WeChat post ranks ten agent skills for making small games, each with
 - [Awesome GameDev Agent Skills](awesome-gamedev-agent-skills.md)
 - [three.js game skills](threejs-game-skills.md)
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
+- [Alderford game skills](mengto-alderford-game-skills.md): video-to-three.js spell VFX, multipart Tripo3D rigs, AAA visual QA loop
