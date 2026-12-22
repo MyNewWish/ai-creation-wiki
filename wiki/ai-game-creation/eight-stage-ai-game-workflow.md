@@ -1,8 +1,8 @@
 # Don't generate the whole game first: an eight-stage AI game workflow
 
-> Sources: 宠物归宿朵朵, “用 AI 做游戏，千万不要上来就生成完整游戏”, 2026-12-19
-> Raw: [2026-12-19-dont-generate-the-whole-game-eight-stages](../../raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md)
-> Updated: 2026-12-21
+> Sources: 宠物归宿朵朵, “用 AI 做游戏，千万不要上来就生成完整游戏”, 2026-12-19; 露西AI笔记, “别让AI随便生成1000关”, 2026-12-19
+> Raw: [2026-12-19-dont-generate-the-whole-game-eight-stages](../../raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md); [2026-12-19-dont-let-ai-randomly-generate-1000-levels](../../raw/ai-game-creation/2026-12-19-dont-let-ai-randomly-generate-1000-levels.md)
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -75,6 +75,20 @@ The author adds that the stages are not a rigid waterfall, and that small experi
 - **Stage 6 already exists in open source.** [Water Sort Puzzle](../open-source-games/water-sort.md) generates each level once, checks it with a solver and hardens it toward a measured difficulty curve.
 - **Stage 7 at its strictest is [tibo.dog and pstack](tibo-dog-pstack.md).** Agents merge only after lint, TLA+, replay and bundle-size checks pass, while the human mostly play-tests.
 - **Stage 8 is the subject of [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md),** whose thesis is that AI solved development, not design.
+
+## Stage 6 as a four-step pipeline (second source)
+
+A second post, an infographic from 露西AI笔记, draws stage 6 as its own pipeline. It argues that generating 1000 levels is easy; what is hard is making every one solvable, fun and fairly difficult.
+
+1. **Level template.** Sets the rules (push boxes, reach the goal, avoid obstacles) and the difficulty parameters: map size, box count, trap density and path complexity.
+2. **Generator.** Combines mechanics in batches, from tiles such as boxes, boulders, water, spikes, pressure plates and gears.
+3. **Solver.** Checks that every level can be solved and drops the ones that can't.
+4. **Difficulty evaluation.** Scores move count and strategic complexity, then orders levels into tiers:
+   - one star: learn the rules;
+   - two stars: combine mechanics;
+   - three stars: complex paths and several constraints at once.
+
+Its closing line: 「不是生成更多，而是稳定生产好关卡」 (not more levels, but good levels produced reliably). It covers the same ground as the first essay's generator, solver and evaluator, but adds the **template** as an explicit first step. It does not include the first essay's similarity filter.
 
 ## See Also
 

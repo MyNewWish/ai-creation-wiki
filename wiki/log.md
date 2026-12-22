@@ -666,3 +666,8 @@
 - Raw: raw/ai-game-creation/mengto-alderford-game-skills.md; raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md
 - Created: Alderford game skills (Meng To)
 - Cascade: Three.js Game Skills, Ten popular game skills, Awesome gamedev agent skills, xianmen spell VFX, img2threejs (See Also)
+
+## [2026-12-22] ingest | Don't let AI randomly generate 1000 levels
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-19-dont-let-ai-randomly-generate-1000-levels.md
+- Updated: Don't generate the whole game first: an eight-stage AI game workflow (new section on the four-step level pipeline)

@@ -6,7 +6,7 @@
 
 ## Overview
 
-Meng To spent 7 days building *Alderford*, an isometric action RPG in three.js. He then published the lessons as three agent skills in his MIT repo **MengTo/skills**, in the README section "Alderford game skills". The repo holds about 310 skills in total; the others cover pixel games, driving games, landing pages and video editing.
+Meng To spent 7 days building *Alderford*, an isometric action RPG in three.js. They then published the lessons as three agent skills in their MIT repo **MengTo/skills**, in the README section "Alderford game skills". The repo holds about 310 skills in total; the others cover pixel games, driving games, landing pages and video editing.
 
 A WeChat post frames the build as **three AIs splitting the work**:
 
