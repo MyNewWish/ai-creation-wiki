@@ -44,3 +44,4 @@ These match the wiki's longer workflows: a benchmark level before mass productio
 - [Don't generate the whole game first: eight-stage workflow](../ai-game-creation/eight-stage-ai-game-workflow.md)
 - [Viral AI-made web games (late 2026)](../ai-game-creation/viral-ai-made-web-games-2026.md)
 - [Four platforms for solo AI games](four-platforms-for-solo-ai-games.md)
+- [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work

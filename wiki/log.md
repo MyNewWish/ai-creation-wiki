@@ -747,3 +747,10 @@
 - Created: blender-anything (TiElixir)
 - Updated: AI 3D and motion tools compared (row and overview; now twenty-three tools)
 - Cascade: 3D Model Anything, LiteReality-Agent, Blender Skills, Codex + Blender MCP ghost ship (See Also)
+
+## [2026-12-22] ingest | The other half of an AI-game jackpot
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-14-ai-game-millionaire-student-other-half.md
+- Created: The other half of an AI-game jackpot: survivorship and distribution
+- Cascade: Four platforms for solo AI games, Why some AI-made Steam games sell, Retention design, Defilade (See Also)
+- Note: game unnamed in source; Slotbound / 《转运军团》 identification is an inference, marked as such; Steam 2025 figures differ from the four-platforms page

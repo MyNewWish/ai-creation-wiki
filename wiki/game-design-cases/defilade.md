@@ -98,3 +98,4 @@ Compare [Dirt Town](dirt-town.md): another solo Steam hit from the same week. It
 - [Starglade](starglade.md): a browser 5v5 MOBA with 200 Pilots, bots and online rooms
 - [《沙堡 / Sandcastle》](sandcastle.md): another one-system Steam launch, wet-sand physics
 - [Why some AI-made Steam games sell](ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules
+- [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
