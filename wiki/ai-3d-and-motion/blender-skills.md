@@ -31,3 +31,4 @@ Blender Skills (arjun988/blender-skills, MIT) is a skill pack that turns Cursor,
 - [Astra 3D Studio and a 20-repo open 3D studio stack](astra-3d-studio-and-20-tool-stack.md)
 - [Bob](bob.md): single-binary alternative to scripting headless Blender
 - [Codex + Blender MCP ghost ship](codex-blender-mcp-ghost-ship.md): a designer's four corrections from poster to 7-second animation
+- [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list

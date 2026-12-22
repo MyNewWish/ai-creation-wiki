@@ -61,3 +61,4 @@ The post publishes its prompt. Paraphrased:
 - [Alderford game skills](../ai-game-creation/mengto-alderford-game-skills.md): the same evidence-driven visual QA loop, in three.js
 - [Bob](bob.md): an agent 3D engine that replaces Blender scripting
 - [Cocos Creator + MCP, stage first](../ai-game-creation/cocos-creator-mcp-stage-first.md): editable scenes over runtime-generated games
+- [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list

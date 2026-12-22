@@ -2,7 +2,7 @@
 
 > Sources: Any技术 (WeChat), "把整个房间扫进浏览器：Wes Bos 开源 3D Model Anything，iPhone+AI 重建可编辑三维场景", 2026-11-17
 > Raw: [2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs](../../raw/ai-3d-and-motion/2026-11-17-wes-bos-3d-model-anything-iphone-scan-to-threejs.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -48,3 +48,4 @@ The article says the repo was "上线仅 12 天" (online only 12 days). That doe
 - [LiteReality-Agent (Cambridge)](litereality-agent.md): research system with the same scan → agent-edited scene code → same-pose photo comparison loop, exporting to MuJoCo
 - [image-blaster](image-blaster.md)
 - [teardown](teardown.md)
+- [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list

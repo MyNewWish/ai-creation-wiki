@@ -740,3 +740,10 @@
 - Created: Agent-skill supply-chain attacks: LeaderboardCoup, AI-Hulud and leaked settings
 - Cascade: Awesome gamedev agent skills, Ten popular game skills, Meng To's agent skills, T3 Code (See Also)
 - Note: secondhand; JFrog / AIR Research Lab / Apiiro & GitGuardian reports not read
+
+## [2026-12-22] ingest | blender-anything
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/blender-anything-readme.md; raw/ai-3d-and-motion/2026-12-21-blender-anything-phone-video-to-room.md
+- Created: blender-anything (TiElixir)
+- Updated: AI 3D and motion tools compared (row and overview; now twenty-three tools)
+- Cascade: 3D Model Anything, LiteReality-Agent, Blender Skills, Codex + Blender MCP ghost ship (See Also)
