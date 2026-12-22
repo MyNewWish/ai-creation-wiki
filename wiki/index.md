@@ -39,6 +39,7 @@ Coding-agent clients and control planes: tools that run, orchestrate and supervi
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [CatBox (猫窝)](ai-coding-agents/catbox.md) | MIT local-first workspace over CLI agents: switch Antigravity / Claude Code / Codex / ACP mid-chat with automatic handoff; each chat grows its own UI (trip map, video timeline, print preview); agent-installed; phone via Tailscale; agents act without asking by default; very new (24★) | 2026-12-22 |
 | [Agent-skill supply-chain attacks (December)](ai-coding-agents/agent-skill-supply-chain-attacks.md) | Secondhand summary: LeaderboardCoup (5,000+ poisoned skills.sh packages, 1.01亿 fake installs, Windows stealer), AI-Hulud config worm, 1,100+ live secrets in public .claude/settings.local.json; read-only checks, four rules, T0–T3 trust tiers | 2026-12-22 |
 | [T3 Code](ai-coding-agents/t3code.md) | MIT control plane for local coding agents (Claude Code, Codex, ACP…): one server, desktop/web/phone clients, worktrees, remote | 2026-12-10 |
 | [Muse Glimmer 1.5 (Meta)](ai-coding-agents/muse-glimmer-1-5.md) | Apache-2.0 open-weight ~30B multimodal model retrained for coding agents; DeepSWE 4.4%→74.1% (Meta, different settings), AA index 31; 4-bit on 24–32GB GPUs or 32GB Macs; muse-inference engine (`pull glimmer_1_5`, `serve pi|opencode|hermes`), no API key, 1M+ context | 2026-12-21 |

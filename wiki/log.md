@@ -803,3 +803,9 @@
 - Raw: raw/ai-video-creation/dsh-image-gen-readme.md; raw/ai-video-creation/2026-11-25-dsh-image-gen-deepseek-harness-image-workstation.md
 - Created: dsh-image-gen
 - Cascade: DSH Game Studio, Open AI Canvas (See Also)
+
+## [2026-12-22] ingest | CatBox
+- Disposition: New
+- Raw: raw/ai-coding-agents/catbox-readme.md
+- Created: CatBox (猫窝)
+- Cascade: T3 Code, AgentOffice, OpenBot, 麦田 Maitian (See Also)

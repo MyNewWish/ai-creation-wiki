@@ -68,3 +68,4 @@ OpenBot is not a creative tool. It is a general agent-ops layer for scheduled, m
 - [OpenTV / OpenDesign TV](../ai-video-creation/opentv.md), another workspace that coding agents drive
 - [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode
 - [AgentOffice](agent-office.md): pixel-art office where local LLM agents assign tasks and hire teammates
+- [CatBox](catbox.md): local workspace that switches Claude Code, Codex and Antigravity mid-chat, with per-chat UIs

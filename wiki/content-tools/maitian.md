@@ -89,3 +89,4 @@ This section is worth reading even if you never install it:
 - [CreatorHub](creatorhub.md)
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md)
 - [Popost](../ai-video-creation/popost.md): remake viral posts before publishing them
+- [CatBox](../ai-coding-agents/catbox.md): its CupCat template multistreams to six platforms
