@@ -69,3 +69,4 @@ The code is MIT, but **Edge-TTS calls Microsoft's online read-aloud endpoint**. 
 - [Voicebox](voicebox.md)
 - [VibeVoice](vibevoice.md)
 - [Seven agent skills for explainer and motion video](../ai-video-creation/seven-video-ai-skills.md)
+- [earshot](earshot.md): sound effects rendered in code for agents, to sit under the narration

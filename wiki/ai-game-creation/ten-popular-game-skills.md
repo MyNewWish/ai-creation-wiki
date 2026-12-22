@@ -35,3 +35,4 @@ A one-image WeChat post ranks ten agent skills for making small games, each with
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Alderford game skills](mengto-alderford-game-skills.md): video-to-three.js spell VFX, multipart Tripo3D rigs, AAA visual QA loop
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md): poisoned skills.sh packages, the AI-Hulud worm and leaked settings.local.json; how to vet a skill
+- [earshot](../speech-and-voice/earshot.md): sound-effects skill and MCP server for agent-built games and UIs (CPU, commercial-use output)

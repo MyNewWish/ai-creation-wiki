@@ -824,3 +824,10 @@
 - Updated: AI 3D and motion tools compared (row; now twenty-four tools)
 - Cascade: Five open-source digital humans, GNM, Humanoit, Anima (See Also)
 - Note: pendulum chains 12 (README) vs 10 (article) recorded; README malware warning about fake installers included
+
+## [2026-12-22] ingest | earshot
+- Disposition: New
+- Raw: raw/speech-and-voice/earshot-readme.md; raw/speech-and-voice/2026-10-25-earshot-ears-for-ai.md
+- Created: earshot
+- Updated: index section description for speech-and-voice (now includes mastering and sound effects)
+- Cascade: cctv-voice-mastering, Ten popular game skills, Awesome gamedev agent skills, CineCode (See Also)

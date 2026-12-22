@@ -2,7 +2,7 @@
 
 > Sources: sarpstar, cinecode GitHub README (English edition), collected 2026-12-20; AI开源无界 (WeChat), 又一个神级 Skill：不靠视频模型，一句话让 AI 靠代码渲染出一部动画片, 2026-11-18
 > Raw: [cinecode-readme](../../raw/ai-video-creation/cinecode-readme.md); [2026-11-18-cinecode-skill-renders-animated-films-in-code](../../raw/ai-video-creation/2026-11-18-cinecode-skill-renders-animated-films-in-code.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -79,3 +79,4 @@ A second choice, the purpose, decides the kind of film:
 - [shuohao-skills](shuohao-skills.md): short-drama skills whose quality gates are code
 - [Popost](popost.md): remake viral videos and carousels as editable HTML projects
 - [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model
+- [earshot](../speech-and-voice/earshot.md): film and motion SFX rendered in code, plus soundtrack listening
