@@ -677,3 +677,9 @@
 - Raw: raw/ai-coding-agents/agent-office-readme.md; raw/ai-coding-agents/2026-09-26-agentoffice-ai-agents-form-their-own-company.md
 - Created: AgentOffice (harishkotra)
 - Cascade: OpenBot, T3 Code, Pixel art games with AI (See Also)
+
+## [2026-12-22] ingest | Why some AI-made Steam games sell
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-20-three-ai-made-steam-games-that-sell.md
+- Created: Why some AI-made Steam games sell
+- Cascade: Defilade, Retention design for AI-made games, Eight-stage workflow, Viral AI-made web games (See Also)

@@ -2,7 +2,7 @@
 
 > Sources: KKLeoAI (WeChat), "AI做游戏最大的骗局：做出来了，却没人愿意玩", 2026-12-17
 > Raw: [2026-12-17-ai-games-made-but-nobody-plays-retention](../../raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -93,3 +93,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Casual-game mechanic mashups (一周游语 Vol.168)](casual-mechanic-mashups-late-2026.md)
 - [mini-browser-games](../ai-game-creation/mini-browser-games.md): rating standard that demotes samey AI-padded levels
 - [《沙堡 / Sandcastle》](sandcastle.md): no-fail sandbox kept tense by erosion; collectibles unlock beaches
+- [Why some AI-made Steam games sell](ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules

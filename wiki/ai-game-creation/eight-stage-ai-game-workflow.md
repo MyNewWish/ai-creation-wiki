@@ -100,3 +100,4 @@ Its closing line: 「不是生成更多，而是稳定生产好关卡」 (not mo
 - [Making real pixel-art games with AI](pixel-art-games-with-ai.md), an art-direction spec written as numbers
 - [AAAWorld](aaaworld.md): benchmark evidence that player feedback beats checklist self-scoring when revising AI-made games
 - [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): Unity 中国 agent; design doc to itch.io demo; four-part change briefs
+- [Why some AI-made Steam games sell](../game-design-cases/ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules

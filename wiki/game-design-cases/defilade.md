@@ -2,7 +2,7 @@
 
 > Sources: 游戏陀螺 (WeChat), "一人做RTS登顶Steam畅销榜，我们正式进入了"对话即可做游戏"时代", 2026-12-16; 游戏葡萄 (WeChat), 全球畅销榜Top 1新游仅一人开发：他一边全球音乐巡演，一边做游戏？, 2026-12-19; 游漫天下事 (WeChat), RTS《掩蔽》两天登顶 Steam 榜，做它的就一个人, 2026-12-18
 > Raw: [2026-12-16-defilade-solo-rts-tops-steam](../../raw/game-design-cases/2026-12-16-defilade-solo-rts-tops-steam.md); [2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers](../../raw/game-design-cases/2026-12-19-defilade-musician-solo-dev-behaviour-tree-soldiers.md); [2026-12-18-defilade-sales-and-ai-acceptance](../../raw/game-design-cases/2026-12-18-defilade-sales-and-ai-acceptance.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -97,3 +97,4 @@ Compare [Dirt Town](dirt-town.md): another solo Steam hit from the same week. It
 - [Dear Passengers (FLEXUS Games)](dear-passengers.md): 200万 wishlists and a video-first Android UA playbook
 - [Starglade](starglade.md): a browser 5v5 MOBA with 200 Pilots, bots and online rooms
 - [《沙堡 / Sandcastle》](sandcastle.md): another one-system Steam launch, wet-sand physics
+- [Why some AI-made Steam games sell](ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules

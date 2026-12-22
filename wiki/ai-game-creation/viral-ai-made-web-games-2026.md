@@ -2,7 +2,7 @@
 
 > Sources: 轩窗拾瑾 (WeChat), "不会代码，AI造出百万访问游戏，你敢信？下面游戏你玩过几个", 2026-12-17
 > Raw: [2026-12-17-six-viral-web-games-ai-made](../../raw/ai-game-creation/2026-12-17-six-viral-web-games-ai-made.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -53,3 +53,4 @@ What each game is:
 - [小猫补光灯](../ai-industry/kitten-fill-light-app.md): no-code app, 小红书 posts as the launch engine
 - [mini-browser-games](mini-browser-games.md): 106 vibe-coded single-file games with a Playwright audit and rating gates
 - [Starglade](../game-design-cases/starglade.md): browser MOBA, a scope ceiling for web games
+- [Why some AI-made Steam games sell](../game-design-cases/ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules
