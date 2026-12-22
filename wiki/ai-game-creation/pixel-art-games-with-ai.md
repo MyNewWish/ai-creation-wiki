@@ -2,7 +2,7 @@
 
 > Sources: 砖笔刀 (WeChat), 如何用 AI 制作真正的像素风游戏 (translation of How to Make Real Pixel Art Games with AI), 2026-12-17
 > Raw: [2026-12-17-how-to-make-real-pixel-art-games-with-ai](../../raw/ai-game-creation/2026-12-17-how-to-make-real-pixel-art-games-with-ai.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -94,3 +94,4 @@ pixelcore's line: 「第一个能跑的版本是灰盒，不是交付物」. The
 - [tibo.dog and pstack](tibo-dog-pstack.md), whose pixel art is drawn in code from one shared palette
 - [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
 - [Three.js Game Skills](threejs-game-skills.md)
+- [AgentOffice](../ai-coding-agents/agent-office.md): pixel-art office of LLM agents (Phaser + Colyseus)

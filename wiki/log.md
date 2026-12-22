@@ -671,3 +671,9 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/2026-12-19-dont-let-ai-randomly-generate-1000-levels.md
 - Updated: Don't generate the whole game first: an eight-stage AI game workflow (new section on the four-step level pipeline)
+
+## [2026-12-22] ingest | AgentOffice
+- Disposition: New
+- Raw: raw/ai-coding-agents/agent-office-readme.md; raw/ai-coding-agents/2026-09-26-agentoffice-ai-agents-form-their-own-company.md
+- Created: AgentOffice (harishkotra)
+- Cascade: OpenBot, T3 Code, Pixel art games with AI (See Also)
