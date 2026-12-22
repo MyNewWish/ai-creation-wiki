@@ -2,7 +2,7 @@
 
 > Sources: L的出海笔记 (WeChat), "不造底模，成都游戏团队靠开源做到6500万用户", 2026-11-24
 > Raw: [2026-11-24-seaart-open-source-models-65m-users](../../raw/ai-video-creation/2026-11-24-seaart-open-source-models-65m-users.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -63,3 +63,4 @@ The costs:
 
 - [MiniMax H3 (video model)](minimax-h3.md): one of the open-weight models SeaArt offers
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Anima](anima.md): open-weight 2B anime image model (non-commercial weights, commercial outputs)

@@ -2,7 +2,7 @@
 
 > Sources: ddcat-ai, open-ai-canvas GitHub README and repository metadata, collected 2026-12-10
 > Raw: [open-ai-canvas-readme](../../raw/ai-video-creation/open-ai-canvas-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -32,3 +32,4 @@ Needs Bun and Go 1.25 (and Docker Compose for container development). The fronte
 - [AID Studio](aid-studio.md)
 - [Toonflow](toonflow-app.md)
 - [连镜 (video-canvas)](video-canvas.md), a similar MIT canvas workbench with multi-user credits
+- [dsh-image-gen](dsh-image-gen.md): agent-readable tldraw canvas for sketch-to-image and circle-to-edit inside DeepSeek Harness

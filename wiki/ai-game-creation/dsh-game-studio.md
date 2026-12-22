@@ -2,7 +2,7 @@
 
 > Sources: ZSeven-W, dsh-game-studio GitHub README and repository metadata, collected 2026-12-10
 > Raw: [dsh-game-studio-readme](../../raw/ai-game-creation/dsh-game-studio-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -39,3 +39,4 @@ DSH `0.2.1` or later, Node.js `24.11` or later, and Chrome or Edge for playtests
 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [OpenGame](opengame.md), which also exports to mini-game platforms
+- [dsh-image-gen](../ai-video-creation/dsh-image-gen.md): image-generation plugin for the same DeepSeek Harness host

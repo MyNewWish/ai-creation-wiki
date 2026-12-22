@@ -790,3 +790,16 @@
 - Created: cctv-voice-mastering
 - Cascade: Five AI voiceover models, VoiceStudio, Voicebox, Seven video skills (See Also)
 - Note: article's 3000 Hz cut vs README presets boosting ~3.1-3.4 kHz recorded
+
+## [2026-12-22] ingest | Anima
+- Disposition: New
+- Raw: raw/ai-video-creation/anima-model-card-excerpt.md (model card excerpt + WeChat article notes)
+- Created: Anima (CircleStone Labs)
+- Cascade: SeaArt, Toonflow, dsh-image-gen (See Also)
+- Note: environment now allows huggingface.co; card is non-commercial-licensed, so excerpt only; article's realism and 8GB claims flagged
+
+## [2026-12-22] ingest | dsh-image-gen
+- Disposition: New
+- Raw: raw/ai-video-creation/dsh-image-gen-readme.md; raw/ai-video-creation/2026-11-25-dsh-image-gen-deepseek-harness-image-workstation.md
+- Created: dsh-image-gen
+- Cascade: DSH Game Studio, Open AI Canvas (See Also)

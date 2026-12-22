@@ -2,7 +2,7 @@
 
 > Sources: HBAI-Ltd, Toonflow-app GitHub README and repository metadata, collected 2026-12-10; AI源来如此 (WeChat), 小说扔进去，短剧吐出来：这个开源 AI 工作台，连 3D 预演都帮你搭好, 2026-12-20 (with a README check at a 2026-12-20 commit)
 > Raw: [toonflow-app-readme](../../raw/ai-video-creation/toonflow-app-readme.md); [2026-12-20-toonflow-novel-to-drama-3d-previs](../../raw/ai-video-creation/2026-12-20-toonflow-novel-to-drama-3d-previs.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -58,3 +58,4 @@ MIT. The README has a non-retroactive clause: users from before v1.0.8 stay on A
 - [Open AI Canvas (影策)](open-ai-canvas.md)
 - [OpenTV / OpenDesign TV](opentv.md): another canvas workbench with 3D blockout and agent control
 - [shuohao-skills](shuohao-skills.md): novel-to-storyboard skills with script-checked gates, including staging
+- [Anima](anima.md): local 2B anime image model for ComfyUI

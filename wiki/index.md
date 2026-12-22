@@ -98,6 +98,8 @@ AI video, short-drama and film-making tools: agent pipelines, drama workbenches,
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Anima (CircleStone Labs)](ai-video-creation/anima.md) | 2B anime/illustration text-to-image model on Cosmos-Predict2, native ComfyUI (Qwen3 text encoder, Qwen-Image VAE); Base / Aesthetic / Turbo (CFG 1, 8-12 steps); @artist tags; bad at realism; non-commercial weights but outputs usable commercially (game assets OK, embedding weights not) | 2026-12-22 |
+| [dsh-image-gen](ai-video-creation/dsh-image-gen.md) | Apache-2.0 DeepSeek Harness plugin: batch images from one sentence (≤10), agent-readable tldraw sketch/circle-to-edit canvas, per-frame GIF edits, SVG, 500+ prompts, Studio + multi-model compare, ComfyUI; Gemini, OpenAI, Seedream, DashScope, Grok, GLM-Image, subscription sign-in | 2026-12-22 |
 | [Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)](ai-video-creation/free-repos-film-studio-list.md) | Two WeChat lists (13 and 15 repos, 12 shared) staged from breaking down a reference video to removing the AI look: Rea-Video, Lemo-Opuscar, Remotion/HyperFrames, EffectCraft, PixelFX, ComfyUI, Blender MCP, Unslop, Impeccable; links and author-checked stars; unverified items flagged | 2026-12-14 |
 | [AI video creation tools compared](ai-video-creation/ai-video-creation-tools-compared.md) | Twenty-three AI video tools side by side: group, licence, stars, agent integration, local models; shared patterns | 2026-12-21 |
 | [AID Studio](ai-video-creation/aid-studio.md) | Self-hosted Java workbench for AI comic/short dramas: pipeline, infinite canvas, director's desk, 3D previs | 2026-12-10 |
