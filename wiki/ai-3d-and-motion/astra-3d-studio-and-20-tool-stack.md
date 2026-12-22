@@ -2,7 +2,7 @@
 
 > Sources: 0xCodez, astra-3d-studio GitHub README, collected 2026-12-19; 比特喵资源站 (WeChat), 太牛了！20个开源工具打造自己的3D工作室, 2026-12-19
 > Raw: [astra-3d-studio-readme](../../raw/ai-3d-and-motion/astra-3d-studio-readme.md); [2026-12-19-20-open-source-tools-3d-studio](../../raw/ai-3d-and-motion/2026-12-19-20-open-source-tools-3d-studio.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -47,3 +47,4 @@ Notes:
 - [Free repos for a code-built film studio](../ai-video-creation/free-repos-film-studio-list.md), the video counterpart of this list
 - [Papercraft](papercraft.md), another agent skill with deterministic three.js capture
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Codex + Blender MCP ghost ship](codex-blender-mcp-ghost-ship.md): model-not-texture case study

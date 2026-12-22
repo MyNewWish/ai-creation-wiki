@@ -704,3 +704,9 @@
 - Created: GitHub's fastest-rising AI repos (week to 2026-12-16)
 - Updated: Sculta (star growth section), Game-Anything (weekly star gain)
 - Cascade: First AI app casualties (See Also)
+
+## [2026-12-22] ingest | Codex + Blender MCP ghost ship
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-21-codex-blender-mcp-ghost-ship-animation.md
+- Created: Codex + Blender MCP: a poster turned into a 7-second ghost-ship animation
+- Cascade: Blender Skills, Astra 3D Studio, Alderford game skills (See Also)
