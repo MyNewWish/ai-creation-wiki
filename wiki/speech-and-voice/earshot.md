@@ -78,3 +78,4 @@ Film tools include a bank of 252 effects stored as code, kits, and `forge`/`fit`
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
 - [Awesome gamedev agent skills](../ai-game-creation/awesome-gamedev-agent-skills.md)
 - [CineCode](../ai-video-creation/cinecode.md)
+- [Testing AI agents: 15 eval techniques](../ai-coding-agents/agent-eval-techniques.md): judge calibration and agent-as-a-judge

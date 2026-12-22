@@ -90,3 +90,4 @@ The post's three cautions:
 - [OpenBot](openbot.md)
 - [Awesome gamedev agent skills](../ai-game-creation/awesome-gamedev-agent-skills.md)
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
+- [Testing AI agents: 15 eval techniques](agent-eval-techniques.md): prompt-injection red-teaming and other agent evals

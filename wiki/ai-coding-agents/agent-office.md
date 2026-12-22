@@ -51,3 +51,4 @@ The project credits [pablodelucca/pixel-agents](https://github.com/pablodelucca/
 - [T3 Code](t3code.md): control plane for coding agents
 - [Pixel art games with AI](../ai-game-creation/pixel-art-games-with-ai.md)
 - [CatBox](catbox.md): local workspace that switches Claude Code, Codex and Antigravity mid-chat, with per-chat UIs
+- [Testing AI agents: 15 eval techniques](agent-eval-techniques.md)

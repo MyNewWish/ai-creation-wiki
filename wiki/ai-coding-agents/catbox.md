@@ -59,3 +59,4 @@ There are three ready-made templates, each a separate repo:
 - [OpenBot](openbot.md)
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
 - [麦田 Maitian](../content-tools/maitian.md)
+- [Testing AI agents: 15 eval techniques](agent-eval-techniques.md)

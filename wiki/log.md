@@ -837,3 +837,9 @@
 - Raw: raw/game-design-cases/2026-11-11-overseas-new-games-hit-prototypes-no4.md
 - Created: Overseas new mobile games to watch, No.4
 - Cascade: Casual mechanic mashups, Century Games casual horse racing, The other half of an AI-game jackpot, Retention design (See Also)
+
+## [2026-12-22] ingest | 15 Agent Eval Techniques for Production (infographic)
+- Disposition: New
+- Raw: raw/ai-coding-agents/dailydoseofds-15-agent-eval-techniques-infographic.md (transcription notes; image not stored: third-party copyright, linked instead)
+- Created: Testing AI agents: 15 eval techniques
+- Cascade: Agent-skill supply-chain attacks, CatBox, AgentOffice, earshot (See Also)
