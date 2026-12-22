@@ -47,3 +47,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [lemo-animi](lemo-animi.md)
 - [VoiceStudio](../speech-and-voice/voicestudio.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [cctv-voice-mastering](../speech-and-voice/cctv-voice-mastering.md): documentary-style mastering for explainer voiceovers

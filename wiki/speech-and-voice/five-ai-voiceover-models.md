@@ -51,3 +51,4 @@ If you can't answer one of them, don't upload.
 - [Voicebox](voicebox.md): local studio with nine engines and its own responsible-use rules
 - [VoiceStudio](voicestudio.md)
 - [Haru-4B](haru-4b.md): open full-duplex spoken dialogue
+- [cctv-voice-mastering](cctv-voice-mastering.md): local DSP chain (breath gaps, broadcast EQ, 120 ms look-ahead ducking, -14 LUFS) to master any TTS voiceover

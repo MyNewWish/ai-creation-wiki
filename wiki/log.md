@@ -783,3 +783,10 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md
 - Updated: Humanoit (export contents: game GLB 52 Mixamo bones / 51 blendshapes, cloth sim not exported; poses, Chinese UI, integrations; first-use download discrepancy resolved toward README)
+
+## [2026-12-22] ingest | cctv-voice-mastering
+- Disposition: New
+- Raw: raw/speech-and-voice/cctv-voice-mastering-readme.md; raw/speech-and-voice/2026-12-12-edge-tts-documentary-voice-mastering.md
+- Created: cctv-voice-mastering
+- Cascade: Five AI voiceover models, VoiceStudio, Voicebox, Seven video skills (See Also)
+- Note: article's 3000 Hz cut vs README presets boosting ~3.1-3.4 kHz recorded
