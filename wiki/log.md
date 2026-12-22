@@ -683,3 +683,11 @@
 - Raw: raw/game-design-cases/2026-12-20-three-ai-made-steam-games-that-sell.md
 - Created: Why some AI-made Steam games sell
 - Cascade: Defilade, Retention design for AI-made games, Eight-stage workflow, Viral AI-made web games (See Also)
+
+## [2026-12-22] ingest | Bob (Bndrwe)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/bob-readme.md; raw/ai-3d-and-motion/2026-12-21-bob-1-15mb-single-file-3d-engine.md
+- Created: Bob (Bndrwe)
+- Updated: AI 3D and motion tools compared (row and overview; now twenty-two tools)
+- Cascade: Sculta, Rattle, Blender Skills (See Also)
+- Note: post's 1.15 MB / 217.4x / 109.8x figures predate the README's 1.22 MB / 189x / 110x; README figures used

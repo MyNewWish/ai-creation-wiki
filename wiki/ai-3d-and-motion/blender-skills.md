@@ -2,7 +2,7 @@
 
 > Sources: arjun988, blender-skills GitHub README and repository metadata, collected 2026-12-10
 > Raw: [blender-skills-readme](../../raw/ai-3d-and-motion/blender-skills-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -29,3 +29,4 @@ Blender Skills (arjun988/blender-skills, MIT) is a skill pack that turns Cursor,
 - [Scenario for Blender](scenario-blender-plugin.md), a Blender extension with cloud generation and a local MCP server for agents
 - [sand3d (Sandflow)](sand3d.md)
 - [Astra 3D Studio and a 20-repo open 3D studio stack](astra-3d-studio-and-20-tool-stack.md)
+- [Bob](bob.md): single-binary alternative to scripting headless Blender

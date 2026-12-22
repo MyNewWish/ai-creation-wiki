@@ -2,7 +2,7 @@
 
 > Sources: wrong-nebula, sculta GitHub README, collected 2026-12-13; AIGitHub (WeChat), "专为AI agent开源的3D建模引擎Forma", 2026-12-07; 极客AI开源圈 (WeChat), "7天狂揽1.4 万星，登顶Rust榜：3D 建模引擎，在Github上杀疯了。", 2026-12-13
 > Raw: [sculta-readme](../../raw/ai-3d-and-motion/sculta-readme.md); [2026-12-07-forma-3d-modeling-engine-for-ai-agents](../../raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md); [2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days](../../raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -77,3 +77,4 @@ All of these come from the README and were not independently checked:
 - [OpenTV](../ai-video-creation/opentv.md), which uses Sculta for 3D blockouts of film shots
 - [sand3d (Sandflow)](sand3d.md): Apache-2.0 Python library over `bpy` with named parts and joints, aimed at the same LLM-modelling problem
 - [ArtCraft](../ai-video-creation/artcraft.md): 17 agent-drivable native Rust apps (CLI, JSON channel, MCP)
+- [Bob](bob.md): MIT engine in Rattle that runs Sculta-Pipe scripts; benchmarks itself 1.7x faster than Sculta

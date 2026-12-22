@@ -2,7 +2,7 @@
 
 > Sources: Anthropic, rattle GitHub README, collected 2026-12-19; 终将Ai行 (WeChat), GitHub突破1万Star！Anthropic开源新编程语言Rattle, 2026-12-19
 > Raw: [rattle-readme](../../raw/ai-coding-agents/rattle-readme.md); [2026-12-19-rattle-ai-writes-code-and-proofs](../../raw/ai-coding-agents/2026-12-19-rattle-ai-writes-code-and-proofs.md)
-> Updated: 2026-12-19
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -63,3 +63,4 @@ For everyday AI coding the article offers a lighter substitute: a prompt asking 
 - [Don't generate the whole game first](../ai-game-creation/eight-stage-ai-game-workflow.md), evidence-based acceptance for agents
 - [T3 Code](t3code.md)
 - [Muse Glimmer 1.5 (Meta)](muse-glimmer-1-5.md): open-weight ~30B coding model run locally with muse-inference and Pi/OpenCode
+- [Bob](../ai-3d-and-motion/bob.md): a 3D modeling and path-tracing engine written in Rattle, with proved safety
