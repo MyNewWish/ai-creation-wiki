@@ -760,3 +760,8 @@
 - Raw: raw/content-tools/maitian-readme.md; raw/content-tools/2026-11-19-maitian-self-media-operations-system.md
 - Created: 麦田 Maitian (mdldm-maitian)
 - Cascade: AiToEarn, CreatorHub, Popost (See Also)
+
+## [2026-12-22] ingest | Sand3D 10 万 code-built models (second article)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-11-13-sand3d-100k-code-built-models-asset-library.md
+- Updated: sand3d (Sandflow) (exact model, articulated and joint counts; companion repos comfyui-dust and sandflow-evals)

@@ -1,8 +1,8 @@
 # sand3d (Sandflow): 3D models as short Python programs for LLMs
 
-> Sources: Sandflow-ai, sand3d GitHub README, collected 2026-12-19; 一页科学课 (WeChat), 100K 3D 模型开源随便用，而且它是用代码实现！, 2026-11-10
-> Raw: [sand3d-readme](../../raw/ai-3d-and-motion/sand3d-readme.md); [2026-11-10-sand3d-100k-3d-models-as-code](../../raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md)
-> Updated: 2026-12-19
+> Sources: Sandflow-ai, sand3d GitHub README, collected 2026-12-19; 一页科学课 (WeChat), 100K 3D 模型开源随便用，而且它是用代码实现！, 2026-11-10; Github开源项目 (WeChat), "Sand3D 开源 10 万个代码生成的 3D 模型，AI 建模终于有了个素材库", 2026-11-13
+> Raw: [sand3d-readme](../../raw/ai-3d-and-motion/sand3d-readme.md); [2026-11-10-sand3d-100k-3d-models-as-code](../../raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md); [2026-11-13-sand3d-100k-code-built-models-asset-library](../../raw/ai-3d-and-motion/2026-11-13-sand3d-100k-code-built-models-asset-library.md)
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -56,6 +56,18 @@ Six Hugging Face datasets of sand3d programs, under CC BY 4.0:
 - a nature set.
 
 An explorer Space lets you browse them. The article says the 10 万-plus object count comes from the original announcement post, and it advises checking each dataset's size, source and scope before use.
+
+### Exact counts and companion repos (second source)
+
+A second WeChat post gives exact figures for the release:
+
+- **106,094 models**, of which **10,456 are articulated**, with about **3.6万 joints** between them.
+- Its author's caveat: a large count does not mean every model is production-ready. Fine mechanisms, physical properties and simulation parameters still need checking before use.
+
+At collection (2026-12-22) the repo had 2835 stars. Two companion repos from Sandflow:
+
+- **comfyui-dust** (144 stars): in ComfyUI, an image or text becomes an editable sand3d program, executed into a GLB.
+- **sandflow-evals**: an evaluation harness for 3D code-generation models.
 
 ## Caveats
 
