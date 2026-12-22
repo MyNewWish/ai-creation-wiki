@@ -2,7 +2,7 @@
 
 > Sources: 晚风逐云开 (WeChat), "微软开源 VibeVoice：10 秒克隆声音、一次生成 90 分钟对话，本地部署免费用", 2026-11-24
 > Raw: [2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute](../../raw/speech-and-voice/2026-11-24-microsoft-vibevoice-open-source-voice-cloning-90-minute.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -55,3 +55,4 @@ The article also notes that cloning your own voice is fine, but cloning anyone e
 - [Haru-4B (Higurashi AI)](haru-4b.md): open full-duplex spoken dialogue model that listens and speaks at once
 - [VoiceStudio](voicestudio.md), a local voice studio that manages many open TTS/ASR engines
 - [Ming Voice (JMS1717)](ming-voice.md), a local real-time voice assistant with 5–15 s voice cloning
+- [Voicebox](voicebox.md): local studio hosting nine TTS engines

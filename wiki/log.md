@@ -654,3 +654,9 @@
 - Raw: raw/content-tools/aitoearn-readme.md
 - Created: AiToEarn
 - Cascade: CreatorHub, Popost (See Also)
+
+## [2026-12-22] ingest | Voicebox
+- Disposition: New
+- Raw: raw/speech-and-voice/voicebox-readme.md
+- Created: Voicebox
+- Cascade: VoiceStudio, VibeVoice, Shawarma Legend (See Also)

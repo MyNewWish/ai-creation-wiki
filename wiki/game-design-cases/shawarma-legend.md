@@ -2,7 +2,7 @@
 
 > Sources: 今天AI案例 (WeChat), 15亿流量！打败《王者荣耀》的卷饼游戏竟是AI造的？, 2026-12-18
 > Raw: [2026-12-18-shawarma-legend-solo-dev-ai-voices](../../raw/game-design-cases/2026-12-18-shawarma-legend-solo-dev-ai-voices.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -46,3 +46,4 @@ The headline's "made by AI" overstates it. The article itself shows that AI did 
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
 - [Defilade (RBGames)](defilade.md): another solo developer with a peripheral-AI disclosure
 - [Dirt Town (Skyturns)](dirt-town.md)
+- [Voicebox](../speech-and-voice/voicebox.md): local voice cloning studio
