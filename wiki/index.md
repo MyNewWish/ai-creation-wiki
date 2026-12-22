@@ -84,6 +84,7 @@ Market shifts around AI apps and tools: shutdowns, pivots, acquisitions and what
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [GitHub's fastest-rising AI repos (week to 2026-12-16)](ai-industry/github-fastest-rising-ai-repos-mid-december.md) | One-week top-10 by star gain: Orca +19,479, dsh-Go, Sculta +11,142, Claude-BugHunter, FreeHand, REA, Ponytail, Game-Anything +6,104, HyperFrames, ECC; seven of ten are coding-agent infrastructure | 2026-12-22 |
 | [The first AI app casualties (14 projects)](ai-industry/first-ai-app-casualties.md) | One-infographic list of 14 AI star products shut down, pivoted, bankrupt or absorbed: Sora standalone app, Atlas, Notion Mail, Arc, Neeva, Yupp, Rabbit R1, Humane, Relay, Character.ai (bankruptcy), Tome→CRM, Jasper→B2B, Rewind→Meta, Pi→Microsoft; unverified, no per-item sources | 2026-12-21 |
 | [小猫补光灯 fill-light app](ai-industry/kitten-fill-light-app.md) | Non-coder builds a selfie fill-light app with Cursor in an hour; 小红书 comments drive 20+ updates; ¥1 Pro version tops App Store paid chart; ~三四十万 cumulative; unverified | 2026-12-21 |
 

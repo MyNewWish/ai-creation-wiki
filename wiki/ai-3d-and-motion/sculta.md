@@ -1,7 +1,7 @@
 # Sculta (wrong-nebula)
 
-> Sources: wrong-nebula, sculta GitHub README, collected 2026-12-13; AIGitHub (WeChat), "专为AI agent开源的3D建模引擎Forma", 2026-12-07; 极客AI开源圈 (WeChat), "7天狂揽1.4 万星，登顶Rust榜：3D 建模引擎，在Github上杀疯了。", 2026-12-13
-> Raw: [sculta-readme](../../raw/ai-3d-and-motion/sculta-readme.md); [2026-12-07-forma-3d-modeling-engine-for-ai-agents](../../raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md); [2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days](../../raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md)
+> Sources: wrong-nebula, sculta GitHub README, collected 2026-12-13; AIGitHub (WeChat), "专为AI agent开源的3D建模引擎Forma", 2026-12-07; 极客AI开源圈 (WeChat), "7天狂揽1.4 万星，登顶Rust榜：3D 建模引擎，在Github上杀疯了。", 2026-12-13; IT开发者生活 (WeChat), "一周狂揽近2万星，这10个AI项目值得收藏", 2026-12-16
+> Raw: [sculta-readme](../../raw/ai-3d-and-motion/sculta-readme.md); [2026-12-07-forma-3d-modeling-engine-for-ai-agents](../../raw/ai-3d-and-motion/2026-12-07-forma-3d-modeling-engine-for-ai-agents.md); [2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days](../../raw/ai-3d-and-motion/2026-12-13-sculta-rust-3d-modeling-engine-14k-stars-7-days.md); [2026-12-16-github-top-10-fastest-rising-ai-projects](../../raw/ai-industry/2026-12-16-github-top-10-fastest-rising-ai-projects.md)
 > Updated: 2026-12-22
 
 ## Overview
@@ -66,6 +66,10 @@ All of these come from the README and were not independently checked:
 - **CAD and simulation.** STEP solids as input to FEA and structural calculations.
 - **AIGC asset pipelines.** Basic geometry for games and digital twins.
 - **Cloud batch modelling.** It runs on cloud functions or K8s with no GPU.
+
+## Star growth
+
+A weekly top-10 of rising AI repos (IT开发者生活, 2026-12-16) put Sculta third, with +11,142 stars that week, still described as 1.7MB with CLI and MCP. See [GitHub's fastest-rising AI repos](../ai-industry/github-fastest-rising-ai-repos-mid-december.md).
 
 ## See Also
 

@@ -697,3 +697,10 @@
 - Raw: raw/game-engines/2026-11-04-open-source-game-graphics-rendering-engines-landscape.md
 - Created: Game vs graphics vs rendering engines: an open-source landscape
 - Cascade: Cocos Engine, Three.js skill VFX in xianmen, Bob (See Also)
+
+## [2026-12-22] ingest | GitHub's fastest-rising AI repos (week to 2026-12-16)
+- Disposition: New + Update
+- Raw: raw/ai-industry/2026-12-16-github-top-10-fastest-rising-ai-projects.md
+- Created: GitHub's fastest-rising AI repos (week to 2026-12-16)
+- Updated: Sculta (star growth section), Game-Anything (weekly star gain)
+- Cascade: First AI app casualties (See Also)

@@ -1,8 +1,8 @@
 # Game-Anything (HKUDS)
 
-> Sources: HKUDS, HKUDS/Game-Anything GitHub README and repository metadata, collected 2026-12-10
-> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md)
-> Updated: 2026-12-10
+> Sources: HKUDS, HKUDS/Game-Anything GitHub README and repository metadata, collected 2026-12-10; IT开发者生活 (WeChat), "一周狂揽近2万星，这10个AI项目值得收藏", 2026-12-16
+> Raw: [game-anything-readme](../../raw/ai-game-creation/game-anything-readme.md); [2026-12-16-github-top-10-fastest-rising-ai-projects](../../raw/ai-industry/2026-12-16-github-top-10-fastest-rising-ai-projects.md)
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -88,6 +88,7 @@ The roadmap admits the catalogue leans towards science, engineering and medicine
 
 - Node.js 20.10 or later. Python 3.10 or later for the Python agent client. On Windows, use Git Bash or WSL.
 - As of collection: 5774 stars; created 2026-12-06; MIT license.
+- A weekly top-10 of rising AI repos (IT开发者生活, 2026-12-16) ranked it eighth, with +6,104 stars that week ([snapshot](../ai-industry/github-fastest-rising-ai-repos-mid-december.md)).
 - The README's acknowledgements list OpenGame under "Other excellent game-making harness projects".
 
 ## See Also

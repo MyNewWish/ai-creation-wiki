@@ -2,7 +2,7 @@
 
 > Sources: PAI物志 (WeChat infographic post), AI 应用大洗牌！盘点首批出局的明星项目, 2026-12-18
 > Raw: [2026-12-18-first-ai-app-casualties-14-star-projects](../../raw/ai-industry/2026-12-18-first-ai-app-casualties-14-star-projects.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -46,3 +46,4 @@ For creators the list matters for two reasons. Several entries are tools people 
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md): AI made development easy but not design
 - [AI video creation tools compared](../ai-video-creation/ai-video-creation-tools-compared.md): open tools that don't depend on one vendor's app
 - [小猫补光灯](kitten-fill-light-app.md): a copied app that won anyway, by staying close to users
+- [GitHub's fastest-rising AI repos (week to 2026-12-16)](github-fastest-rising-ai-repos-mid-december.md)
