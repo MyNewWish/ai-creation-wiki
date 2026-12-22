@@ -2,7 +2,7 @@
 
 > Sources: 3441293738, 3441293738/creatorhub GitHub README (Chinese) and repository metadata, collected 2026-12-10
 > Raw: [creatorhub-readme](../../raw/content-tools/creatorhub-readme.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -46,3 +46,4 @@ Douyin, Xiaohongshu (RED), international Xiaohongshu (rednote), Kuaishou, WeChat
 - 4908 stars; created 2026-07-03; last push 2026-12-10.
 - [Popost](../ai-video-creation/popost.md): remake viral social posts into editable projects
 - [AiToEarn](aitoearn.md): agent-driven publishing to 14+ platforms, engagement bots and paid promotion tasks
+- [麦田 Maitian](maitian.md): local publishing and data hub for one creator across seven platforms

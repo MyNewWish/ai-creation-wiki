@@ -754,3 +754,9 @@
 - Created: The other half of an AI-game jackpot: survivorship and distribution
 - Cascade: Four platforms for solo AI games, Why some AI-made Steam games sell, Retention design, Defilade (See Also)
 - Note: game unnamed in source; Slotbound / 《转运军团》 identification is an inference, marked as such; Steam 2025 figures differ from the four-platforms page
+
+## [2026-12-22] ingest | 麦田 Maitian
+- Disposition: New
+- Raw: raw/content-tools/maitian-readme.md; raw/content-tools/2026-11-19-maitian-self-media-operations-system.md
+- Created: 麦田 Maitian (mdldm-maitian)
+- Cascade: AiToEarn, CreatorHub, Popost (See Also)

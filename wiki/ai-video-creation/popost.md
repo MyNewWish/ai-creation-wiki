@@ -2,7 +2,7 @@
 
 > Sources: PopostAI/popost README, LICENSE and skill, collected 2026-12-21; 开源星探 (WeChat), 5.7K Star！在 GitHub 上一上线就冲到了 Trending，让 AI Agent 复刻一切社媒爆款！, 2026-12-20
 > Raw: [popost-readme](../../raw/ai-video-creation/popost-readme.md); [2026-12-20-popost-remake-viral-social-posts](../../raw/ai-video-creation/2026-12-20-popost-remake-viral-social-posts.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-22
 
 ## Overview
 
@@ -60,3 +60,4 @@ Popost is under Apache 2.0 **plus additional terms that take precedence**.
 - [CreatorHub](../content-tools/creatorhub.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [AiToEarn](../content-tools/aitoearn.md): mass creation, scheduling and publishing across 14+ platforms
+- [麦田 Maitian](../content-tools/maitian.md): publish the finished video to seven platforms and track results

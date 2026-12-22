@@ -137,6 +137,7 @@ Tools for collecting, monitoring and publishing social-media content.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [麦田 Maitian (mdldm-maitian)](content-tools/maitian.md) | MIT local hub + publish skill + Chrome extension: one video filled on Bilibili, Douyin, Xiaohongshu, Channels, YouTube, X, Instagram; Chinese platforms stop for your click; daily metrics, 1/3/7-day reviews, UTM conversion, Feishu cards; zero npm deps; README's platform pitfalls | 2026-12-22 |
 | [AiToEarn](content-tools/aitoearn.md) | MIT agent platform (30780 stars): create with video/image models, publish to 14+ CN and global platforms, auto-engage via browser extension, CPS/CPE/CPM promotion marketplace; MCP + Codex/豆包 plugins; Relay uses vendor OAuth credentials | 2026-12-21 |
 | [CreatorHub (multi-platform content workbench)](content-tools/creatorhub.md) | Local FastAPI panel to monitor, scrape, download and publish across Douyin, Xiaohongshu, TikTok, Bilibili, YouTube and more; source-available license | 2026-12-10 |
 
