@@ -67,3 +67,4 @@ It runs fully on CPU, just slower. For agents, you can have a coding agent insta
 - [CS Board](../ai-video-creation/cs-board.md), local voice cloning with IndexTTS 2.5 for videos
 - [Ming Voice (JMS1717)](ming-voice.md), a local real-time voice assistant for AMD GPUs
 - [Voicebox](voicebox.md): MIT Tauri voice studio with 9 TTS engines, dictation and MCP agent speech
+- [Picking an AI voiceover model](five-ai-voiceover-models.md): MiniMax, Qwen3-TTS, ElevenLabs, Fish Speech, VibeVoice, and a consent checklist

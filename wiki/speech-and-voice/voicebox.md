@@ -98,3 +98,4 @@ The project cannot check who owns a voice sample. Its `RESPONSIBLE_USE.md` rules
 - [VibeVoice](vibevoice.md)
 - [mica-voice and a local Java voice lab](mica-voice-local-voice-lab.md)
 - [Shawarma Legend](../game-design-cases/shawarma-legend.md): AI voices in a shipped game
+- [Picking an AI voiceover model](five-ai-voiceover-models.md): MiniMax, Qwen3-TTS, ElevenLabs, Fish Speech, VibeVoice, and a consent checklist

@@ -56,3 +56,4 @@ The article also notes that cloning your own voice is fine, but cloning anyone e
 - [VoiceStudio](voicestudio.md), a local voice studio that manages many open TTS/ASR engines
 - [Ming Voice (JMS1717)](ming-voice.md), a local real-time voice assistant with 5–15 s voice cloning
 - [Voicebox](voicebox.md): local studio hosting nine TTS engines
+- [Picking an AI voiceover model](five-ai-voiceover-models.md): MiniMax, Qwen3-TTS, ElevenLabs, Fish Speech, VibeVoice, and a consent checklist

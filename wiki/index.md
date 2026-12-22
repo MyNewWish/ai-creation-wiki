@@ -195,6 +195,7 @@ Local speech AI: recognition, synthesis, voice cloning, speaker ID and diarizati
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Picking an AI voiceover model](speech-and-voice/five-ai-voiceover-models.md) | Five picks by need: MiniMax Speech (Chinese), Qwen3-TTS and Fish Speech (open, self-hosted), ElevenLabs (most human), VibeVoice (long multi-speaker); four consent rules and three pre-upload questions | 2026-12-22 |
 | [VibeVoice (Microsoft)](speech-and-voice/vibevoice.md) | MIT speech model: 10-second voice cloning, four-speaker dialogue, 90-minute single runs, ~200 ms streaming; once pulled over deepfakes, back with watermarks; 8GB/16GB VRAM; single-article claims | 2026-12-14 |
 | [Haru-4B (Higurashi AI)](speech-and-voice/haru-4b.md) | Open 4B full-duplex spoken dialogue model on Qwen3.5-4B: three summed streams, 7.5Hz continuous latents, one-step MeanFlow head; 4000 万 hours of real speech, 160+ languages; ~65 ms on an M1 Max; PyTorch/MLX/vLLM-Omni | 2026-12-14 |
 | [Ming Voice (JMS1717)](speech-and-voice/ming-voice.md) | MIT always-on local voice assistant on Ming-3.0-audio-tiny (9.3B MoE, 2.7B active): ~0.23 s reply via speculative generation with rollback, Smart Turn v3, echo guard and fused Triton/HIP-graph kernels on AMD; tools, Home Assistant, Wyoming, OpenAI-compatible API; 16 GB+ VRAM, no Apple Silicon | 2026-12-18 |

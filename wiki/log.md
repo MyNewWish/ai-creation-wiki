@@ -721,3 +721,9 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/mengto-skills-readme-overview.md; raw/ai-game-creation/2026-12-22-mengto-skills-designer-aesthetics-library.md
 - Updated: Alderford game skills, retitled "Meng To's agent skills (MengTo/skills)", with a section on the wider repo (landing pages, Rain Hollow, Room 07)
+
+## [2026-12-22] ingest | Picking an AI voiceover model
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-11-13-five-ai-voiceover-models.md
+- Created: Picking an AI voiceover model: five options and a consent checklist
+- Cascade: VibeVoice, Voicebox, VoiceStudio (See Also)
