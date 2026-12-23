@@ -848,3 +848,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-11-18-blender-skills-94-skills-tech-art-team.md
 - Updated: Blender Skills (skill categories, Unity/Unreal/Godot export skills, naming and polygon-budget standards, horror/genre/console-era packs, reference matching, setup, caveats, star growth)
+
+## [2026-12-23] ingest | Humanoit (third article: photo to talking digital human)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md
+- Updated: Humanoit (versions 1.1 and 1.2 per article: foot/hand anatomy, LLM Skills, wizard, faster start; Gemini/Tripo high-fidelity flow ~1-2 h, ~$1; case study into a real-time dialogue pipeline)
+- Cascade: Five open-source digital humans (See Also)

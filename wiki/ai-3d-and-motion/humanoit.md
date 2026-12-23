@@ -1,8 +1,8 @@
 # Humanoit: shape, groom and dress 3D characters in the browser
 
-> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on)
-> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md)
-> Updated: 2026-12-22
+> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study)
+> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md)
+> Updated: 2026-12-23
 
 ## Overview
 
@@ -61,6 +61,26 @@ A second article ran the local browser preview (not Companion) and read the expo
 - The default outfit is two Cotton jersey layers, with Ease, Clearance and Peak stretch readouts.
 - The UI can switch to **简体中文** in Settings. The main panels are translated; Companion, MCP and some pro tools stay in English.
 - Settings lists **Nano Banana and Tripo** integrations, which send requests to Google or Tripo when enabled. The Companion-carried MCP bridge has three permissions: edit control, viewport capture and project file access.
+
+### Versions 1.1–1.2 and a photo-to-talking-character case (third source)
+
+A third article, from a team that builds real-time talking digital humans, adds version notes. These are the article's claims and were not checked against the repo:
+
+- **1.1:** the feet gained full anatomy (muscles, fat and tendons), and the hands got matching detail. That matters for skin deformation in close-ups.
+- **1.2:**
+  - adds **LLM Skills** (face, hair, clothing, hands and feet, fitting) and an **automated wizard** for matching a reference photo, so agents operate the editor step by step over MCP instead of guessing parameters;
+  - starts faster, with no large up-front download.
+- **Cost.** The optional high-fidelity flow calls Gemini and Tripo3D and takes about one to two hours per character, at roughly 1 US dollar. A free basic flow comes first.
+- **Suggested stage order:** shape, features, hair, clothing, materials, compare and correct, then an export check (face count, bones, animation compatibility).
+
+The case study made a character from a reference photo:
+
+1. shape, hair, and detailed hands and feet;
+2. pattern-made clothes that refit after body changes;
+3. a rigged pose (sitting by a stream, kicking the water). Its motion came from a Seedance 2.5 video handed to GPT;
+4. a **rigged, animated GLB** fed into the team's existing real-time dialogue system with lip-sync and voice.
+
+Its verdict: not a replacement for every pro tool, but body, hair, clothing and animation are finally in one tab that agents can work in.
 
 ## Companion and MCP
 
@@ -125,3 +145,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [ArtCraft](../ai-video-creation/artcraft.md): 17 agent-drivable native Rust apps, incl. TextureCraft and MaterialCraft
 - [LangCore Live2D Studio](langcore-live2d-studio.md): browser 2.5D avatar rig from one anime sheet
+- [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): the real-time dialogue layer a Humanoit GLB can plug into
