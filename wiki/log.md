@@ -854,3 +854,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md
 - Updated: Humanoit (versions 1.1 and 1.2 per article: foot/hand anatomy, LLM Skills, wizard, faster start; Gemini/Tripo high-fidelity flow ~1-2 h, ~$1; case study into a real-time dialogue pipeline)
 - Cascade: Five open-source digital humans (See Also)
+
+## [2026-12-23] ingest | Photo → 3D parallax Live Photo
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-07-photo-to-3d-parallax-live-photo.md
+- Created: Photo → 3D parallax Live Photo (recipe; no repo linked)
+- Cascade: image-blaster, img2threejs, LangCore Live2D Studio (See Also)
