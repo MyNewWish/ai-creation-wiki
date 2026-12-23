@@ -843,3 +843,8 @@
 - Raw: raw/ai-coding-agents/dailydoseofds-15-agent-eval-techniques-infographic.md (transcription notes; image not stored: third-party copyright, linked instead)
 - Created: Testing AI agents: 15 eval techniques
 - Cascade: Agent-skill supply-chain attacks, CatBox, AgentOffice, earshot (See Also)
+
+## [2026-12-23] ingest | Blender Skills (second article: 94 skills for indie devs)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-11-18-blender-skills-94-skills-tech-art-team.md
+- Updated: Blender Skills (skill categories, Unity/Unreal/Godot export skills, naming and polygon-budget standards, horror/genre/console-era packs, reference matching, setup, caveats, star growth)
