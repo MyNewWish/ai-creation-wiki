@@ -930,3 +930,9 @@
 - Raw: raw/ai-3d-and-motion/mesh-avatar-studio-readme.md (MIT snapshot); raw/ai-3d-and-motion/2026-10-23-mesh-avatar-studio-one-image-vtuber.md
 - Created: Mesh Avatar Studio
 - Cascade: AI 3D and motion tools compared (row + overview), Rigby2D, Spine AI Generator, LangCore Live2D Studio, Five open-source digital humans (See Also)
+
+## [2026-12-24] ingest | 《异环星球》 Fortress Turtle update
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-24-yihuan-planet-fortress-turtle-update.md (transcribed from four image cards)
+- Created: 《异环星球》
+- Cascade: Retention design for AI-made casual games, Casual-game mechanic mashups (See Also)
