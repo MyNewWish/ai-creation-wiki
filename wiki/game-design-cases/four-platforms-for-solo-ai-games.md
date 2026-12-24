@@ -2,7 +2,7 @@
 
 > Sources: AI的岔路口, 微信小游戏还是Steam？一人公司用AI做游戏，4个平台赚钱账本, 2026-12-18
 > Raw: [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -84,3 +84,4 @@ This article is by a Chinese solo developer who launched two WeChat mini games w
 - [Web game monetization platforms (11 routes)](web-game-monetization-platforms.md): CrazyGames Basic Launch, Poki Playtesting, Coolmath licensing, distribution networks and Arkadium
 - [The first AI app casualties](../ai-industry/first-ai-app-casualties.md): 14 AI products that shut down, pivoted or were absorbed
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
+- [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment

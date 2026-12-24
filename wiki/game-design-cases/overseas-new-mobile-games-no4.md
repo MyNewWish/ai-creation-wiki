@@ -2,7 +2,7 @@
 
 > Sources: DennisLook (WeChat), "海外新游推荐，追踪下一个爆款手游原型！No.4", 2026-11-11
 > Raw: [2026-11-11-overseas-new-games-hit-prototypes-no4](../../raw/game-design-cases/2026-11-11-overseas-new-games-hit-prototypes-no4.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -49,3 +49,4 @@ The game facts are the author's and were not checked independently.
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md)
 - [Retention design for AI-made games](retention-design-for-ai-made-games.md)
 - [Why some AI-made Steam games sell](ai-made-steam-games-that-sell.md)
+- [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment

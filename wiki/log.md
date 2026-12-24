@@ -900,3 +900,9 @@
 - Raw: raw/ai-3d-and-motion/2026-11-21-image-to-3d-triposr-trellis-hunyuan3d.md
 - Created: Image → 3D model: quick pick
 - Cascade: TRELLIS.2, AssetFurnace, img2threejs, AI 3D and motion tools compared (See Also)
+
+## [2026-12-24] ingest | Game overseas publishing: six decision checklists (甲子申 ep. 5)
+- Disposition: New
+- Raw: raw/game-design-cases/2026-11-03-game-overseas-publishing-decision-checklists-ep5.md (transcribed from six image cards)
+- Created: Taking a Chinese game overseas: six decision checklists
+- Cascade: Overseas new mobile games No.4, AI-game survivorship, Four platforms for solo AI games, Web game monetization platforms (See Also)

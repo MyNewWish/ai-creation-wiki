@@ -2,7 +2,7 @@
 
 > Sources: 云端资源仓 (WeChat), "那个用AI做游戏赚了788万的大学生的成功，其实你只看到了一半", 2026-12-14
 > Raw: [2026-12-14-ai-game-millionaire-student-other-half](../../raw/game-design-cases/2026-12-14-ai-game-millionaire-student-other-half.md); [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md) (comparison figures only)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -63,3 +63,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [Retention design for AI-made games](retention-design-for-ai-made-games.md)
 - [Web game monetization platforms](web-game-monetization-platforms.md)
 - [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
+- [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment
