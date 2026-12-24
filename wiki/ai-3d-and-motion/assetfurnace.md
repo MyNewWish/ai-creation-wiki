@@ -2,7 +2,7 @@
 
 > Sources: Bingeljell, image-to-3dlab GitHub README and repository metadata, collected 2026-12-10
 > Raw: [image-to-3dlab-readme](../../raw/ai-3d-and-motion/image-to-3dlab-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -30,3 +30,4 @@ Very fast: 0.4.0 (2026-10-08) added rigged characters, and 0.7.0 (2026-12-03) ad
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [img2threejs](img2threejs.md)
 - [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code
+- [Image → 3D model: quick pick](image-to-3d-model-quick-pick.md): TripoSR vs TRELLIS vs Hunyuan3D-2 by speed, quality, VRAM and licence

@@ -68,3 +68,4 @@ A ninth entry, 3AGameFactory-Motion, comes from a WeChat article rather than a R
 - [Rigby2D](rigby2d.md)
 - [Spine AI Generator](spine-ai-generator.md)
 - [OOOSplat](ooosplat.md)
+- [Image → 3D model: quick pick](image-to-3d-model-quick-pick.md): TripoSR vs TRELLIS vs Hunyuan3D-2 by speed, quality, VRAM and licence

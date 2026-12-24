@@ -2,7 +2,7 @@
 
 > Sources: Microsoft, TRELLIS.2 GitHub README, collected 2026-12-21; 极客精研社 (WeChat), 微软最新开源：3 秒生成 PBR 3D 模型，连训练代码都放出来了, 2026-11-26
 > Raw: [trellis-2-readme](../../raw/ai-3d-and-motion/trellis-2-readme.md); [2026-11-26-trellis-2-3-second-pbr-3d-with-training-code](../../raw/ai-3d-and-motion/2026-11-26-trellis-2-3-second-pbr-3d-with-training-code.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -70,3 +70,4 @@ The article's point for small game teams: you can fine-tune on your own asset li
 - [Code Any Shape](code-any-shape.md): image to editable Blender code
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [CurseForge creator rewards](../game-design-cases/curseforge-creator-rewards.md): a channel that pays for small game assets
+- [Image → 3D model: quick pick](image-to-3d-model-quick-pick.md): TripoSR vs TRELLIS vs Hunyuan3D-2 by speed, quality, VRAM and licence

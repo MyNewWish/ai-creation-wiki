@@ -894,3 +894,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-24-bob-1-16mb-ai-3d-benchmarks.md
 - Updated: Bob (third set of benchmark figures, marked approximate; scope limit: parametric/structural parts, not character sculpting; See Also 3d-builder)
+
+## [2026-12-24] ingest | Image → 3D: TripoSR, TRELLIS, Hunyuan3D-2
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-11-21-image-to-3d-triposr-trellis-hunyuan3d.md
+- Created: Image → 3D model: quick pick
+- Cascade: TRELLIS.2, AssetFurnace, img2threejs, AI 3D and motion tools compared (See Also)
