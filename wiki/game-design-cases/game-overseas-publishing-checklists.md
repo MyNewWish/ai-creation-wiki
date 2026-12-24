@@ -6,7 +6,7 @@
 
 ## Overview
 
-A consultancy-style WeChat series, "出海决策图谱" (one overseas decision a day, aiming for 1000), published six checklist cards for **Chinese studios publishing games abroad**. Together they run from finding partners to getting paid:
+A consultancy-style WeChat series, "出海决策图谱" (one overseas decision a day), published six checklist cards for **Chinese studios publishing games abroad**. Together they run from finding partners to getting paid:
 
 ```mermaid
 flowchart LR
