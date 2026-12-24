@@ -50,3 +50,4 @@ The article describes each project but gives no benchmarks. The stars and licenc
 - [LangCore Live2D Studio](../ai-3d-and-motion/langcore-live2d-studio.md): build a face-tracked Live2D-style avatar from one character sheet
 - [Humanoit](../ai-3d-and-motion/humanoit.md): browser editor for building a rigged 3D character to drive
 - [ZONOS3-Small](../speech-and-voice/zonos3-small.md): Apache-2.0 61B-MoE (3.9B active) for expressive TTS, tagged ASR and audio understanding
+- [Mesh Avatar Studio](../ai-3d-and-motion/mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS

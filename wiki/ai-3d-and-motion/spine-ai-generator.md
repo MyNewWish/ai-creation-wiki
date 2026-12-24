@@ -82,3 +82,4 @@ Shared rules: pad bounding boxes 3–5 px, because over-framing by 5 px beats un
 - [LangCore Live2D Studio](langcore-live2d-studio.md)
 - [Photo → 3D parallax Live Photo](photo-to-3d-parallax-live-photo.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS

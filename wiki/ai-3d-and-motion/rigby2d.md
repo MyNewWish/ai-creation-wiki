@@ -60,3 +60,4 @@ Two small recognition models run locally and only on request:
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Humanoit](humanoit.md): the 3D counterpart, a browser character editor with an MCP server
 - [Spine AI Generator](spine-ai-generator.md): one illustration → split parts, inpainted occlusions, bones and weights → Spine assets
+- [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS

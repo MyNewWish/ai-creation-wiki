@@ -924,3 +924,9 @@
 - Raw: raw/content-tools/2026-11-17-dan-koe-one-person-creative-business-2027.md (transcribed from nine image cards)
 - Created: The one-person creative business
 - Cascade: Maitian, AiToEarn, CreatorHub, AI-game survivorship (See Also)
+
+## [2026-12-24] ingest | Mesh Avatar Studio (shinshin86)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/mesh-avatar-studio-readme.md (MIT snapshot); raw/ai-3d-and-motion/2026-10-23-mesh-avatar-studio-one-image-vtuber.md
+- Created: Mesh Avatar Studio
+- Cascade: AI 3D and motion tools compared (row + overview), Rigby2D, Spine AI Generator, LangCore Live2D Studio, Five open-source digital humans (See Also)
