@@ -912,3 +912,9 @@
 - Raw: raw/speech-and-voice/zonos3-small-model-card.md (Apache-2.0 snapshot, Discord removed); raw/speech-and-voice/2026-12-24-zonos3-small-61b-3-9b-active.md
 - Created: ZONOS3-Small
 - Cascade: earshot, cctv-voice-mastering, Five open-source digital humans (See Also)
+
+## [2026-12-24] ingest | SparkDiffusion (AlibabaResearch)
+- Disposition: New
+- Raw: raw/ai-video-creation/sparkdiffusion-readme.md (Apache-2.0 snapshot); raw/ai-video-creation/2026-12-23-sparkdiffusion-265x-video-generation.md
+- Created: SparkDiffusion
+- Cascade: MiniMax H3, ComfyTV, AI video creation tools compared (See Also)

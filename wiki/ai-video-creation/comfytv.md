@@ -2,7 +2,7 @@
 
 > Sources: jtydhr88, ComfyTV GitHub README and repository metadata, collected 2026-12-22; 动画大丸家 (WeChat), "开源版TapNow来了！无限画布，完全免费！", 2026-11-01
 > Raw: [comfytv-readme-excerpt](../../raw/ai-video-creation/comfytv-readme-excerpt.md); [2026-11-01-comfytv-open-source-tapnow](../../raw/ai-video-creation/2026-11-01-comfytv-open-source-tapnow.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -70,3 +70,4 @@ All agent features are **off by default**:
 - [Video Canvas](video-canvas.md)
 - [Open AI Canvas](open-ai-canvas.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
