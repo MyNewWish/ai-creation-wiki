@@ -82,7 +82,7 @@ The case study made a character from a reference photo:
 
 Its verdict: not a replacement for every pro tool, but body, hair, clothing and animation are finally in one tab that agents can work in.
 
-**Growth and a caveat (fourth source, 2026-12-24).** A short WeChat post counted 7.3k Stars / 1.1k Forks; GitHub showed 7485 stars and 1100 forks the same day. It repeats the feature set above and adds one sensible caveat: the browser editor is built for fast interaction and an integrated pipeline. Extreme-precision cloth simulation or heavy film rendering still needs local compute, through the Companion, plus a check in the target engine.
+**Growth and a caveat (fourth source).** A short WeChat post published on collection day counted 7.3k Stars / 1.1k Forks; GitHub showed 7485 stars and 1100 forks the same day. It repeats the feature set above and adds one sensible caveat: the browser editor is built for fast interaction and an integrated pipeline. Extreme-precision cloth simulation or heavy film rendering still needs local compute, through the Companion, plus a check in the target engine.
 
 ## Companion and MCP
 
