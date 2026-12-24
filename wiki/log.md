@@ -889,3 +889,8 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md (embedded product ad omitted)
 - Updated: Humanoit (star/fork growth to 7485/1100; caveat on high-precision cloth and film rendering)
+
+## [2026-12-24] ingest | Bob (third source: 1.16 MB benchmarks)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-24-bob-1-16mb-ai-3d-benchmarks.md
+- Updated: Bob (third set of benchmark figures, marked approximate; scope limit: parametric/structural parts, not character sculpting; See Also 3d-builder)

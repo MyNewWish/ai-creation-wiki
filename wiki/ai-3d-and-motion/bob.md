@@ -1,12 +1,12 @@
 # Bob (Bndrwe): a 1.22 MB 3D modeling and path-tracing engine for agents
 
-> Sources: Bndrwe, bob GitHub README and repository metadata, collected 2026-12-22; GH开源捕手 (WeChat), "1.15MB单文件！3天爆火的开源3D引擎", 2026-12-21
-> Raw: [bob-readme](../../raw/ai-3d-and-motion/bob-readme.md); [2026-12-21-bob-1-15mb-single-file-3d-engine](../../raw/ai-3d-and-motion/2026-12-21-bob-1-15mb-single-file-3d-engine.md)
-> Updated: 2026-12-22
+> Sources: Bndrwe, bob GitHub README and repository metadata, collected 2026-12-22; GH开源捕手 (WeChat), "1.15MB单文件！3天爆火的开源3D引擎", 2026-12-21; 寅时三刻 (WeChat), "仅1.16MB！开源Bob让AI出3D", 2026-12-24
+> Raw: [bob-readme](../../raw/ai-3d-and-motion/bob-readme.md); [2026-12-21-bob-1-15mb-single-file-3d-engine](../../raw/ai-3d-and-motion/2026-12-21-bob-1-15mb-single-file-3d-engine.md); [2026-12-24-bob-1-16mb-ai-3d-benchmarks](../../raw/ai-3d-and-motion/2026-12-24-bob-1-16mb-ai-3d-benchmarks.md)
+> Updated: 2026-12-24
 
 ## Overview
 
-Bob (Bndrwe/bob, MIT) is a 3D modeling, lighting and rendering engine for AI agents, shipped as **one static binary with no dependencies**. At collection it had 2955 stars and was created 2026-12-18. The WeChat post counted 2,400+ stars in its first 3 days.
+Bob (Bndrwe/bob, MIT) is a 3D modeling, lighting and rendering engine for AI agents, shipped as **one static binary with no dependencies**. At collection it had 2955 stars and was created 2026-12-18. The first WeChat post counted 2,400+ stars in its first 3 days. A later post counted 3,544 and noted a Product Hunt launch, and GitHub showed 3764 stars on 2026-12-24.
 
 You don't write Bob; your coding agent does:
 
@@ -72,9 +72,11 @@ The numbers are geometric means over 31 small test parts on a shared 4-core mach
 
 The README warns that the parts are small and quick, so **Blender's startup time dominates its numbers**.
 
-The WeChat post quotes an earlier version of the same test: a 1.15 MB binary, 217.4 times faster and 109.8 times less memory than Blender. The README now says 1.22 MB and 189x on average. Use the README's figures.
+The WeChat post quotes an earlier version of the same test: a 1.15 MB binary, 217.4 times faster and 109.8 times less memory than Blender. The README now says 1.22 MB and 189x on average. Use the README's figures. A third post, published a few days later, gives yet another set: a 1.16 MB file, 3.16 ms average per run, 1.83 MB peak memory, 218 times faster than Blender 4.0.2 on average and up to 409 times, and script tokens down from 719 to 69.7. The binary size and speedup shift with each release, so treat any single figure as approximate.
 
 ## Limits
+
+- **What it is for.** The third post sums it up well: Bob suits parametric modeling, structural parts and quick prototypes, including 3D-print parts and product stills. Film-grade character sculpting still needs professional art software.
 
 - **Native on 64-bit Linux only**, because the Rattle compiler only targets x86-64 Linux.
   - macOS and Windows run it through Docker or WSL.
@@ -90,3 +92,4 @@ The WeChat post quotes an earlier version of the same test: a 1.15 MB binary, 21
 - [Blender Skills](blender-skills.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Game vs graphics vs rendering engines](../game-engines/game-graphics-rendering-engines-landscape.md): open-source landscape incl. Cycles, PBRT, Mitsuba
+- [3d-builder](3d-builder.md): production management for Codex in Blender/UE5, the heavier end of agent 3D work
