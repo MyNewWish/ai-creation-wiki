@@ -64,3 +64,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [Web game monetization platforms](web-game-monetization-platforms.md)
 - [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment
+- [The one-person creative business](../content-tools/one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines

@@ -2,7 +2,7 @@
 
 > Sources: 麦当 mdldm, mdldm-maitian GitHub README and repository metadata, collected 2026-12-22; Ollana (WeChat), "推荐一个自媒体运营系统开源项目", 2026-11-19
 > Raw: [maitian-readme](../../raw/content-tools/maitian-readme.md); [2026-11-19-maitian-self-media-operations-system](../../raw/content-tools/2026-11-19-maitian-self-media-operations-system.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -90,3 +90,4 @@ This section is worth reading even if you never install it:
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md)
 - [Popost](../ai-video-creation/popost.md): remake viral posts before publishing them
 - [CatBox](../ai-coding-agents/catbox.md): its CupCat template multistreams to six platforms
+- [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines

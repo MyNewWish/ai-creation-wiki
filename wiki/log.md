@@ -918,3 +918,9 @@
 - Raw: raw/ai-video-creation/sparkdiffusion-readme.md (Apache-2.0 snapshot); raw/ai-video-creation/2026-12-23-sparkdiffusion-265x-video-generation.md
 - Created: SparkDiffusion
 - Cascade: MiniMax H3, ComfyTV, AI video creation tools compared (See Also)
+
+## [2026-12-24] ingest | Dan Koe: the one-person creative business (WeChat card summary)
+- Disposition: New
+- Raw: raw/content-tools/2026-11-17-dan-koe-one-person-creative-business-2027.md (transcribed from nine image cards)
+- Created: The one-person creative business
+- Cascade: Maitian, AiToEarn, CreatorHub, AI-game survivorship (See Also)

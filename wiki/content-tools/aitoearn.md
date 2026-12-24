@@ -2,7 +2,7 @@
 
 > Sources: yikart/AiToEarn GitHub README and repository metadata, collected 2026-12-21
 > Raw: [aitoearn-readme](../../raw/content-tools/aitoearn-readme.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -58,3 +58,4 @@ The README's first-prompt example asks the agent to write a 小红书 post with 
 - [Popost](../ai-video-creation/popost.md)
 - [Web game monetization platforms](../game-design-cases/web-game-monetization-platforms.md)
 - [麦田 Maitian](maitian.md): semi-automatic seven-platform publishing hub that leaves the final Chinese-platform click to you
+- [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
