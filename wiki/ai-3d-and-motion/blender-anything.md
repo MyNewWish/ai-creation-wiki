@@ -2,7 +2,7 @@
 
 > Sources: TiElixir and contributors, blender-anything GitHub README and skill references, collected 2026-12-22; 王二AI (WeChat), "手机拍个房间的视频，Blender Anything 就能帮你 1:1 复刻。", 2026-12-21
 > Raw: [blender-anything-readme](../../raw/ai-3d-and-motion/blender-anything-readme.md); [2026-12-21-blender-anything-phone-video-to-room](../../raw/ai-3d-and-motion/2026-12-21-blender-anything-phone-video-to-room.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -98,3 +98,4 @@ The samples are synthetic, so their true sizes are known, and the marks are scri
 - [Blender Skills](blender-skills.md)
 - [Codex + Blender MCP ghost ship](codex-blender-mcp-ghost-ship.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [OOOSplat](ooosplat.md): local one-click video/photos → Gaussian splats (COLMAP + Brush), with an MCP server for agents

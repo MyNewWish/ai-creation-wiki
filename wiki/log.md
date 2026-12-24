@@ -878,3 +878,9 @@
 - Raw: raw/ai-3d-and-motion/spine-ai-generator-readme.md (Apache-2.0 snapshot, English README)
 - Created: Spine AI Generator
 - Cascade: AI 3D and motion tools compared (row + overview), Rigby2D, LangCore Live2D Studio (See Also)
+
+## [2026-12-24] ingest | OOOSplat (ooolabdev)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/ooosplat-readme.md (Apache-2.0 snapshot, English README)
+- Created: OOOSplat
+- Cascade: AI 3D and motion tools compared (row + overview), image-blaster, blender-anything, LiteReality-Agent, Photo → 3D parallax Live Photo (See Also)

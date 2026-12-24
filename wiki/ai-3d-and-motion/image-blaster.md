@@ -2,7 +2,7 @@
 
 > Sources: neilsonnn, image-blaster GitHub README and repository metadata, collected 2026-12-10
 > Raw: [image-blaster-readme](../../raw/ai-3d-and-motion/image-blaster-readme.md)
-> Updated: 2026-12-23
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -31,3 +31,4 @@ You need World Labs and FAL API keys. The output can be embedded in Unity, Unrea
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [ArtCraft](../ai-video-creation/artcraft.md), which also uses World Labs Marble
 - [Photo → 3D parallax Live Photo](photo-to-3d-parallax-live-photo.md): local matting + FLUX fill + Depth Anything 3, rendered in OpenGL or 3DGS
+- [OOOSplat](ooosplat.md): local one-click video/photos → Gaussian splats (COLMAP + Brush), with an MCP server for agents

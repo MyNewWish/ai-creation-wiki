@@ -64,3 +64,4 @@ The author's comparison:
 - [blender-anything](blender-anything.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server
+- [OOOSplat](ooosplat.md): local one-click video/photos → Gaussian splats (COLMAP + Brush), with an MCP server for agents
