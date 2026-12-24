@@ -59,3 +59,4 @@ Two small recognition models run locally and only on request:
 - [Photo → 3D parallax Live Photo](photo-to-3d-parallax-live-photo.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Humanoit](humanoit.md): the 3D counterpart, a browser character editor with an MCP server
+- [Spine AI Generator](spine-ai-generator.md): one illustration → split parts, inpainted occlusions, bones and weights → Spine assets

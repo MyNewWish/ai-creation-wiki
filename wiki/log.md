@@ -872,3 +872,9 @@
 - Raw: raw/ai-3d-and-motion/rigby2d-readme.md (MIT/Apache snapshot, Discord and sponsor section removed); raw/ai-3d-and-motion/2026-12-24-rigby2d-open-source-spine-alternative.md
 - Created: Rigby2D
 - Cascade: AI 3D and motion tools compared (row + overview), LangCore Live2D Studio, Photo → 3D parallax Live Photo, Humanoit (See Also)
+
+## [2026-12-24] ingest | Spine AI Generator (funsanity)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/spine-ai-generator-readme.md (Apache-2.0 snapshot, English README)
+- Created: Spine AI Generator
+- Cascade: AI 3D and motion tools compared (row + overview), Rigby2D, LangCore Live2D Studio (See Also)

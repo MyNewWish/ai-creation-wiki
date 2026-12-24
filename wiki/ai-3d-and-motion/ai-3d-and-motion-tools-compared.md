@@ -7,7 +7,7 @@
 ## Overview
 
 These tools make 3D assets and character motion, mostly to feed games and video. They split into four groups:
-- **Agent skills or workflows** that drive other tools: Blender Skills, 3d-builder (production management for Codex in Blender/UE5), blender-anything (phone video → measured Blender room), image-blaster, img2threejs, teardown (interactive machine teardown simulators), 3D Model Anything (iPhone LiDAR room scan → Three.js scene, with its own capture app), line-art-animation (2D SVG line art rather than 3D), and Papercraft (pop-up paper worlds in three.js or Canvas 2D, rendered to MP4).
+- **Agent skills or workflows** that drive other tools: Spine AI Generator (illustration → split parts + Spine rig), Blender Skills, 3d-builder (production management for Codex in Blender/UE5), blender-anything (phone video → measured Blender room), image-blaster, img2threejs, teardown (interactive machine teardown simulators), 3D Model Anything (iPhone LiDAR room scan → Three.js scene, with its own capture app), line-art-animation (2D SVG line art rather than 3D), and Papercraft (pop-up paper worlds in three.js or Canvas 2D, rendered to MP4).
 - **Local apps or pipelines:** Rigby2D (open 2D skeletal animation editor with an optional MCP server), AssetFurnace, Motion2MixamoRig.
 - **Engines for agents:** Sculta, a small Rust modeling engine that replaces headless Blender scripting, Bob, a 1.22 MB Rattle engine that runs the same Sculta-Pipe language and adds a path tracer and character rigs, and sand3d, a Python library over `bpy` that writes objects as short programs with named parts and joints.
 - **Research models and systems:** Kimodo, MotionBricks, SCAIL-2, TRELLIS.2 (image → PBR mesh), GNM (3D head model and face capture), LiteReality-Agent (RGB-D room scan → editable, MuJoCo-ready scene), and Code Any Shape (image or mesh → editable Blender code from a 4B model).
@@ -20,6 +20,7 @@ A ninth entry, 3AGameFactory-Motion, comes from a WeChat article rather than a R
 |---|---|---|---|---|---|
 | [img2threejs](img2threejs.md) | image → procedural Three.js or textured GLB | agent workflow | host agent (+ paid Tripo for textured) | Apache-2.0 | 22971 |
 | [image-blaster](image-blaster.md) | image → splat world + meshes + SFX | Claude Code skills | World Labs + FAL APIs | MIT | 13075 |
+| [Spine AI Generator](spine-ai-generator.md) | one illustration → parts, occlusion inpainting, bones, weights, idle → Spine assets for Cocos/Unity/LayaAir/Phaser/PixiJS/Spine 4.0–4.2 | local Node web tool | Anthropic API (+ optional MobileSAM, image model, Spine CLI) | Apache-2.0 | 271 |
 | [Rigby2D](rigby2d.md) | layered PSD/SVG/Aseprite → AutoRig → 2D skeletal animation, film render, JSON/.skel for nine game runtimes | editor (browser + desktop), CLI, optional MCP server | local, offline; Whisper/MediaPipe optional | MIT / Apache-2.0 | 692 |
 | [LangCore Live2D Studio](langcore-live2d-studio.md) | one anime sheet → 47 Nano Banana 3 layers → Live2D-style 2.5D rig with physics and local ARKit-52 face tracking | browser app (WebGL2, no Cubism SDK) + agent skill | browser, desktop or phone; Cloudflare-deployable | AGPL-3.0 code; CC BY-NC-ND art | 3892 |
 | [3d-builder](3d-builder.md) | idea → approved prototype → verified Blender/UE5 render; three human checkpoints, self-review, frame accounting | 7 Codex skills | Codex + local Blender or UE5 | none (all rights reserved) | 0 |
@@ -64,3 +65,4 @@ A ninth entry, 3AGameFactory-Motion, comes from a WeChat article rather than a R
 - [GNM](gnm.md)
 - [3d-builder](3d-builder.md)
 - [Rigby2D](rigby2d.md)
+- [Spine AI Generator](spine-ai-generator.md)
