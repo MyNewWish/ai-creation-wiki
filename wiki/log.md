@@ -884,3 +884,8 @@
 - Raw: raw/ai-3d-and-motion/ooosplat-readme.md (Apache-2.0 snapshot, English README)
 - Created: OOOSplat
 - Cascade: AI 3D and motion tools compared (row + overview), image-blaster, blender-anything, LiteReality-Agent, Photo → 3D parallax Live Photo (See Also)
+
+## [2026-12-24] ingest | Humanoit (fourth source: 7.3k-star roundup)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md (embedded product ad omitted)
+- Updated: Humanoit (star/fork growth to 7485/1100; caveat on high-precision cloth and film rendering)

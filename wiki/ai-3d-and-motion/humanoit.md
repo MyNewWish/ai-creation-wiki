@@ -1,7 +1,7 @@
 # Humanoit: shape, groom and dress 3D characters in the browser
 
-> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study)
-> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md)
+> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study); 产品经理逛世界 (WeChat), "浏览器里做3D角色！Humanoit开源🔥", 2026-12-24
+> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md); [2026-12-24-humanoit-browser-3d-character-7k-stars](../../raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md)
 > Updated: 2026-12-24
 
 ## Overview
@@ -81,6 +81,8 @@ The case study made a character from a reference photo:
 4. a **rigged, animated GLB** fed into the team's existing real-time dialogue system with lip-sync and voice.
 
 Its verdict: not a replacement for every pro tool, but body, hair, clothing and animation are finally in one tab that agents can work in.
+
+**Growth and a caveat (fourth source, 2026-12-24).** A short WeChat post counted 7.3k Stars / 1.1k Forks; GitHub showed 7485 stars and 1100 forks the same day. It repeats the feature set above and adds one sensible caveat: the browser editor is built for fast interaction and an integrated pipeline. Extreme-precision cloth simulation or heavy film rendering still needs local compute, through the Companion, plus a check in the target engine.
 
 ## Companion and MCP
 
