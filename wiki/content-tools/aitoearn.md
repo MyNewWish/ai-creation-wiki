@@ -59,3 +59,4 @@ The README's first-prompt example asks the agent to write a 小红书 post with 
 - [Web game monetization platforms](../game-design-cases/web-game-monetization-platforms.md)
 - [麦田 Maitian](maitian.md): semi-automatic seven-platform publishing hub that leaves the final Chinese-platform click to you
 - [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
+- [CupCat](cupcat.md): local studio for chat editing, six-platform streaming and stats; every final publish click is yours

@@ -91,3 +91,4 @@ These add two patterns:
 - [cinecode](cinecode.md)
 - [shuohao-skills](shuohao-skills.md)
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
+- [CupCat](../content-tools/cupcat.md): agent edits a real OpenTimelineIO timeline, plus teleprompter and six-platform streaming

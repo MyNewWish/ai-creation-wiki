@@ -89,5 +89,6 @@ This section is worth reading even if you never install it:
 - [CreatorHub](creatorhub.md)
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md)
 - [Popost](../ai-video-creation/popost.md): remake viral posts before publishing them
-- [CatBox](../ai-coding-agents/catbox.md): its CupCat template multistreams to six platforms
+- [CupCat](cupcat.md): local studio for chat editing, six-platform streaming and stats; every final publish click is yours
+- [CatBox](../ai-coding-agents/catbox.md): the workspace CupCat runs in
 - [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines

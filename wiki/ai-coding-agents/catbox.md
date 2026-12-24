@@ -26,7 +26,7 @@ It is **written to be reshaped by agents, CatBox included.** Ask in a chat for a
 There are three ready-made templates, each a separate repo:
 
 - **TravelCat** makes a mobile trip page with daily route maps, booking QR codes, a packing list and a budget.
-- **CupCat** is a one-person video studio: edit by chat, record with a teleprompter, **multistream to six platforms** with a merged chat feed, and see all your analytics on one page. Compare [麦田 Maitian](../content-tools/maitian.md).
+- **[CupCat](../content-tools/cupcat.md)** is a one-person video studio: edit by chat, record with a teleprompter, **multistream to six platforms** with a merged chat feed, and see all your analytics on one page. Compare [麦田 Maitian](../content-tools/maitian.md).
 - **CatMoney** makes printable, double-sided play money for kids.
 
 ## Setup
@@ -58,6 +58,7 @@ There are three ready-made templates, each a separate repo:
 - [AgentOffice](agent-office.md)
 - [OpenBot](openbot.md)
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
+- [CupCat](../content-tools/cupcat.md): its video-studio template in detail
 - [麦田 Maitian](../content-tools/maitian.md)
 - [Testing AI agents: 15 eval techniques](agent-eval-techniques.md)
 - [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing

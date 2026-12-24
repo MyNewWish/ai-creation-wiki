@@ -48,3 +48,4 @@ Douyin, Xiaohongshu (RED), international Xiaohongshu (rednote), Kuaishou, WeChat
 - [AiToEarn](aitoearn.md): agent-driven publishing to 14+ platforms, engagement bots and paid promotion tasks
 - [麦田 Maitian](maitian.md): local publishing and data hub for one creator across seven platforms
 - [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
+- [CupCat](cupcat.md): local studio for chat editing, six-platform streaming and stats; every final publish click is yours
