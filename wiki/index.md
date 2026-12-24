@@ -216,6 +216,7 @@ Local speech and audio AI: recognition, synthesis, voice cloning, speaker ID, di
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [ZONOS3-Small (Zyphra)](speech-and-voice/zonos3-small.md) | Apache-2.0 61B MoE, 3.9B active: voice cloning/design with inline delivery tags, descriptive ASR, 195-language translation, audio Q&A; #1 open-weight on Open ASR Leaderboard; 1× H100 at q8; Base checkpoint | 2026-12-24 |
 | [earshot](speech-and-voice/earshot.md) | MIT sound effects for coding agents: plain-word requests → new takes rendered in code on CPU from 922 designs (309 learned from public-domain recordings), `build` recipes for missing sounds, optional CLAP/AST listening; CLI, MCP (20 tools), Claude Code plugin; outputs free for commercial use | 2026-12-22 |
 | [Picking an AI voiceover model](speech-and-voice/five-ai-voiceover-models.md) | Five picks by need: MiniMax Speech (Chinese), Qwen3-TTS and Fish Speech (open, self-hosted), ElevenLabs (most human), VibeVoice (long multi-speaker); four consent rules and three pre-upload questions | 2026-12-22 |
 | [VibeVoice (Microsoft)](speech-and-voice/vibevoice.md) | MIT speech model: 10-second voice cloning, four-speaker dialogue, 90-minute single runs, ~200 ms streaming; once pulled over deepfakes, back with watermarks; 8GB/16GB VRAM; single-article claims | 2026-12-14 |

@@ -906,3 +906,9 @@
 - Raw: raw/game-design-cases/2026-11-03-game-overseas-publishing-decision-checklists-ep5.md (transcribed from six image cards)
 - Created: Taking a Chinese game overseas: six decision checklists
 - Cascade: Overseas new mobile games No.4, AI-game survivorship, Four platforms for solo AI games, Web game monetization platforms (See Also)
+
+## [2026-12-24] ingest | ZONOS3-Small (Zyphra)
+- Disposition: New
+- Raw: raw/speech-and-voice/zonos3-small-model-card.md (Apache-2.0 snapshot, Discord removed); raw/speech-and-voice/2026-12-24-zonos3-small-61b-3-9b-active.md
+- Created: ZONOS3-Small
+- Cascade: earshot, cctv-voice-mastering, Five open-source digital humans (See Also)

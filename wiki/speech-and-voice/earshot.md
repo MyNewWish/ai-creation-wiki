@@ -2,7 +2,7 @@
 
 > Sources: Leon Lin, earshot GitHub README and repository metadata, collected 2026-12-22; 逛逛GitHub (WeChat), "2600 赞的 GitHub 项目，给 AI 装上耳朵。", 2026-10-25
 > Raw: [earshot-readme](../../raw/speech-and-voice/earshot-readme.md); [2026-10-25-earshot-ears-for-ai](../../raw/speech-and-voice/2026-10-25-earshot-ears-for-ai.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -79,3 +79,4 @@ Film tools include a bank of 252 effects stored as code, kits, and `forge`/`fit`
 - [Awesome gamedev agent skills](../ai-game-creation/awesome-gamedev-agent-skills.md)
 - [CineCode](../ai-video-creation/cinecode.md)
 - [Testing AI agents: 15 eval techniques](../ai-coding-agents/agent-eval-techniques.md): judge calibration and agent-as-a-judge
+- [ZONOS3-Small](zonos3-small.md): Apache-2.0 61B-MoE (3.9B active) for expressive TTS, tagged ASR and audio understanding

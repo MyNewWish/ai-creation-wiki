@@ -2,7 +2,7 @@
 
 > Sources: Tilo (waytosea-oss), cctv-voice-mastering GitHub README and voice_mastering.py, collected 2026-12-22; Tilo的硅基生活 (WeChat), "Edge-TTS 读稿总是生硬塑料？我搓了个开源调音台，一键变成央视纪录片感", 2026-12-12 (by the tool's author)
 > Raw: [cctv-voice-mastering-readme](../../raw/speech-and-voice/cctv-voice-mastering-readme.md); [2026-12-12-edge-tts-documentary-voice-mastering](../../raw/speech-and-voice/2026-12-12-edge-tts-documentary-voice-mastering.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -70,3 +70,4 @@ The code is MIT, but **Edge-TTS calls Microsoft's online read-aloud endpoint**. 
 - [VibeVoice](vibevoice.md)
 - [Seven agent skills for explainer and motion video](../ai-video-creation/seven-video-ai-skills.md)
 - [earshot](earshot.md): sound effects rendered in code for agents, to sit under the narration
+- [ZONOS3-Small](zonos3-small.md): Apache-2.0 61B-MoE (3.9B active) for expressive TTS, tagged ASR and audio understanding
