@@ -2,7 +2,7 @@
 
 > Sources: 水爷怪谈C4D (WeChat), "为什么大多数人用Codex调Blender做出来的3维效果很丑！我靠这4步做出游戏级CG！！", 2026-12-21
 > Raw: [2026-12-21-codex-blender-mcp-ghost-ship-animation](../../raw/ai-3d-and-motion/2026-12-21-codex-blender-mcp-ghost-ship-animation.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -62,3 +62,4 @@ The post publishes its prompt. Paraphrased:
 - [Bob](bob.md): an agent 3D engine that replaces Blender scripting
 - [Cocos Creator + MCP, stage first](../ai-game-creation/cocos-creator-mcp-stage-first.md): editable scenes over runtime-generated games
 - [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list
+- [3d-builder](3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)

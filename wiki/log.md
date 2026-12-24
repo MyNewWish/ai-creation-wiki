@@ -860,3 +860,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-07-photo-to-3d-parallax-live-photo.md
 - Created: Photo → 3D parallax Live Photo (recipe; no repo linked)
 - Cascade: image-blaster, img2threejs, LangCore Live2D Studio (See Also)
+
+## [2026-12-24] ingest | 3d-builder (alexkwok213)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/3d-builder-readme-excerpt.md (excerpt: repo has no licence)
+- Created: 3d-builder
+- Cascade: AI 3D and motion tools compared (row + overview), Blender Skills, Codex + Blender MCP ghost ship, Testing AI agents (See Also)

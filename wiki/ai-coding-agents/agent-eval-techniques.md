@@ -2,7 +2,7 @@
 
 > Sources: DailyDoseofDS, "15 Agent Eval Techniques for Production" infographic (via Substack), collected 2026-12-22
 > Raw: [dailydoseofds-15-agent-eval-techniques-infographic](../../raw/ai-coding-agents/dailydoseofds-15-agent-eval-techniques-infographic.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -90,3 +90,4 @@ These are the wiki's suggestions, not the graphic's:
 - [AgentOffice](agent-office.md)
 - [earshot](../speech-and-voice/earshot.md)
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
+- [3d-builder](../ai-3d-and-motion/3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)

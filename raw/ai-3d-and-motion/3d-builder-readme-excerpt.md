@@ -1,0 +1,23 @@
+# 3d-builder (alexkwok213/3d-builder): README excerpt
+
+> Source: https://github.com/alexkwok213/3d-builder (README.md and docs/gundam.md at commit fa7b2b3, 2026-12-23)
+> Collected: 2026-12-24
+> Published: repository created 2026-12-23
+
+> **Note:** The repository has no LICENSE file, so the README is not reproduced. This excerpt paraphrases the facts the wiki cites in English, keeping names and numbers; short Chinese phrases are quoted where useful. GitHub metadata at collection: 0 stars, no licence, created and last pushed 2026-12-23. Description: 从一句创意到可编辑的 3D 作品。7 个 Codex 技能，覆盖创意引导、参考分析、资产复用、Blender 与 UE5 制作和交付。
+
+## Facts the wiki cites
+
+- Tagline: a 3D creation workflow for Codex. "你负责想象和审美，Codex 负责选工具、找资源、制作、看片和返工" (you supply imagination and taste; Codex picks tools, finds resources, builds, reviews footage and reworks).
+- 7 skills, one entry point `$using-3d-studio`: brainstorming-3d (explore an idea, memory or story before production), reading-3d-references (visual or historical evidence, reference footage, shot continuity, choreography, a prop changing hands), sourcing-3d-resources (choose software; find, evaluate and reuse plugins, models, rigs, motion clips, materials, environments, effects), preparing-3d-projects (set up, change machines, investigate resource growth, prepare large scenes or renders), iterating-3d-scenes (build an approved prototype or refine a scene when it feels artificial or unclear), delivering-3d-projects (check or resume renders, previews and final output, hand over editable projects, manage caches and storage), using-3d-studio (coordinate across stages).
+- Targets Blender and UE5. Install via $skill-installer from the main branch, or a ZIP of the 7 folders into ~/.codex/skills/ (%USERPROFILE%\.codex\skills\ on Windows). Installing does not start background monitoring, install 3D software or gain control of other computers; Codex builds and trial-runs project-specific checks.
+- Three human checkpoints for a full piece: after concept art, storyboard or multi-angle design (choose direction); after a real prototype (decide whether to scale up); after a test cut with schedule and cost (decide on final output).
+- Radio example: knobs got 48 raised teeth to match the memory of a scratchy metal knob; zoomed out, the teeth read as only a thin ring of highlights.
+- Prototype at the riskiest point: e.g. a tree, a window and one camera move together; check close-up leaves, whether the wind survives save/reopen on a render machine, and whether the licence allows handing over source files.
+- Self-review loop (iterating-3d-scenes): look at the actual render first, propose one explanation, run a test that distinguishes causes (fixed camera and exposure), return to the original shot, keep or revert. Separate reviewers for space, materials, motion and cinematography can describe what they see before reading the script; if nobody notices the rain starting, the script saying "rain" doesn't count.
+- Shared-mesh experiment: 56 beads in a double helix; each with its own mesh 9,080,997 bytes vs one shared mesh 892,487 bytes, about 90.2% smaller. Of 436,800 pixels only 12 differ in RGB, by at most 1 level per channel. Blender 5.2.1 LTS, Cycles, 12 samples, denoised, 780 × 560 PNG; uncompressed project size; memory and render speed not measured.
+- Machine check before work: minimal scene saved, reopened, rendered and read back; then an ordinary and the heaviest shot; combine memory/VRAM peaks of concurrent jobs; disk for frame sequences, caches, encode temp files and rollback versions. Long-term rules go in the project's AGENTS.md; checks demonstrated by deliberately removing a texture in an isolated copy.
+- Render maths: 4 minutes at 24 fps is 5,760 frames; at 1 minute per frame, 96 hours serial on one machine. Cheap checks first: Workbench preview for timing, EEVEE for quick look, crop renders at final resolution for detail, a 1080p full test cut before committing to 4K. UE5 walkthroughs: same route on the target machine, first and repeat pass frame rate and VRAM.
+- Progress counting: target 240 frames, 240 files present, but 6 duplicates, 3 old-version and 1 corrupted, so 230 usable and a gap of 10.
+- Resume/handover: check for running processes first; classify missing, corrupted, old and placeholder frames; when moving to a render farm, test a representative shot for plugins, colour, random seeds and simulation caches.
+- Case study docs/gundam.md: a Strike Freedom Gundam model taken to animation and a walkable UE5 hangar; lessons include single frames looking good but motion between poses not connecting (track who moves first, where props go), materials reading as metal in close-up but toy-like in wide shots, and searching for existing tools too late.
