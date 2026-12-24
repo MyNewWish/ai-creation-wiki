@@ -2,7 +2,7 @@
 
 > Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study)
 > Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md)
-> Updated: 2026-12-23
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -146,3 +146,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [ArtCraft](../ai-video-creation/artcraft.md): 17 agent-drivable native Rust apps, incl. TextureCraft and MaterialCraft
 - [LangCore Live2D Studio](langcore-live2d-studio.md): browser 2.5D avatar rig from one anime sheet
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): the real-time dialogue layer a Humanoit GLB can plug into
+- [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server

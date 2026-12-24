@@ -2,7 +2,7 @@
 
 > Sources: Misakago, langcore-live2d-studio GitHub README (English) and repository metadata, collected 2026-12-22; 终将Ai行 (WeChat), "不到两天冲上2000 Star！AI把一张角色图拆成47层，做出会动的虚拟人", 2026-12-11
 > Raw: [langcore-live2d-studio-readme-excerpt](../../raw/ai-3d-and-motion/langcore-live2d-studio-readme-excerpt.md); [2026-12-11-langcore-live2d-47-layers-from-one-sheet](../../raw/ai-3d-and-motion/2026-12-11-langcore-live2d-47-layers-from-one-sheet.md)
-> Updated: 2026-12-23
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -64,3 +64,4 @@ It went viral fast: about 2000 stars two days after its 2026-12-09 creation, and
 - [Anima](../ai-video-creation/anima.md): anime image model for making the source character sheet (non-commercial weights)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Photo → 3D parallax Live Photo](photo-to-3d-parallax-live-photo.md): local matting + FLUX fill + Depth Anything 3, rendered in OpenGL or 3DGS
+- [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server

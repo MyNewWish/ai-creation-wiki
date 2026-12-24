@@ -2,7 +2,7 @@
 
 > Sources: 蓝发少年Linky (WeChat), "做个工具，给照片转创意3D live效果！", 2026-12-07
 > Raw: [2026-12-07-photo-to-3d-parallax-live-photo](../../raw/ai-3d-and-motion/2026-12-07-photo-to-3d-parallax-live-photo.md)
-> Updated: 2026-12-23
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -63,3 +63,4 @@ The author's comparison:
 - [LangCore Live2D Studio](langcore-live2d-studio.md)
 - [blender-anything](blender-anything.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server
