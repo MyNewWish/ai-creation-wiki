@@ -2,7 +2,7 @@
 
 > Sources: guigulaoshi, CatBox GitHub README, SECURITY.md, INSTALL.md and repository metadata, collected 2026-12-22
 > Raw: [catbox-readme](../../raw/ai-coding-agents/catbox-readme.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-24
 
 ## Overview
 
@@ -60,3 +60,4 @@ There are three ready-made templates, each a separate repo:
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
 - [麦田 Maitian](../content-tools/maitian.md)
 - [Testing AI agents: 15 eval techniques](agent-eval-techniques.md)
+- [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing

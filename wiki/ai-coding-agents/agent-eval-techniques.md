@@ -91,3 +91,4 @@ These are the wiki's suggestions, not the graphic's:
 - [earshot](../speech-and-voice/earshot.md)
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
 - [3d-builder](../ai-3d-and-motion/3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)
+- [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing

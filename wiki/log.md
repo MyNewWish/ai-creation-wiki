@@ -936,3 +936,10 @@
 - Raw: raw/game-design-cases/2026-12-24-yihuan-planet-fortress-turtle-update.md (transcribed from four image cards)
 - Created: 《异环星球》
 - Cascade: Retention design for AI-made casual games, Casual-game mechanic mashups (See Also)
+
+## [2026-12-24] ingest | Agent reverse-engineering toolchain (REA, reverse-skill, PentAGI)
+- Disposition: New
+- Raw: raw/ai-coding-agents/rea-reverse-skill-pentagi-readme-excerpts.md (excerpts; community/sponsor sections dropped); raw/ai-coding-agents/2026-10-26-three-reverse-engineering-skills-rea-reverse-skill-pentagi.md
+- Created: Agent reverse-engineering toolchain
+- Cascade: Testing AI agents, Agent-skill supply-chain attacks, CatBox (See Also)
+- Note: framed for learning, interoperability and authorised testing, per the projects' own disclaimers
