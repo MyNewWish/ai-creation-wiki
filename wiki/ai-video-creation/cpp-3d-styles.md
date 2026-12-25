@@ -2,7 +2,7 @@
 
 > Sources: AI程序员张总 (WeChat), "630 种 3D 动画风格开源了，程序员也能用 C++ 拍电影！", 2026-12-13
 > Raw: [2026-12-13-cpp-3d-styles-630-3d-animation-styles](../../raw/ai-video-creation/2026-12-13-cpp-3d-styles-630-3d-animation-styles.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -29,3 +29,4 @@ In code, software habits carry over: characters, motions, camera moves and light
 - [Free repos for a code-built film studio](free-repos-film-studio-list.md): code-first video toolkit list (Remotion, HyperFrames, Three.js…)
 - [teardown (elvarofficial)](../ai-3d-and-motion/teardown.md): code-built 3D simulations recorded to MP4
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [NVIDIA nano-code2video](nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons

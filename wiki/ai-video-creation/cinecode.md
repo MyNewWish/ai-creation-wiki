@@ -81,3 +81,4 @@ A second choice, the purpose, decides the kind of film:
 - [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model
 - [earshot](../speech-and-voice/earshot.md): film and motion SFX rendered in code, plus soundtrack listening
 - [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
+- [NVIDIA nano-code2video](nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons

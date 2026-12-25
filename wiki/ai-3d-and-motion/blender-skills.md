@@ -2,7 +2,7 @@
 
 > Sources: arjun988, blender-skills GitHub README and repository metadata, collected 2026-12-10; 晚风逐云开 (WeChat), "Blender AI 建模免费开源方案：94 个技能，给独立开发者一支随叫随到的美术团队", 2026-11-18
 > Raw: [blender-skills-readme](../../raw/ai-3d-and-motion/blender-skills-readme.md); [2026-11-18-blender-skills-94-skills-tech-art-team](../../raw/ai-3d-and-motion/2026-11-18-blender-skills-94-skills-tech-art-team.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -65,3 +65,4 @@ A WeChat article aimed at indie developers argues that once AI writes the code, 
 - [Codex + Blender MCP ghost ship](codex-blender-mcp-ghost-ship.md): a designer's four corrections from poster to 7-second animation
 - [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list
 - [3d-builder](3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)
+- [NVIDIA nano-code2video](../ai-video-creation/nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons

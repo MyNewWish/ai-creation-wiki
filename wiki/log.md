@@ -1000,3 +1000,9 @@
 - Raw: raw/content-tools/2026-12-25-monid-free-tiktok-api.md (excerpt of a commercial product page; tracking parameters removed)
 - Created: Monid Free TikTok API
 - Cascade: CreatorHub, Maitian, AiToEarn, Popost (See Also)
+
+## [2026-12-25] ingest | NVIDIA nanolize / nano-code2video
+- Disposition: New
+- Raw: raw/ai-video-creation/nanolize-code2video-readme.md (Apache snapshot; code2video-nano excerpt, no licence); raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md
+- Created: NVIDIA nanolize and nano-code2video
+- Cascade: AI video creation tools compared (row, now 26), CineCode, Cinetic, C++ 3D styles, Blender Skills (See Also)

@@ -59,3 +59,4 @@ The skill is MIT. The Studio sound catalogue only *links* to recordings, which k
 - [OpenMontage](openmontage.md)
 - [Seven video AI skills](seven-video-ai-skills.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [NVIDIA nano-code2video](nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons
