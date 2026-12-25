@@ -966,3 +966,8 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/popost-readme-2026-12-24.md (excerpt; licence has extra restrictive terms)
 - Updated: Popost (stars 10772, background auto-update, agent list, optional account)
+
+## [2026-12-25] ingest | awesome-gpt-6.3-astra-games update (405 entries)
+- Disposition: Update
+- Raw: raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme-2026-12-23.md (excerpt + games.yaml counts; third-party prompts not reproduced)
+- Updated: awesome-gpt-6.3-astra-games (405 entries, 21 collections, GPT-Ada and Claude Opus 5.6 sections, CC BY 4.0 list licence)
