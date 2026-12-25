@@ -961,3 +961,8 @@
 - Raw: raw/ai-video-creation/cinetic-readme.md (MIT snapshot of README + CHANGELOG 3.0.0/2.0.0, sponsor badge dropped)
 - Created: Cinetic
 - Cascade: AI video creation tools compared (row, now 25), MotionHarness, CineCode, OpenMontage, Seven video AI skills (See Also)
+
+## [2026-12-25] ingest | Popost README update
+- Disposition: Update
+- Raw: raw/ai-video-creation/popost-readme-2026-12-24.md (excerpt; licence has extra restrictive terms)
+- Updated: Popost (stars 10772, background auto-update, agent list, optional account)

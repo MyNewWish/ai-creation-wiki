@@ -1,8 +1,8 @@
 # Popost: remake viral social videos and carousels as editable code
 
-> Sources: PopostAI/popost README, LICENSE and skill, collected 2026-12-21; 开源星探 (WeChat), 5.7K Star！在 GitHub 上一上线就冲到了 Trending，让 AI Agent 复刻一切社媒爆款！, 2026-12-20
-> Raw: [popost-readme](../../raw/ai-video-creation/popost-readme.md); [2026-12-20-popost-remake-viral-social-posts](../../raw/ai-video-creation/2026-12-20-popost-remake-viral-social-posts.md)
-> Updated: 2026-12-22
+> Sources: PopostAI/popost README, LICENSE and skill, collected 2026-12-21; README update collected later; 开源星探 (WeChat), 5.7K Star！在 GitHub 上一上线就冲到了 Trending，让 AI Agent 复刻一切社媒爆款！, 2026-12-20
+> Raw: [popost-readme](../../raw/ai-video-creation/popost-readme.md); [2026-12-20-popost-remake-viral-social-posts](../../raw/ai-video-creation/2026-12-20-popost-remake-viral-social-posts.md); [popost-readme-2026-12-24](../../raw/ai-video-creation/popost-readme-2026-12-24.md)
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -13,7 +13,7 @@ Popost is a skill plus CLI from CLIPCAT AI LTD. You give your coding agent (Code
 
 You then swap the subject, product, copy or language and keep the structure. Popost bills itself as an open-source alternative to Higgsfield, Canva and CapCut. There is also a no-setup web app at popost.ai.
 
-Stars: 1500+ on launch day and 5.7K at writing (per article). The WeChat article is promotional.
+Stars: 1500+ on launch day and 5.7K at writing (per article); **10772 stars and 650 forks** on GitHub at the latest check, last push 2026-12-24. The WeChat article is promotional.
 
 ## How it works
 
@@ -29,6 +29,13 @@ Stars: 1500+ on launch day and 5.7K at writing (per article). The WeChat article
   - with no reference, you can start from 200+ templates.
 - **Costs.** Popost itself is free. Image, video and TTS generation go through Popost-hosted models, your own API keys, or models your host agent already has. The motion-design and explainer examples need no video model at all. Presenter remakes do need one.
 - **Requirements.** Node `^20.19` or `>=22.12`. Video production also needs FFmpeg and Chrome or Chromium. Install with `npm install -g popost && popost install`, which finds the agents on your machine.
+
+## Changes in the 2026-12-24 README
+
+- **Background auto-update.** A standard npm install now keeps itself up to date in the background: new patch and minor releases, checked against the registry before install, refreshing only the Skill copies that already exist. `popost update` runs it on request and `POPOST_NO_AUTO_UPDATE=1` turns it off. Turn it off if you pin tool versions, since a background update can change what your agent runs.
+- **More agents detected.** The installer finds Codex, Claude Code, WorkBuddy, DSH, Gemini CLI, Cursor, OpenCode, Qwen Code, Kimi Code, Copilot CLI, Kiro, Trae, Qoder, Antigravity, Hermes and more ("20+ AI agents"). When it recognises none, it installs into the shared `~/.agents/skills` folder; `popost install --dir <skills directory>` handles agents that keep skills elsewhere.
+- **Accounts are optional.** Local editing and export can work without a Popost account; an account is needed for hosted parsing, models, saved inspiration and cloud sync.
+- **Licence:** unchanged. Apache 2.0 plus CLIPCAT AI LTD's additional terms, as in the table below.
 
 ## Example briefs (from the sources)
 
