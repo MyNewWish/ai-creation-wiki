@@ -91,4 +91,5 @@ These add two patterns:
 - [cinecode](cinecode.md)
 - [shuohao-skills](shuohao-skills.md)
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
+- [CupCat](../content-tools/cupcat.md): agent edits a real OpenTimelineIO timeline, plus teleprompter and six-platform streaming
 - [talkinghead](talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU
