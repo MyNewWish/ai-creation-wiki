@@ -2,7 +2,7 @@
 
 > Sources: OpenMontageInc (formerly calesthio), OpenMontage GitHub README and repository metadata, collected 2026-12-10
 > Raw: [openmontage-readme](../../raw/ai-video-creation/openmontage-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -70,3 +70,4 @@ Animated Explainer, Animation, Avatar Spokesperson, Cinematic, Clip Factory, Doc
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [MiniMax H3](minimax-h3.md)
 - [OpenGame](../ai-game-creation/opengame.md), which also builds on HyperFrames for trailers
+- [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code

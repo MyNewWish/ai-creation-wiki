@@ -955,3 +955,9 @@
 - Raw: raw/ai-video-creation/talkinghead-readme.md (Apache-2.0 snapshot); raw/ai-video-creation/2026-12-25-talkinghead-169mb-ditto-student.md
 - Created: talkinghead
 - Cascade: Five open-source digital humans, AI video creation tools compared, Mesh Avatar Studio, ZONOS3-Small (See Also)
+
+## [2026-12-25] ingest | Cinetic (Leonxlnx)
+- Disposition: New
+- Raw: raw/ai-video-creation/cinetic-readme.md (MIT snapshot of README + CHANGELOG 3.0.0/2.0.0, sponsor badge dropped)
+- Created: Cinetic
+- Cascade: AI video creation tools compared (row, now 25), MotionHarness, CineCode, OpenMontage, Seven video AI skills (See Also)

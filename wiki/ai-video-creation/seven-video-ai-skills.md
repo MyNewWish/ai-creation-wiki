@@ -2,7 +2,7 @@
 
 > Sources: 唐小仙的Ai笔记 (WeChat), "7 个专门做视频的AI-Skill，覆盖艺术动画，原理科普，手绘视频，商业品牌内容。", 2026-11-18; GitHub repository metadata, collected 2026-12-22
 > Raw: [2026-11-18-seven-video-ai-skills](../../raw/ai-video-creation/2026-11-18-seven-video-ai-skills.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -48,3 +48,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [VoiceStudio](../speech-and-voice/voicestudio.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [cctv-voice-mastering](../speech-and-voice/cctv-voice-mastering.md): documentary-style mastering for explainer voiceovers
+- [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code

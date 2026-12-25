@@ -2,7 +2,7 @@
 
 > Sources: 土著哥聊AI (WeChat), "MotionHarness：专为 Agent 打造的视频动效精修工作台", 2026-11-18
 > Raw: [2026-11-18-motionharness-agent-motion-graphics-workbench](../../raw/ai-video-creation/2026-11-18-motionharness-agent-motion-graphics-workbench.md)
-> Updated: 2026-12-17
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -66,3 +66,4 @@ The author's habits for less rework:
 - [OpenMontage](openmontage.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
+- [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
