@@ -156,6 +156,7 @@ Tools for collecting, monitoring and publishing social-media content.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Monid Free TikTok API](content-tools/monid-free-tiktok-api.md) | Unofficial third-party API: six public-TikTok endpoints (search, profile, videos, video, comments, transcript) at $0.00, 50/hour and 200/day free; not TikTok's official API; ToS, remote SKILL.md and privacy cautions | 2026-12-25 |
 | [The one-person creative business](content-tools/one-person-creative-business.md) | Nine-card summary of Dan Koe's 2027 thesis: sell attention; creator, pay creators or work for them; 1–3 clients; brand/content strategist + writer roles; Permissionless Apprentice; 90 days, one metric (figures unverified) | 2026-12-24 |
 | [CupCat (哈基杯)](content-tools/cupcat.md) | MIT local video studio on CatBox: Claude Code/Codex/Antigravity edit an OpenTimelineIO timeline by chat, teleprompter, OBS multistream to six platforms with one comment feed, cross-platform stats; you click Publish; macOS (Windows editor only); very new (71★) | 2026-12-24 |
 | [麦田 Maitian (mdldm-maitian)](content-tools/maitian.md) | MIT local hub + publish skill + Chrome extension: one video filled on Bilibili, Douyin, Xiaohongshu, Channels, YouTube, X, Instagram; Chinese platforms stop for your click; daily metrics, 1/3/7-day reviews, UTM conversion, Feishu cards; zero npm deps; README's platform pitfalls | 2026-12-22 |

@@ -2,7 +2,7 @@
 
 > Sources: 3441293738, 3441293738/creatorhub GitHub README (Chinese) and repository metadata, collected 2026-12-10
 > Raw: [creatorhub-readme](../../raw/content-tools/creatorhub-readme.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -49,3 +49,4 @@ Douyin, Xiaohongshu (RED), international Xiaohongshu (rednote), Kuaishou, WeChat
 - [麦田 Maitian](maitian.md): local publishing and data hub for one creator across seven platforms
 - [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
 - [CupCat](cupcat.md): local studio for chat editing, six-platform streaming and stats; every final publish click is yours
+- [Monid Free TikTok API](monid-free-tiktok-api.md): unofficial third-party API for public TikTok search, stats, comments and transcripts
