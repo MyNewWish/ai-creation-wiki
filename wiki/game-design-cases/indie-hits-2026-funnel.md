@@ -80,3 +80,4 @@ For AI-assisted solo developers, this matches the wiki's survivorship warning: A
 - [Where a solo AI-made game earns money](four-platforms-for-solo-ai-games.md)
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
 - [Game overseas publishing checklists](game-overseas-publishing-checklists.md)
+- [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies

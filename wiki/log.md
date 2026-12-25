@@ -988,3 +988,9 @@
 - Raw: raw/game-design-cases/2026-12-21-indie-hits-2026-meccha-chameleon-funnel.md
 - Created: 2026's indie hits and the funnel behind them
 - Cascade: AI game survivorship and distribution, AI-made Steam games that sell, Where a solo AI-made game earns money, Retention design (See Also)
+
+## [2026-12-25] ingest | Megabonk (Dani's secret alt account)
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-24-megabonk-dani-secret-alt-account.md
+- Created: Megabonk
+- Cascade: 2026's indie hits, AI game survivorship and distribution, AI-made Steam games that sell (See Also)
