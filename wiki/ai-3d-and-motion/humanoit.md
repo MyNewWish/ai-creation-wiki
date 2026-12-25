@@ -168,3 +168,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): the real-time dialogue layer a Humanoit GLB can plug into
 - [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server
 - [YI Pose Reference](yi-pose-reference-library.md): 4385 faceless pose images plus copyable pose descriptions for AI image generation
+- [RGB MoCap](rgb-mocap.md): local video → 3D motion with contact correction; retarget to Mixamo, VRM, PMX; Live Link

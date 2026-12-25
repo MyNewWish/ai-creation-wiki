@@ -1034,3 +1034,15 @@
 - Raw: raw/ai-coding-agents/agent-reach-readme.md (MIT snapshot of English README; sponsor/community sections removed); raw/ai-coding-agents/2026-12-25-agent-reach-agent-reading-layer.md
 - Created: Agent Reach
 - Cascade: Agent-skill supply-chain attacks, Agent reverse-engineering toolchain, Monid Free TikTok API, CreatorHub (See Also)
+
+## [2026-12-25] ingest | RGB MoCap (toyxyz)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/rgb-mocap-readme.md (MIT snapshot); raw/ai-3d-and-motion/2026-12-02-rgb-mocap-video-to-3d-character-motion.md
+- Created: RGB MoCap
+- Cascade: AI 3D and motion tools compared (row, now 30), Motion2MixamoRig, GNM, Humanoit (See Also)
+
+## [2026-12-25] ingest | Grinmoon (54-agent fighting game)
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-25-grinmoon-54-agents-fighting-game.md
+- Created: Grinmoon
+- Cascade: 清智创游 and 陶泥工坊, awesome-gpt-6.3-astra-games (See Also)

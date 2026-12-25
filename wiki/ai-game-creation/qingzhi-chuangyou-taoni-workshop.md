@@ -63,3 +63,4 @@ The founder built an AI-native game in late 2025 and ran the real numbers. His d
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [2026's indie hits and the funnel behind them](../game-design-cases/indie-hits-2026-funnel.md)
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
+- [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves

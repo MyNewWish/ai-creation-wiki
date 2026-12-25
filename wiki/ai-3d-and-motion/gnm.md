@@ -83,3 +83,4 @@ Caveats:
 - [Humanoit](humanoit.md): browser editor for whole characters (body, face, strand hair, pattern clothing), MCP-drivable
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md): app-level digital-human projects
 - [LangCore Live2D Studio](langcore-live2d-studio.md): 2.5D route: 47 AI-split layers, local ARKit-52 face tracking
+- [RGB MoCap](rgb-mocap.md): local video → 3D motion with contact correction; retarget to Mixamo, VRM, PMX; Live Link

@@ -2,7 +2,7 @@
 
 > Sources: MaxLiu22, Motion2MixamoRig GitHub README and repository metadata, collected 2026-12-10
 > Raw: [motion2mixamorig-readme](../../raw/ai-3d-and-motion/motion2mixamorig-readme.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -27,3 +27,4 @@ Motion2MixamoRig (MaxLiu22/Motion2MixamoRig, Apache-2.0, Python) transfers the m
 - [Sac's Little Prince AI 3D game workflow](../ai-game-creation/sac-little-prince-ai-3d-game-workflow.md), a Blender/Auto-Rig Pro/Mixamo → Unity pipeline
 - [GNM (Google)](gnm.md): monocular face capture to a 3D head and OpenXR blendshapes
 - [Humanoit](humanoit.md): browser character editor exporting rigged and animation GLBs
+- [RGB MoCap](rgb-mocap.md): local video → 3D motion with contact correction; retarget to Mixamo, VRM, PMX; Live Link

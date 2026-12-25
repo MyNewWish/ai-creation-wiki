@@ -76,3 +76,4 @@ By the 2026-12-23 commit the list had grown to **405 entries in 21 collections**
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [AAAWorld](aaaworld.md): human-rated benchmark of one-prompt Three.js games across several frontier models
+- [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves
