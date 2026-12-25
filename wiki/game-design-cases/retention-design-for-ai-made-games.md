@@ -98,3 +98,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
 - [《异环星球》](yihuan-planet.md): factory + bug-defence mini-program game; a two-mode turret unit, slot-free emergency resupply, staged base collapse
 - [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games
+- [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN

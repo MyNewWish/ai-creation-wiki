@@ -1017,3 +1017,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/gnm-readme-2026-12-21.md (Apache snapshot); raw/ai-3d-and-motion/2026-12-25-gnm-dance-video-to-3d-character.md
 - Updated: GNM (GNM Body preview specs, retargeting demos, community bridges, rights caution; Limits corrected)
+
+## [2026-12-25] ingest | 清智创游 and 陶泥工坊 (founder profile)
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-qingzhi-chuangyou-oneshot-is-poison.md
+- Created: 清智创游 and 陶泥工坊
+- Cascade: Eight-stage AI game workflow, AI game survivorship, Retention design, 2026's indie hits (See Also)

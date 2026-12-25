@@ -81,3 +81,4 @@ For AI-assisted solo developers, this matches the wiki's survivorship warning: A
 - [Retention design for AI-made casual games](retention-design-for-ai-made-games.md)
 - [Game overseas publishing checklists](game-overseas-publishing-checklists.md)
 - [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies
+- [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN

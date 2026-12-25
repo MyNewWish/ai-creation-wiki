@@ -2,7 +2,7 @@
 
 > Sources: 宠物归宿朵朵, “用 AI 做游戏，千万不要上来就生成完整游戏”, 2026-12-19; 露西AI笔记, “别让AI随便生成1000关”, 2026-12-19
 > Raw: [2026-12-19-dont-generate-the-whole-game-eight-stages](../../raw/ai-game-creation/2026-12-19-dont-generate-the-whole-game-eight-stages.md); [2026-12-19-dont-let-ai-randomly-generate-1000-levels](../../raw/ai-game-creation/2026-12-19-dont-let-ai-randomly-generate-1000-levels.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -101,3 +101,4 @@ Its closing line: 「不是生成更多，而是稳定生产好关卡」 (not mo
 - [AAAWorld](aaaworld.md): benchmark evidence that player feedback beats checklist self-scoring when revising AI-made games
 - [TJ Codely in Unity: 《豆豆 Dusty》](tj-codely-dusty-unity.md): Unity 中国 agent; design doc to itch.io demo; four-part change briefs
 - [Why some AI-made Steam games sell](../game-design-cases/ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules
+- [清智创游 and 陶泥工坊](qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN

@@ -67,3 +67,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [The one-person creative business](../content-tools/one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
 - [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games
 - [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies
+- [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
