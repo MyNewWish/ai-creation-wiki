@@ -63,3 +63,4 @@ The blog treats the model names as the creator's labels, not verified IDs. It ad
 - [Blender Skills](../ai-3d-and-motion/blender-skills.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), role-split coding agents for Unity 6 mobile games
+- [YI Pose Reference](../ai-3d-and-motion/yi-pose-reference-library.md): 4385 faceless pose images plus copyable pose descriptions for AI image generation

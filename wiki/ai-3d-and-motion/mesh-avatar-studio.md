@@ -67,3 +67,4 @@ For full **3D** characters, see [Humanoit](humanoit.md). For the dialogue side o
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [talkinghead](../ai-video-creation/talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU
+- [YI Pose Reference](yi-pose-reference-library.md): 4385 faceless pose images plus copyable pose descriptions for AI image generation

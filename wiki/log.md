@@ -1006,3 +1006,9 @@
 - Raw: raw/ai-video-creation/nanolize-code2video-readme.md (Apache snapshot; code2video-nano excerpt, no licence); raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md
 - Created: NVIDIA nanolize and nano-code2video
 - Cascade: AI video creation tools compared (row, now 26), CineCode, Cinetic, C++ 3D styles, Blender Skills (See Also)
+
+## [2026-12-25] ingest | YI Pose Reference library
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-24-yi-pose-reference-library-4385.md
+- Created: YI Pose Reference
+- Cascade: Humanoit, Mesh Avatar Studio, Little Prince AI 3D workflow (See Also)
