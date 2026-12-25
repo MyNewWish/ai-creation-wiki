@@ -73,3 +73,4 @@ Early real-time build, 12 HDTF clips, one RTX 4090:
 - [Mesh Avatar Studio](../ai-3d-and-motion/mesh-avatar-studio.md)
 - [ZONOS3-Small](../speech-and-voice/zonos3-small.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Four open TTS models tested on one RTX 3090](../speech-and-voice/four-open-tts-models-tested.md): IndexTTS-2.5, CosyVoice 3, Qwen3-TTS 0.6B, Fish S2 Pro; emotion, timbre drift, speed, VRAM, licences

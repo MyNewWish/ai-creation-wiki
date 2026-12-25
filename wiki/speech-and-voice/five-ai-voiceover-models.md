@@ -2,7 +2,7 @@
 
 > Sources: ITBOX (WeChat), "AI 配音 5 个模型", 2026-11-13
 > Raw: [2026-11-13-five-ai-voiceover-models](../../raw/speech-and-voice/2026-11-13-five-ai-voiceover-models.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -52,3 +52,4 @@ If you can't answer one of them, don't upload.
 - [VoiceStudio](voicestudio.md)
 - [Haru-4B](haru-4b.md): open full-duplex spoken dialogue
 - [cctv-voice-mastering](cctv-voice-mastering.md): local DSP chain (breath gaps, broadcast EQ, 120 ms look-ahead ducking, -14 LUFS) to master any TTS voiceover
+- [Four open TTS models tested on one RTX 3090](four-open-tts-models-tested.md): IndexTTS-2.5, CosyVoice 3, Qwen3-TTS 0.6B, Fish S2 Pro; emotion, timbre drift, speed, VRAM, licences

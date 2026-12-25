@@ -976,3 +976,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-25-humanoit-one-tab-face-hair-cloth-animation.md
 - Updated: Humanoit (editor details: v1.2.0, posing locks and pose transfer, anime pipeline, ~40 MCP tools and permission modes, Companion's narrow local service, Docker scope)
+
+## [2026-12-25] ingest | Four open TTS models tested on one RTX 3090
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-12-23-four-open-tts-models-hands-on-3090.md
+- Created: Four open TTS models tested on one RTX 3090
+- Cascade: Five AI voiceover models, Voicebox, VoiceStudio, ZONOS3-Small, talkinghead (See Also)

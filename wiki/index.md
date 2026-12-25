@@ -224,6 +224,7 @@ Local speech and audio AI: recognition, synthesis, voice cloning, speaker ID, di
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Four open TTS models tested on one RTX 3090](speech-and-voice/four-open-tts-models-tested.md) | Hands-on: IndexTTS-2.5 (emotion sliders, timbre drift 0.859→0.725), CosyVoice 3 (fastest, streams, ~0.89 s to first sound), Qwen3-TTS 0.6B (<4 GiB), Fish S2 Pro (best sigh, non-commercial licence); patching narration, fitting gaps, licences | 2026-12-25 |
 | [ZONOS3-Small (Zyphra)](speech-and-voice/zonos3-small.md) | Apache-2.0 61B MoE, 3.9B active: voice cloning/design with inline delivery tags, descriptive ASR, 195-language translation, audio Q&A; #1 open-weight on Open ASR Leaderboard; 1× H100 at q8; Base checkpoint | 2026-12-24 |
 | [earshot](speech-and-voice/earshot.md) | MIT sound effects for coding agents: plain-word requests → new takes rendered in code on CPU from 922 designs (309 learned from public-domain recordings), `build` recipes for missing sounds, optional CLAP/AST listening; CLI, MCP (20 tools), Claude Code plugin; outputs free for commercial use | 2026-12-22 |
 | [Picking an AI voiceover model](speech-and-voice/five-ai-voiceover-models.md) | Five picks by need: MiniMax Speech (Chinese), Qwen3-TTS and Fish Speech (open, self-hosted), ElevenLabs (most human), VibeVoice (long multi-speaker); four consent rules and three pre-upload questions | 2026-12-22 |

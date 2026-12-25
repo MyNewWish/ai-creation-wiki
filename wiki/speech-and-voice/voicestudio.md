@@ -2,7 +2,7 @@
 
 > Sources: Palash Debnath and contributors, VoiceStudio GitHub README, LICENSE-NOTICE, CHANGELOG and feature catalog, collected 2026-12-17
 > Raw: [voicestudio-readme](../../raw/speech-and-voice/voicestudio-readme.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -70,3 +70,4 @@ It runs fully on CPU, just slower. For agents, you can have a coding agent insta
 - [Picking an AI voiceover model](five-ai-voiceover-models.md): MiniMax, Qwen3-TTS, ElevenLabs, Fish Speech, VibeVoice, and a consent checklist
 - [Seven agent skills for explainer and motion video](../ai-video-creation/seven-video-ai-skills.md): sweety-handdraw-video voices with VoiceStudio
 - [cctv-voice-mastering](cctv-voice-mastering.md): local DSP chain (breath gaps, broadcast EQ, 120 ms look-ahead ducking, -14 LUFS) to master any TTS voiceover
+- [Four open TTS models tested on one RTX 3090](four-open-tts-models-tested.md): IndexTTS-2.5, CosyVoice 3, Qwen3-TTS 0.6B, Fish S2 Pro; emotion, timbre drift, speed, VRAM, licences

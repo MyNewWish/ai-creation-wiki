@@ -81,3 +81,4 @@ It is controlled in natural language, and the weights, the training data index a
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md)
 - [Humanoit](../ai-3d-and-motion/humanoit.md): a 3D character a voice like this could drive
 - [talkinghead](../ai-video-creation/talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU
+- [Four open TTS models tested on one RTX 3090](four-open-tts-models-tested.md): IndexTTS-2.5, CosyVoice 3, Qwen3-TTS 0.6B, Fish S2 Pro; emotion, timbre drift, speed, VRAM, licences
