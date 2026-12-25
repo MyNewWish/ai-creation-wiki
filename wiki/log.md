@@ -1012,3 +1012,8 @@
 - Raw: raw/ai-3d-and-motion/2026-12-24-yi-pose-reference-library-4385.md
 - Created: YI Pose Reference
 - Cascade: Humanoit, Mesh Avatar Studio, Little Prince AI 3D workflow (See Also)
+
+## [2026-12-25] ingest | GNM update (Body preview, community retargeting demos)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/gnm-readme-2026-12-21.md (Apache snapshot); raw/ai-3d-and-motion/2026-12-25-gnm-dance-video-to-3d-character.md
+- Updated: GNM (GNM Body preview specs, retargeting demos, community bridges, rights caution; Limits corrected)

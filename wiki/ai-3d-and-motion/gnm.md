@@ -1,8 +1,8 @@
 # GNM (Google): an Apache-2.0 3D head model with monocular fitting
 
-> Sources: Google, GNM GitHub README and package docs, collected 2026-12-21; GH开源捕手 (WeChat), Google开源3D数字人GNM登顶榜一！能复刻到牙齿和舌头, 2026-12-20
-> Raw: [gnm-readme](../../raw/ai-3d-and-motion/gnm-readme.md); [2026-12-20-google-gnm-3d-head-model-teeth-and-tongue](../../raw/ai-3d-and-motion/2026-12-20-google-gnm-3d-head-model-teeth-and-tongue.md)
-> Updated: 2026-12-22
+> Sources: Google, GNM GitHub README and package docs, collected 2026-12-21; GH开源捕手 (WeChat), Google开源3D数字人GNM登顶榜一！能复刻到牙齿和舌头, 2026-12-20; README and GNM Body guide update collected later; AiBot机器人对话 (WeChat), "谷歌小绿人开源 3 天被玩明白了", 2026-12-25
+> Raw: [gnm-readme](../../raw/ai-3d-and-motion/gnm-readme.md); [2026-12-20-google-gnm-3d-head-model-teeth-and-tongue](../../raw/ai-3d-and-motion/2026-12-20-google-gnm-3d-head-model-teeth-and-tongue.md); [gnm-readme-2026-12-21](../../raw/ai-3d-and-motion/gnm-readme-2026-12-21.md); [2026-12-25-gnm-dance-video-to-3d-character](../../raw/ai-3d-and-motion/2026-12-25-gnm-dance-video-to-3d-character.md)
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -33,6 +33,31 @@ The pitch for AI video and XR teams: a normal camera replaces an optical motion-
 
 Google says the models were trained only on consented or synthetic data. It also says the fitted parameters are not uniquely identifying: they are for reconstruction and animation, not for recognising people.
 
+## GNM Body preview (2026-12-21)
+
+Google released a **preview of GNM Body** on 2026-12-21: one unified, differentiable model of the full body, head/face and hands. It runs on NumPy, JAX, PyTorch and TensorFlow under Apache 2.0, with Python 3.12+.
+- **One mesh:** a single 37,105-vertex topology covering skin, hands, eyeballs, teeth/gums and tongue.
+- **Identity (352 dims):** 61 bone-aligned skeletal scale modes are kept separate from 291 surface and part modes, so proportions and soft tissue can be edited independently. Limbs scale together through a correlated skeletal mapping.
+- **Expressions (383 dims):** shared with GNM Head.
+- **Pose (195 DoFs):** 64 bone-aligned control joints plus 24 procedural twist helpers, to avoid the "candy-wrapper" collapse at twisted joints without learned correctives.
+- **Preview limits:** this first release is **purely linear**, with no trained pose correctives. Weights download on first use from Hugging Face or Kaggle.
+
+At collection the repo had 9792 stars and 882 forks.
+
+## Community use: video → GNM → your character
+
+Three days after release, Japanese developer studio_yebisu posted demos of GNM working as a **retargeting bridge**:
+- **Face:** a real person's expressions drive the green GNM head in real time, and an anime character copies them, keeping bared teeth and head tilts.
+- **Body:** a second demo shows the green model and an anime character **dancing together** with GNM Body.
+
+The pitch is low-cost motion capture: a phone video or a dance clip replaces mocap suits, markers and multi-camera rigs. It suits VTubers, indie animation and AI game NPCs.
+
+Caveats:
+- These are third-party demos, described by one article.
+- The official Prediction suite fits **heads**. Whole-body transfer from video still needs body tracking from elsewhere, plus the preview-quality Body model.
+- **Community bridges** mentioned by the article: a ComfyUI plugin (ComfyUI-MFM) and a Houdini asset (gnm-houdini). They aren't part of Google's repo, so check them before use.
+- **Rights:** learning motion from someone else's dance video raises the creator's copyright. Clear the rights before commercial use.
+
 ## Installing
 
 - **Base:** Python 3.12+, then `pip install -e ".[all]"`. CI runs on Linux, macOS and Windows.
@@ -42,7 +67,7 @@ Google says the models were trained only on consented or synthetic data. It also
 
 ## Limits
 
-- **Head only.** A full-body model (GNM Body) is still on the roadmap, so this is not a full-body digital human.
+- **Body is only a preview.** GNM Body arrived as a preview on 2026-12-21 (see below). It is purely linear, with no trained pose correctives, so don't expect Head-level precision for full-body work yet. Prediction still fits heads only.
 - **Single cropped face per model call.** For multi-person video you add your own face detection and tracking.
 - **Disputed: temporal smoothing.** The article says there is no temporal smoothing, but the Prediction README lists a cross-frame tracker, a temporal-smoothness term in the Fitter and optional smoothing post-processors. The smoothing lives in the pipeline, not in the per-frame models.
 - **No eye gaze in OpenXR output.** The 8 eye-gaze blendshape channels always output 0.0. The article adds that the mapper supports only the v4.0 383-dimension coefficients.
