@@ -2,7 +2,7 @@
 
 > Sources: 内向的河马 (WeChat), "GitHub 上最火的 5 个开源数字人项目：从 AI 虚拟生命到实时真人数字人", 2026-11-07; GitHub repository metadata, collected 2026-12-22
 > Raw: [2026-11-07-five-open-source-digital-human-projects](../../raw/ai-video-creation/2026-11-07-five-open-source-digital-human-projects.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -51,3 +51,4 @@ The article describes each project but gives no benchmarks. The stars and licenc
 - [Humanoit](../ai-3d-and-motion/humanoit.md): browser editor for building a rigged 3D character to drive
 - [ZONOS3-Small](../speech-and-voice/zonos3-small.md): Apache-2.0 61B-MoE (3.9B active) for expressive TTS, tagged ASR and audio understanding
 - [Mesh Avatar Studio](../ai-3d-and-motion/mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
+- [talkinghead](talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU

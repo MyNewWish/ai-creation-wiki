@@ -2,7 +2,7 @@
 
 > Sources: Zyphra, ZONOS3-Small Hugging Face model card, collected 2026-12-24; oldpan博客 (WeChat), "61B 只激活 3.9B！ZONOS3-Small 开源！", 2026-12-24
 > Raw: [zonos3-small-model-card](../../raw/speech-and-voice/zonos3-small-model-card.md); [2026-12-24-zonos3-small-61b-3-9b-active](../../raw/speech-and-voice/2026-12-24-zonos3-small-61b-3-9b-active.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -80,3 +80,4 @@ It is controlled in natural language, and the weights, the training data index a
 - [cctv-voice-mastering](cctv-voice-mastering.md)
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md)
 - [Humanoit](../ai-3d-and-motion/humanoit.md): a 3D character a voice like this could drive
+- [talkinghead](../ai-video-creation/talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU

@@ -943,3 +943,9 @@
 - Created: Agent reverse-engineering toolchain
 - Cascade: Testing AI agents, Agent-skill supply-chain attacks, CatBox (See Also)
 - Note: framed for learning, interoperability and authorised testing, per the projects' own disclaimers
+
+## [2026-12-25] ingest | talkinghead (Ampixa)
+- Disposition: New
+- Raw: raw/ai-video-creation/talkinghead-readme.md (Apache-2.0 snapshot); raw/ai-video-creation/2026-12-25-talkinghead-169mb-ditto-student.md
+- Created: talkinghead
+- Cascade: Five open-source digital humans, AI video creation tools compared, Mesh Avatar Studio, ZONOS3-Small (See Also)

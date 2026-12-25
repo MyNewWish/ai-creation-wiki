@@ -2,7 +2,7 @@
 
 > Sources: shinshin86, mesh-avatar-studio GitHub README and repository metadata, collected 2026-12-24; 开源先驱 (WeChat), "免费开源，一张图长出虚拟形象会眨眼、能直播", 2026-10-23
 > Raw: [mesh-avatar-studio-readme](../../raw/ai-3d-and-motion/mesh-avatar-studio-readme.md); [2026-10-23-mesh-avatar-studio-one-image-vtuber](../../raw/ai-3d-and-motion/2026-10-23-mesh-avatar-studio-one-image-vtuber.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -66,3 +66,4 @@ For full **3D** characters, see [Humanoit](humanoit.md). For the dialogue side o
 - [LangCore Live2D Studio](langcore-live2d-studio.md)
 - [Five open-source digital humans](../ai-video-creation/open-source-digital-humans.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [talkinghead](../ai-video-creation/talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU
