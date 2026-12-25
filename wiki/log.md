@@ -971,3 +971,8 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme-2026-12-23.md (excerpt + games.yaml counts; third-party prompts not reproduced)
 - Updated: awesome-gpt-6.3-astra-games (405 entries, 21 collections, GPT-Ada and Claude Opus 5.6 sections, CC BY 4.0 list licence)
+
+## [2026-12-25] ingest | Humanoit (fifth source, Any技术)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-25-humanoit-one-tab-face-hair-cloth-animation.md
+- Updated: Humanoit (editor details: v1.2.0, posing locks and pose transfer, anime pipeline, ~40 MCP tools and permission modes, Companion's narrow local service, Docker scope)

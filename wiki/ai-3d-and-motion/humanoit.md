@@ -1,8 +1,8 @@
 # Humanoit: shape, groom and dress 3D characters in the browser
 
-> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study); 产品经理逛世界 (WeChat), "浏览器里做3D角色！Humanoit开源🔥", 2026-12-24
-> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md); [2026-12-24-humanoit-browser-3d-character-7k-stars](../../raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md)
-> Updated: 2026-12-24
+> Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study); 产品经理逛世界 (WeChat), "浏览器里做3D角色！Humanoit开源🔥", 2026-12-24; Any技术 (WeChat), "数字人-开源3D数字人角色编辑器，一个浏览器标签页搞定捏脸梳发裁衣动画", 2026-12-25
+> Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md); [2026-12-24-humanoit-browser-3d-character-7k-stars](../../raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md); [2026-12-25-humanoit-one-tab-face-hair-cloth-animation](../../raw/ai-3d-and-motion/2026-12-25-humanoit-one-tab-face-hair-cloth-animation.md)
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -103,6 +103,24 @@ The bundled skill (`mcp/SKILL.md`) has these rules:
 - never use browser scripting or file edits to get around the editor's permissions.
 
 The repo also ships a set of `skills/` for body, face, hair, clothing, fitting, anime, stylisation and Tripo. Companion sends explicit AI requests to Google or Tripo.
+
+## Editor details worth knowing
+
+From a fifth source, a hands-on walkthrough. It reports about 5,434 stars and 815 forks by 2026-12-21, and the latest commit bumped the editor and Companion to v1.2.0.
+
+- **Fix Height first.** Body parameters are measurement-based. Set Height in Params, then the other proportions, so the figure doesn't drift.
+- **Two face routes.** Artist-style Shape / Sculpt with draggable markers, or Precision → Points with named points such as "Upper cheek · L" and Mirror on. Clay and Wireframe views help check edits.
+- **Local smoothing, not a rebuild.** The smoothing brush defaults to 12 mm at 40% strength, and each stroke is its own Undo step.
+- **Posing tools:**
+  - **Support locks** pin hands, knees and feet to a plane, and the solver bends joints instead of stretching bones.
+  - **Transfer pose** copies the pose controls to another body, but not the face, fingers or clothes.
+  - **Build rig** has a Portable · 4 weights mode for standard Three.js playback.
+- **Anime pipeline.** Switch Realistic / Anime under Viewport settings → Advanced. You get shadow bands, line width and an illustrated face rig, and Local contours to tune the back shoulder line, hands and feet.
+- **About forty MCP tools,** such as `humanoit_list_controls`, `humanoit_set_controls` and `humanoit_capture` for three views. Saves carry `expectedFile` so an agent can't save over the wrong project. The tab grants **Inspect only** or **Allow editor control**, revocable at any time.
+- **Companion's local surface is narrow.** It runs a read-only exact-catalogue package service on 127.0.0.1:5868 with no general file, command or project endpoints. Cloth and hair solvers run only when authorised. Nano Banana and Tripo are paid cloud services, so your inputs leave the machine when you use them.
+- **Cloth simulation stays in the editor.** Exports carry geometry and materials, not the simulator.
+- **Self-hosting:** `deploy/Dockerfile.web` serves only the editor UI and still needs a separate character data source.
+- **Scope:** it's a character editor. Scene building, final rendering and engine integration are out of scope.
 
 ## Run locally
 
