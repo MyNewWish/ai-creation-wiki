@@ -39,7 +39,7 @@ Arms, legs and body orientation matched the references in all four. Scene, cloth
 
 - **Reuse the same pose** across generations for consistent results, such as a character sheet or a comic sequence.
 - **The mannequins are faceless,** so add face, clothing and background through the prompt or other reference images.
-- **Same idea in 3D:** for game or 3D characters, the same "fixed pose reference first" idea appears in [the Little Prince AI 3D workflow](../ai-game-creation/sac-little-prince-ai-3d-game-workflow.md), which starts from a four-view T-pose. To pose a 3D figure yourself, see [Humanoit](humanoit.md).
+- **Same idea in 3D:** for game or 3D characters, the same idea of fixing a pose reference first appears in [the Little Prince AI 3D workflow](../ai-game-creation/sac-little-prince-ai-3d-game-workflow.md), which starts from a four-view T-pose. To pose a 3D figure yourself, see [Humanoit](humanoit.md).
 
 ## See Also
 
