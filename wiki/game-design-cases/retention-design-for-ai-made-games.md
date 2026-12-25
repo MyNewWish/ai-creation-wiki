@@ -2,7 +2,7 @@
 
 > Sources: KKLeoAI (WeChat), "AI做游戏最大的骗局：做出来了，却没人愿意玩", 2026-12-17
 > Raw: [2026-12-17-ai-games-made-but-nobody-plays-retention](../../raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -97,3 +97,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
 - [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
 - [《异环星球》](yihuan-planet.md): factory + bug-defence mini-program game; a two-mode turret unit, slot-free emergency resupply, staged base collapse
+- [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games

@@ -2,7 +2,7 @@
 
 > Sources: 黑猫AI炼金工坊 (WeChat), "AI做游戏哪个好用，这3款爆火有原因", 2026-12-20
 > Raw: [2026-12-20-three-ai-made-steam-games-that-sell](../../raw/game-design-cases/2026-12-20-three-ai-made-steam-games-that-sell.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -45,3 +45,4 @@ These match the wiki's longer workflows: a benchmark level before mass productio
 - [Viral AI-made web games (late 2026)](../ai-game-creation/viral-ai-made-web-games-2026.md)
 - [Four platforms for solo AI games](four-platforms-for-solo-ai-games.md)
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
+- [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games
