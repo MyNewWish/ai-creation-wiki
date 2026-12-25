@@ -2,7 +2,7 @@
 
 > Sources: 硅基葱蘸酱 (WeChat), "别乱装AI Skills！5千假包专偷密码", 2026-12-22
 > Raw: [2026-12-22-skills-sh-leaderboardcoup-poisoned-skills](../../raw/ai-coding-agents/2026-12-22-skills-sh-leaderboardcoup-poisoned-skills.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 **Secondhand.** Everything here comes from one WeChat summary of three security reports (JFrog, AIR Research Lab, Apiiro & GitGuardian). The primary reports were not read; treat the figures as the post's.
 
@@ -92,3 +92,4 @@ The post's three cautions:
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
 - [Testing AI agents: 15 eval techniques](agent-eval-techniques.md): prompt-injection red-teaming and other agent evals
 - [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing
+- [Agent Reach](agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains

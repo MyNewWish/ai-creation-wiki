@@ -1028,3 +1028,9 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-18-opentv-200-templates-1062-stars.md
 - Updated: OpenTV (stars 2547, install-from-Releases advice); AI video creation tools compared (OpenTV stars)
+
+## [2026-12-25] ingest | Agent Reach
+- Disposition: New
+- Raw: raw/ai-coding-agents/agent-reach-readme.md (MIT snapshot of English README; sponsor/community sections removed); raw/ai-coding-agents/2026-12-25-agent-reach-agent-reading-layer.md
+- Created: Agent Reach
+- Cascade: Agent-skill supply-chain attacks, Agent reverse-engineering toolchain, Monid Free TikTok API, CreatorHub (See Also)

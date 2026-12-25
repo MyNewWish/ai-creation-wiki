@@ -2,7 +2,7 @@
 
 > Sources: morluto/rea, zhaoxuya520/reverse-skill and vxcontrol/pentagi GitHub READMEs, collected 2026-12-24; 冰河技术 (WeChat), "GitHub可复制任意软件的三个神级开源SKILL", 2026-10-26
 > Raw: [rea-reverse-skill-pentagi-readme-excerpts](../../raw/ai-coding-agents/rea-reverse-skill-pentagi-readme-excerpts.md); [2026-10-26-three-reverse-engineering-skills-rea-reverse-skill-pentagi](../../raw/ai-coding-agents/2026-10-26-three-reverse-engineering-skills-rea-reverse-skill-pentagi.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-25
 
 ## Overview
 
@@ -56,3 +56,4 @@ The post's practice example is a casual "press to jump" mini-game. The point it 
 - [Testing AI agents: 15 eval techniques](agent-eval-techniques.md)
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
 - [CatBox](catbox.md)
+- [Agent Reach](agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains

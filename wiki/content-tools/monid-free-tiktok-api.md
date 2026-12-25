@@ -53,3 +53,4 @@ You need a Monid key, but **no TikTok API key or developer account**.
 - [AiToEarn](aitoearn.md)
 - [Popost](../ai-video-creation/popost.md)
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md)
+- [Agent Reach](../ai-coding-agents/agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains

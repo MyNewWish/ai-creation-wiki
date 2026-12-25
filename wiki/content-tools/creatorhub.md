@@ -50,3 +50,4 @@ Douyin, Xiaohongshu (RED), international Xiaohongshu (rednote), Kuaishou, WeChat
 - [The one-person creative business](one-person-creative-business.md): Dan Koe's 2027 thesis, the business case behind solo AI content pipelines
 - [CupCat](cupcat.md): local studio for chat editing, six-platform streaming and stats; every final publish click is yours
 - [Monid Free TikTok API](monid-free-tiktok-api.md): unofficial third-party API for public TikTok search, stats, comments and transcripts
+- [Agent Reach](../ai-coding-agents/agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains
