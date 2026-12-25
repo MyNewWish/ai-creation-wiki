@@ -1023,3 +1023,8 @@
 - Raw: raw/ai-game-creation/2026-12-18-qingzhi-chuangyou-oneshot-is-poison.md
 - Created: 清智创游 and 陶泥工坊
 - Cascade: Eight-stage AI game workflow, AI game survivorship, Retention design, 2026's indie hits (See Also)
+
+## [2026-12-25] ingest | OpenTV (fifth source)
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-18-opentv-200-templates-1062-stars.md
+- Updated: OpenTV (stars 2547, install-from-Releases advice); AI video creation tools compared (OpenTV stars)
