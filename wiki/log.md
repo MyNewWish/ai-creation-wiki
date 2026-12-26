@@ -1106,3 +1106,30 @@
 - Raw: raw/game-design-cases/2026-12-26-kitewake-gp-iron-skies-68kb.md
 - Created: Kitewake GP: Iron Skies
 - Cascade: awesome-gpt-6.3-astra-games (See Also)
+
+## [2026-12-26] ingest | Loxi-Edit
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-25-loxi-edit-realtime-character-replacement.md
+- Created: Loxi-Edit
+- Cascade: Open-source digital humans, LiveVAE (See Also)
+
+## [2026-12-26] ingest | Codex + UE5 over MCP
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-26-codex-ue5-mcp-workflow.md
+- Created: Codex + UE5 over MCP
+- Cascade: Cocos Creator MCP stage first, MCP for Blender, GPT-Ada game-dev lessons (See Also)
+
+## [2026-12-26] ingest | SoulPlay-27B
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-26-soulplay-27b.md
+- Created: SoulPlay-27B
+- Cascade: Voicebox (See Also)
+
+## [2026-12-26] ingest | 26 genres for solo AI game devs
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-26-26-game-genres-for-solo-ai-devs.md
+- Created: 26 genres for solo AI game devs
+- Cascade: 清智创游, Indie hits 2026 funnel, AI game survivorship and distribution (See Also)
+
+## [2026-12-26] move | Teaching with the anatomy skill
+- Moved from content-tools to interactive-learning; links and index updated

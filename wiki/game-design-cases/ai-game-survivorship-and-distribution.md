@@ -2,7 +2,7 @@
 
 > Sources: 云端资源仓 (WeChat), "那个用AI做游戏赚了788万的大学生的成功，其实你只看到了一半", 2026-12-14
 > Raw: [2026-12-14-ai-game-millionaire-student-other-half](../../raw/game-design-cases/2026-12-14-ai-game-millionaire-student-other-half.md); [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md) (comparison figures only)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -68,3 +68,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games
 - [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
+- [26 genres for solo AI game devs](ai-game-genre-matrix.md): which genres a solo dev can make and sell

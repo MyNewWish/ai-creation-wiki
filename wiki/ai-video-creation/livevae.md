@@ -48,3 +48,4 @@ So use it for drafts and long or high-resolution runs where speed and memory mat
 - [MiniMax H3](minimax-h3.md)
 - [FreeVideo](freevideo.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Loxi-Edit](loxi-edit.md): streaming character replacement that also fights VAE latency

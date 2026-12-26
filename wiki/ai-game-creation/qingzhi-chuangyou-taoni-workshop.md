@@ -65,3 +65,4 @@ The founder built an AI-native game in late 2025 and ran the real numbers. His d
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves
 - [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists
+- [26 genres for solo AI game devs](../game-design-cases/ai-game-genre-matrix.md): easy-to-make × easy-to-sell matrix; AI Dungeon cost story

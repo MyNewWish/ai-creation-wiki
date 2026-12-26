@@ -2,7 +2,7 @@
 
 > Sources: GameRes游资网 (WeChat), "独立游戏猛出爆款的2026年：两人团队2000万份、四款独游合计4700万份", 2026-12-21
 > Raw: [2026-12-21-indie-hits-2026-meccha-chameleon-funnel](../../raw/game-design-cases/2026-12-21-indie-hits-2026-meccha-chameleon-funnel.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -82,3 +82,4 @@ For AI-assisted solo developers, this matches the wiki's survivorship warning: A
 - [Game overseas publishing checklists](game-overseas-publishing-checklists.md)
 - [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
+- [26 genres for solo AI game devs](ai-game-genre-matrix.md): easy-to-make × easy-to-sell matrix with Balatro, AI Dungeon, Monument Valley 2 numbers

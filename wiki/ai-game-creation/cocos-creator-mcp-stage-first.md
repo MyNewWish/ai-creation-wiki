@@ -2,7 +2,7 @@
 
 > Sources: 小游码匠 (WeChat), "AI开发游戏，真正的做法其实是这样的！", 2026-11-21
 > Raw: [2026-11-21-cocos-creator-mcp-ai-builds-the-stage](../../raw/ai-game-creation/2026-11-21-cocos-creator-mcp-ai-builds-the-stage.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -40,3 +40,4 @@ Through MCP the agent creates nodes, adds Sprites, sets up physics, materials an
 - [Godot AI](godot-ai.md): MCP-driven work in another editor
 - [Codex + Blender MCP ghost ship](../ai-3d-and-motion/codex-blender-mcp-ghost-ship.md)
 - [Four platforms for solo AI games](../game-design-cases/four-platforms-for-solo-ai-games.md)
+- [Codex + UE5 over MCP](codex-ue5-mcp-workflow.md): blind selection test, camera first, acceptance tests in the running game

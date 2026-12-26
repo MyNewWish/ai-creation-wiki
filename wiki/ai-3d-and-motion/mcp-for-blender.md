@@ -71,3 +71,4 @@ uvx mcp-for-blender install-addon
 - [Codex + Blender MCP ghost ship](codex-blender-mcp-ghost-ship.md)
 - [blender-anything](blender-anything.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [Codex + UE5 over MCP](../ai-game-creation/codex-ue5-mcp-workflow.md): the same agent-drives-the-editor loop in Unreal
