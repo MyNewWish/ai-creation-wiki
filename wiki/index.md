@@ -49,6 +49,7 @@ Coding-agent clients and control planes: tools that run, orchestrate and supervi
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Context Mode](ai-coding-agents/context-mode.md) | ELv2 (source-available), 44k stars: MCP server + hooks that route big tool output to a local sandbox and SQLite index; median 99.4% of output bytes kept out of context on its bench, less on everyday edits; compaction snapshot + ctx_resume; retrieval can miss lines | 2026-12-26 |
 | [Agent Reach](ai-coding-agents/agent-reach.md) | MIT, 123k stars: read-only CLI giving coding agents 14 channels (Bilibili, YouTube subtitles, V2EX, GitHub; optional Xiaohongshu, Reddit, LinkedIn…); ordered backend fallbacks; reuses Chrome cookies, so use a secondary account; not the PyPI package | 2026-12-25 |
 | [Agent reverse-engineering toolchain: REA, reverse-skill, PentAGI](ai-coding-agents/agent-reverse-engineering-toolchain.md) | Evidence-returning binary/app analysis (REA), a methodology router with a scope/authorisation gate (reverse-skill), self-hosted authorised pentesting (PentAGI); study → behaviour spec → own rebuild → test; legal limits | 2026-12-24 |
 | [Testing AI agents: 15 eval techniques](ai-coding-agents/agent-eval-techniques.md) | DailyDoseofDS map (linked, redrawn as Mermaid): build the test set (error analysis, golden sets, user simulation, injection red-teaming, capability vs regression), build the grader (code, LLM judge, rubric, calibration, agent judge), score runs (outcome, trajectory, tool-call accuracy, pass@k vs pass^k, online) | 2026-12-22 |

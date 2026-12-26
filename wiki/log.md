@@ -1046,3 +1046,9 @@
 - Raw: raw/game-design-cases/2026-12-25-grinmoon-54-agents-fighting-game.md
 - Created: Grinmoon
 - Cascade: 清智创游 and 陶泥工坊, awesome-gpt-6.3-astra-games (See Also)
+
+## [2026-12-26] ingest | Context Mode
+- Disposition: New
+- Raw: raw/ai-coding-agents/context-mode-readme-excerpt.md (ELv2, excerpt only); raw/ai-coding-agents/2026-12-26-context-mode-saves-98-percent-tokens.md
+- Created: Context Mode
+- Cascade: Agent Reach, Agent-skill supply-chain attacks, Grinmoon (See Also)

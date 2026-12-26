@@ -2,7 +2,7 @@
 
 > Sources: 森罗集科技 (WeChat), "54 个 Claude Opus 5.6 智能体一晚上制作了一款顶级格斗游戏！", 2026-12-25 (retelling the creator's Reddit post)
 > Raw: [2026-12-25-grinmoon-54-agents-fighting-game](../../raw/game-design-cases/2026-12-25-grinmoon-54-agents-fighting-game.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -46,3 +46,4 @@ The lesson matches the wiki's other game pages. AI got the game **built**, but m
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md)
 - [Don't generate the whole game first: an eight-stage AI game workflow](../ai-game-creation/eight-stage-ai-game-workflow.md)
 - [awesome-gpt-6.3-astra-games](../ai-game-creation/awesome-gpt-6.3-astra-games.md)
+- [Context Mode](../ai-coding-agents/context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
