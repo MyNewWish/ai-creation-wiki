@@ -2,7 +2,7 @@
 
 > Sources: NVlabs/nanolize README and nano-code2video SKILL.md, nanolize/code2video-nano README, collected 2026-12-25; 宥歆的AI研究笔记 (WeChat), "英伟达开源了一套专门教AI制作3D视频的Skill", 2026-12-24
 > Raw: [nanolize-code2video-readme](../../raw/ai-video-creation/nanolize-code2video-readme.md); [2026-12-24-nvidia-nano-code2video-skill](../../raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -72,3 +72,4 @@ Don't trade quality for fewer tokens, and don't let the agent call paid services
 - [C++ 3D styles](cpp-3d-styles.md)
 - [Blender Skills](../ai-3d-and-motion/blender-skills.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Bloodshot (Anomaly)](bloodshot.md): code-first film studio in one language; each film is a deterministic ~5 MB binary

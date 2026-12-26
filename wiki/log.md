@@ -1163,3 +1163,9 @@
 - Raw: raw/ai-video-creation/2026-12-26-agnes-video-generator-free-key-720p.md
 - Created: Agnes Video Generator
 - Cascade: AI video creation tools compared (row; now twenty-seven), FreeVideo, Short-Drama Factory (See Also)
+
+## [2026-12-26] ingest | Bloodshot (Anomaly)
+- Disposition: New
+- Raw: raw/ai-video-creation/bloodshot-readme.md; raw/ai-video-creation/2026-12-26-bloodshot-x-post.md
+- Created: Bloodshot (Anomaly)
+- Cascade: AI video creation tools compared (row; now twenty-eight), nano-code2video, Free repos for a code-built film studio (See Also)

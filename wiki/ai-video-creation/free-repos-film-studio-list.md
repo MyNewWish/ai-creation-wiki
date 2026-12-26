@@ -69,3 +69,4 @@ The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop,
 - [MotionHarness](motionharness.md), an agent workbench for editing code-built motion graphics
 - [Astra 3D Studio and a 20-repo open 3D studio stack](../ai-3d-and-motion/astra-3d-studio-and-20-tool-stack.md): the 3D-studio counterpart list
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
+- [Bloodshot (Anomaly)](bloodshot.md): MIT code-first film studio (3D, simulation, editing, sound) built for coding agents
