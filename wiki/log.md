@@ -1064,3 +1064,9 @@
 - Raw: raw/ai-game-creation/gamer-readme.md (Apache snapshot); raw/ai-game-creation/2026-11-19-mihoyo-gamer-star-rail-agent.md
 - Created: Gamer (miHoYo)
 - Cascade: OpenGame, GPT-Ada game-dev lessons, Grinmoon (See Also)
+
+## [2026-12-26] ingest | Live2D Forge
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/live2d-forge-readme.md (MIT snapshot); raw/ai-3d-and-motion/2026-12-25-live2d-forge-single-image-to-live2d.md
+- Created: Live2D Forge
+- Cascade: AI 3D and motion tools compared (row, now 31), LangCore Live2D Studio, Rigby2D, Spine AI Generator, Mesh Avatar Studio (See Also)

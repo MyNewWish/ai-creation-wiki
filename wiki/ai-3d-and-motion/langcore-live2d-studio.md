@@ -2,7 +2,7 @@
 
 > Sources: Misakago, langcore-live2d-studio GitHub README (English) and repository metadata, collected 2026-12-22; 终将Ai行 (WeChat), "不到两天冲上2000 Star！AI把一张角色图拆成47层，做出会动的虚拟人", 2026-12-11
 > Raw: [langcore-live2d-studio-readme-excerpt](../../raw/ai-3d-and-motion/langcore-live2d-studio-readme-excerpt.md); [2026-12-11-langcore-live2d-47-layers-from-one-sheet](../../raw/ai-3d-and-motion/2026-12-11-langcore-live2d-47-layers-from-one-sheet.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -67,3 +67,4 @@ It went viral fast: about 2000 stars two days after its 2026-12-09 creation, and
 - [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server
 - [Spine AI Generator](spine-ai-generator.md): one illustration → split parts, inpainted occlusions, bones and weights → Spine assets
 - [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
+- [Live2D Forge](live2d-forge.md): single anime illustration → 49 layers, 21-bone rig, relightable K2D2 avatar on pure WebGPU (MIT)

@@ -2,7 +2,7 @@
 
 > Sources: funsanity, Spine-AI-Generator GitHub README (English) and repository metadata, collected 2026-12-24
 > Raw: [spine-ai-generator-readme](../../raw/ai-3d-and-motion/spine-ai-generator-readme.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -83,3 +83,4 @@ Shared rules: pad bounding boxes 3–5 px, because over-framing by 5 px beats un
 - [Photo → 3D parallax Live Photo](photo-to-3d-parallax-live-photo.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
+- [Live2D Forge](live2d-forge.md): single anime illustration → 49 layers, 21-bone rig, relightable K2D2 avatar on pure WebGPU (MIT)
