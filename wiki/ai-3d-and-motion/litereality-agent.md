@@ -2,7 +2,7 @@
 
 > Sources: embodied智能的最后一块拼图 (WeChat), "剑桥大学real2sim论文LiteReality-Agent 如何把房间扫描变成可交互的仿真场景", 2026-11-15, summarising Zhening Huang et al., arXiv:2610.01863v1
 > Raw: [2026-11-15-litereality-agent-room-scan-to-interactive-simulation](../../raw/ai-3d-and-motion/2026-11-15-litereality-agent-room-scan-to-interactive-simulation.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -68,3 +68,4 @@ The data was 10 self-captured indoor scenes with 620 camera views: offices, meet
 - [TRELLIS.2 (Microsoft)](trellis-2.md): MIT 4B image-to-3D model with PBR materials and full training code
 - [blender-anything](blender-anything.md): phone video → measured, editable Blender room with an evidence list
 - [OOOSplat](ooosplat.md): local one-click video/photos → Gaussian splats (COLMAP + Brush), with an MCP server for agents
+- [LEGO-Anything (UMD + AWS)](lego-anything.md): single photo → Codex writes a Blender scene program; benchmark plus a check-and-rollback plugin

@@ -1151,3 +1151,9 @@
 - Raw: raw/ai-video-creation/2026-12-19-personalive-hands-on.md
 - Created: PersonaLive
 - Cascade: Open-source digital humans, Loxi-Edit (See Also)
+
+## [2026-12-26] ingest | LEGO-Anything
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-19-lego-anything-coding-agents-3d-scene-reconstruction.md
+- Created: LEGO-Anything
+- Cascade: LiteReality-Agent, blender-anything, MCP for Blender, 3D Model Anything, Blender skills (See Also)

@@ -67,3 +67,4 @@ A WeChat article aimed at indie developers argues that once AI writes the code, 
 - [3d-builder](3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)
 - [NVIDIA nano-code2video](../ai-video-creation/nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons
 - [MCP for Blender](mcp-for-blender.md): the community agent-to-Blender bridge (formerly blender-mcp, GPL-3.0 from v2.4.0) with visual self-checks
+- [LEGO-Anything (UMD + AWS)](lego-anything.md): measured checks, protected objects and rollback for agent Blender edits

@@ -72,3 +72,4 @@ uvx mcp-for-blender install-addon
 - [blender-anything](blender-anything.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Codex + UE5 over MCP](../ai-game-creation/codex-ue5-mcp-workflow.md): the same agent-drives-the-editor loop in Unreal
+- [LEGO-Anything (UMD + AWS)](lego-anything.md): research use of Blender MCP to rebuild scenes from one photo
