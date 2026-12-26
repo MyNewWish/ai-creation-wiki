@@ -84,3 +84,4 @@ Shared rules: pad bounding boxes 3–5 px, because over-framing by 5 px beats un
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
 - [Live2D Forge](live2d-forge.md): single anime illustration → 49 layers, 21-bone rig, relightable K2D2 avatar on pure WebGPU (MIT)
+- [nb3-pixel-character-craft](../ai-game-creation/nb3-pixel-character-craft.md): Nano Banana 3 skill for pixel sprite sheets on CC0 IK mannequins

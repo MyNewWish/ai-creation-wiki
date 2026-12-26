@@ -100,3 +100,4 @@ The samples are synthetic, so their true sizes are known, and the marks are scri
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [OOOSplat](ooosplat.md): local one-click video/photos → Gaussian splats (COLMAP + Brush), with an MCP server for agents
 - [MCP for Blender](mcp-for-blender.md): the community agent-to-Blender bridge (formerly blender-mcp, GPL-3.0 from v2.4.0) with visual self-checks
+- [Open-source Skydive alternatives](../ai-coding-agents/skydive-open-source-alternatives.md): the 逛逛GitHub roundup that also featured Blender Anything

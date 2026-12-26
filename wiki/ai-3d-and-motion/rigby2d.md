@@ -62,3 +62,4 @@ Two small recognition models run locally and only on request:
 - [Spine AI Generator](spine-ai-generator.md): one illustration → split parts, inpainted occlusions, bones and weights → Spine assets
 - [Mesh Avatar Studio](mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
 - [Live2D Forge](live2d-forge.md): single anime illustration → 49 layers, 21-bone rig, relightable K2D2 avatar on pure WebGPU (MIT)
+- [nb3-pixel-character-craft](../ai-game-creation/nb3-pixel-character-craft.md): Nano Banana 3 skill for pixel sprite sheets on CC0 IK mannequins

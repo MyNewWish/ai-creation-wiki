@@ -2,7 +2,7 @@
 
 > Sources: azakhary/humanoit README, LICENSES.md, MCP guide and skill, collected 2026-12-21; 柳杉前端 (WeChat), 一个浏览器里，就能雕出一个完整的3D角色：Humanoit为何值得关注？, 2026-12-21; LLM AI Agent (WeChat), "Humanoit开源，浏览器里捏3D角色，布料不跟着GLB", 2026-12-21 (hands-on); AI for Frontend (WeChat), "从一张图到溪边娇羞美少女：开源 Humanoit…", 2026-12-22 (case study); 产品经理逛世界 (WeChat), "浏览器里做3D角色！Humanoit开源🔥", 2026-12-24; Any技术 (WeChat), "数字人-开源3D数字人角色编辑器，一个浏览器标签页搞定捏脸梳发裁衣动画", 2026-12-25
 > Raw: [humanoit-readme](../../raw/ai-3d-and-motion/humanoit-readme.md); [2026-12-21-humanoit-browser-3d-character-editor](../../raw/ai-3d-and-motion/2026-12-21-humanoit-browser-3d-character-editor.md); [2026-12-21-humanoit-hands-on-glb-52-bones](../../raw/ai-3d-and-motion/2026-12-21-humanoit-hands-on-glb-52-bones.md); [2026-12-22-humanoit-photo-to-talking-digital-human](../../raw/ai-3d-and-motion/2026-12-22-humanoit-photo-to-talking-digital-human.md); [2026-12-24-humanoit-browser-3d-character-7k-stars](../../raw/ai-3d-and-motion/2026-12-24-humanoit-browser-3d-character-7k-stars.md); [2026-12-25-humanoit-one-tab-face-hair-cloth-animation](../../raw/ai-3d-and-motion/2026-12-25-humanoit-one-tab-face-hair-cloth-animation.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -169,3 +169,4 @@ For game or commercial use, the safe parts are the editor itself and your own MI
 - [Rigby2D](rigby2d.md): open-source 2D skeletal animation editor (Spine alternative) with AutoRig and an optional MCP server
 - [YI Pose Reference](yi-pose-reference-library.md): 4385 faceless pose images plus copyable pose descriptions for AI image generation
 - [RGB MoCap](rgb-mocap.md): local video → 3D motion with contact correction; retarget to Mixamo, VRM, PMX; Live Link
+- [Open-source Skydive alternatives](../ai-coding-agents/skydive-open-source-alternatives.md): the 逛逛GitHub roundup that also featured Humanoit

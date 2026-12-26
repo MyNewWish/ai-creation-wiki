@@ -1082,3 +1082,27 @@
 - Raw: raw/ai-video-creation/livevae-model-card-excerpt.md (mixed licence, excerpt); raw/ai-video-creation/2026-12-26-livevae-comfyui-h3-streaming-vae.md
 - Created: LiveVAE
 - Cascade: MiniMax H3 (tools list + See Also), FreeVideo (See Also)
+
+## [2026-12-26] ingest | closerAI flowStudio Pro
+- Disposition: New (vendor self-description)
+- Raw: raw/ai-video-creation/2026-12-26-closerai-flowstudio-pro.md
+- Created: closerAI flowStudio Pro
+- Cascade: MiniMax H3, OpenTV (See Also)
+
+## [2026-12-26] ingest | 逛逛GitHub roundup: Skydive alternatives and nb3-pixel-character-craft
+- Disposition: New (two pages); Blender Anything, Humanoit, OpenTV already covered
+- Raw: raw/ai-coding-agents/2026-12-26-ten-new-github-projects-roundup.md; raw/ai-game-creation/nb3-pixel-character-craft-readme.md (MIT/CC0 snapshot)
+- Created: Open-source Skydive alternatives; nb3-pixel-character-craft
+- Cascade: Agent Reach, Agent-skill supply-chain attacks, Blender Anything, Humanoit, Spine AI Generator, Rigby2D (See Also)
+
+## [2026-12-26] ingest | Teaching with the anatomy skill
+- Disposition: New
+- Raw: raw/content-tools/2026-12-25-anatomy-skill-ai-education.md
+- Created: Teaching with the anatomy skill
+- Cascade: Seven agent skills for explainer and motion video (inline + See Also)
+
+## [2026-12-26] ingest | Kitewake GP: Iron Skies
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-26-kitewake-gp-iron-skies-68kb.md
+- Created: Kitewake GP: Iron Skies
+- Cascade: awesome-gpt-6.3-astra-games (See Also)

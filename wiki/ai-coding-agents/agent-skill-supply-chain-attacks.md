@@ -94,3 +94,4 @@ The post's three cautions:
 - [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing
 - [Agent Reach](agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains
 - [Context Mode](context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
+- [Open-source Skydive alternatives](skydive-open-source-alternatives.md): voice-and-screen agents that control the whole computer

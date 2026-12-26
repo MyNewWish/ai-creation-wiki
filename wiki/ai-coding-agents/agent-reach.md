@@ -56,3 +56,4 @@ When an upstream tool breaks, the list moves on and the agent's call stays the s
 - [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md)
 - [CreatorHub](../content-tools/creatorhub.md)
 - [Context Mode](context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
+- [Open-source Skydive alternatives](skydive-open-source-alternatives.md): voice-and-screen agents that control the whole computer

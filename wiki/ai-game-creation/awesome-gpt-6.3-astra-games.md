@@ -78,3 +78,4 @@ By the 2026-12-23 commit the list had grown to **405 entries in 21 collections**
 - [AAAWorld](aaaworld.md): human-rated benchmark of one-prompt Three.js games across several frontier models
 - [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves
 - [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists
+- [Kitewake GP: Iron Skies](../game-design-cases/kitewake-gp-iron-skies.md): 68 KB single-file 3D browser racer; two-canvas, procedural, synthesised-audio techniques

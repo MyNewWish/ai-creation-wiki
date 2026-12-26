@@ -45,3 +45,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [ComfyTV](comfytv.md): ComfyUI canvas shipping MiniMax H3 workflows and an h3-cinematic-director skill
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
 - [LiveVAE](livevae.md)
+- [closerAI flowStudio Pro](closerai-flowstudio-pro.md): vendor canvas workstation with an H3 Studio

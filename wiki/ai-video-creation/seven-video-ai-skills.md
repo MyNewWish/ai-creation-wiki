@@ -2,7 +2,7 @@
 
 > Sources: 唐小仙的Ai笔记 (WeChat), "7 个专门做视频的AI-Skill，覆盖艺术动画，原理科普，手绘视频，商业品牌内容。", 2026-11-18; GitHub repository metadata, collected 2026-12-22
 > Raw: [2026-11-18-seven-video-ai-skills](../../raw/ai-video-creation/2026-11-18-seven-video-ai-skills.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -28,7 +28,7 @@ The descriptions come from the article. The stars, licences and creation dates a
   - for hard mechanism animation, anatomy;
   - for hand-drawn voiceover, sweety-handdraw-video first;
   - for everything in one pass, simon-skills.
-- **anatomy is the outlier** in reach: 32555 stars, the most here by far. The article sells it as step-by-step teardown *animation*. Its GitHub description says it makes detailed, interactive **isometric illustrations** as SVG, with optional WebGL and 3D effects. Expect illustration first, motion second.
+- **anatomy is the outlier** in reach: 32555 stars, the most here by far. The article sells it as step-by-step teardown *animation*. Its GitHub description says it makes detailed, interactive **isometric illustrations** as SVG, with optional WebGL and 3D effects. Expect illustration first, motion second. For a hands-on teaching use, see [Teaching with the anatomy skill](../content-tools/anatomy-interactive-teaching-aids.md).
 - **Two kinds of skill.** Five render the video themselves: huashu, sweety-handdraw, lemo-wake, simon-skills and vox-director. hand-drawn-video-prompts only writes **prompts** for an external image or video model, and anatomy outputs an interactive illustration.
 - **Dependencies differ.** sweety-handdraw-video voices with [VoiceStudio](../speech-and-voice/voicestudio.md), according to its GitHub description. vox-director runs on Atlas Cloud, a hosted service. lemo-wake's licence is not a standard one GitHub recognises, so check it before commercial use.
 - **The article's own caveat:** none of these produce a flawless finished film. They remove repetitive visual work so the time goes into the script.
@@ -49,3 +49,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [cctv-voice-mastering](../speech-and-voice/cctv-voice-mastering.md): documentary-style mastering for explainer voiceovers
 - [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
+- [Teaching with the anatomy skill](../content-tools/anatomy-interactive-teaching-aids.md): interactive teaching aids built with anatomy, and why the expert still has to check them
