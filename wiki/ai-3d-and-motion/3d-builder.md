@@ -2,7 +2,7 @@
 
 > Sources: alexkwok213, 3d-builder GitHub README and docs/gundam.md, collected 2026-12-24
 > Raw: [3d-builder-readme-excerpt](../../raw/ai-3d-and-motion/3d-builder-readme-excerpt.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -85,3 +85,4 @@ The repo's write-up, `docs/gundam.md`, takes a Strike Freedom Gundam model from 
 - [Bob](bob.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Testing AI agents: 15 eval techniques](../ai-coding-agents/agent-eval-techniques.md)
+- [MCP for Blender](mcp-for-blender.md): the community agent-to-Blender bridge (formerly blender-mcp, GPL-3.0 from v2.4.0) with visual self-checks

@@ -1070,3 +1070,9 @@
 - Raw: raw/ai-3d-and-motion/live2d-forge-readme.md (MIT snapshot); raw/ai-3d-and-motion/2026-12-25-live2d-forge-single-image-to-live2d.md
 - Created: Live2D Forge
 - Cascade: AI 3D and motion tools compared (row, now 31), LangCore Live2D Studio, Rigby2D, Spine AI Generator, Mesh Avatar Studio (See Also)
+
+## [2026-12-26] ingest | MCP for Blender
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/mcp-for-blender-readme-excerpt.md (GPL-3.0, excerpt only); raw/ai-3d-and-motion/2026-12-26-mcp-for-blender-40k-stars.md
+- Created: MCP for Blender
+- Cascade: AI 3D and motion tools compared (row, now 32), Blender Skills, 3D Builder, Codex + Blender MCP ghost ship, blender-anything (See Also), Free repos film studio list (link)

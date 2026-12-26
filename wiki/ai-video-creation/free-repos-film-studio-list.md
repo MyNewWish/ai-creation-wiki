@@ -2,7 +2,7 @@
 
 > Sources: 张林不跟风 (WeChat), "13个免费仓库，做成电影工作室", 2026-11-27; 明见如是 (WeChat), "做 AI 视频的，这 15 个 GitHub 仓库真是挖到宝了！", 2026-11-21
 > Raw: [2026-11-27-13-free-repos-film-studio](../../raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md); [2026-11-21-15-github-repos-for-ai-video](../../raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -27,7 +27,7 @@ The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop,
 | 4 Effects and 3D | PixelFX | patch-gg/pixelfx | 八千三百 | 244 pixel-art effects as code | [pixelfx](../ai-game-creation/pixelfx.md) |
 | 4 Effects and 3D | Three.js | mrdoob/three.js | 十一万多 | browser 3D | e.g. [Three.js Game Skills](../ai-game-creation/threejs-game-skills.md) |
 | 4 Effects and 3D | GSAP | greensock/GSAP | 三万多 | web animation library, now fully free | HyperFrames stack in [OpenMontage](openmontage.md) |
-| 4 Effects and 3D | Blender MCP | ahujasid/mcp-for-blender | 三万多 | community (not official) MCP bridge to Blender | bridge used by [Blender Skills](../ai-3d-and-motion/blender-skills.md) |
+| 4 Effects and 3D | [Blender MCP](../ai-3d-and-motion/mcp-for-blender.md) | ahujasid/mcp-for-blender | 三万多 | community (not official) MCP bridge to Blender | bridge used by [Blender Skills](../ai-3d-and-motion/blender-skills.md) |
 | 4 Effects and 3D | ComfyUI | Comfy-Org/ComfyUI | 十四万多 | node-based diffusion front end for footage, background swaps and frame interpolation | used by [IV Studio](iv-studio.md), [FreeVideo](freevideo.md), [Openfield](openfield.md) |
 | 5 Remove the AI look | Unslop | heydamir/unslop | 一万八千多 | skill that finds and fixes "slop" in pages | — |
 | 5 Remove the AI look | Impeccable | pbakaus/impeccable | 十一万多 | design vocabulary and AI-look rules for agents | — |
