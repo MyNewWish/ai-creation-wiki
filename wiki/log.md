@@ -1157,3 +1157,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-19-lego-anything-coding-agents-3d-scene-reconstruction.md
 - Created: LEGO-Anything
 - Cascade: LiteReality-Agent, blender-anything, MCP for Blender, 3D Model Anything, Blender skills (See Also)
+
+## [2026-12-26] ingest | Agnes Video Generator
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-26-agnes-video-generator-free-key-720p.md
+- Created: Agnes Video Generator
+- Cascade: AI video creation tools compared (row; now twenty-seven), FreeVideo, Short-Drama Factory (See Also)

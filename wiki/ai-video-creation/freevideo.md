@@ -35,3 +35,4 @@ The code is Apache-2.0. The **model weights** fall under the MiniMax H3 Communit
 - [IV Studio](iv-studio.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [LiveVAE](livevae.md): streaming drop-in VAE for MiniMax H3 / Wan2.2, constant memory on long clips
+- [Agnes Video Generator](agnes-video-generator.md): MIT self-hosted pipeline on free Agnes cloud models when you have no GPU

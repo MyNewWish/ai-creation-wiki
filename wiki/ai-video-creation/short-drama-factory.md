@@ -2,7 +2,7 @@
 
 > Sources: lixiaoxiao9888-create, short-drama-factory GitHub README and repository metadata, collected 2026-12-10
 > Raw: [short-drama-factory-readme](../../raw/ai-video-creation/short-drama-factory-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -35,3 +35,4 @@ It can feed a downstream storyboard/video tool such as [ArcReel](arcreel.md), [D
 
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [shuohao-skills](shuohao-skills.md): novel-to-storyboard skills with script-checked quality gates
+- [Agnes Video Generator](agnes-video-generator.md): one sentence → 1–30 shot story with narration and subtitles, on free cloud models
