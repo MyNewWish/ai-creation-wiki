@@ -48,3 +48,4 @@ The lesson matches the wiki's other game pages. AI got the game **built**, but m
 - [awesome-gpt-6.3-astra-games](../ai-game-creation/awesome-gpt-6.3-astra-games.md)
 - [Context Mode](../ai-coding-agents/context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
 - [GPT-Ada game-dev lessons](../ai-game-creation/gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists
+- [Gamer (miHoYo)](../ai-game-creation/gamer-mihoyo-game-agent.md): real-time vision-language-action agent playing Honkai: Star Rail quests from pixels, with sparse reasoning and memory summaries

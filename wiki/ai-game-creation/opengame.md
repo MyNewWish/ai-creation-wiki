@@ -2,7 +2,7 @@
 
 > Sources: nexu-io / OpenDesign, nexu-io/opengame GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05
 > Raw: [opengame-readme](../../raw/ai-game-creation/opengame-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md)
-> Updated: 2026-12-11
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -96,3 +96,4 @@ Every asset layer has a zero-key fallback: procedural sprites, Web Audio synthes
 - [3AGameFactory-Motion](../ai-3d-and-motion/3agamefactory-motion.md), OpenDCAI's agentic rigging and motion framework from the GameFactory-3A repo
 - [OpenTV](../ai-video-creation/opentv.md), the same team's AI film workbench
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md), the economics of the WeChat and web-portal routes it publishes to
+- [Gamer (miHoYo)](gamer-mihoyo-game-agent.md): real-time vision-language-action agent playing Honkai: Star Rail quests from pixels, with sparse reasoning and memory summaries

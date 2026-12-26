@@ -1058,3 +1058,9 @@
 - Raw: raw/ai-game-creation/2026-12-23-gpt-ada-four-game-dev-lessons.md
 - Created: GPT-Ada game-dev lessons
 - Cascade: awesome-gpt-6.3-astra-games (inline link + See Also), 清智创游, Eight-stage AI game workflow, Grinmoon (See Also)
+
+## [2026-12-26] ingest | Gamer (miHoYo game agent)
+- Disposition: New
+- Raw: raw/ai-game-creation/gamer-readme.md (Apache snapshot); raw/ai-game-creation/2026-11-19-mihoyo-gamer-star-rail-agent.md
+- Created: Gamer (miHoYo)
+- Cascade: OpenGame, GPT-Ada game-dev lessons, Grinmoon (See Also)

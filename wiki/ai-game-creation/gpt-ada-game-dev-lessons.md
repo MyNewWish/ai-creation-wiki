@@ -62,3 +62,4 @@ Daniel Vogel rebuilt the Maldives capital, Malé, between Friday and Monday:
 - [清智创游 and 陶泥工坊](qingzhi-chuangyou-taoni-workshop.md)
 - [Don't generate the whole game first: an eight-stage AI game workflow](eight-stage-ai-game-workflow.md)
 - [Context Mode](../ai-coding-agents/context-mode.md)
+- [Gamer (miHoYo)](gamer-mihoyo-game-agent.md): real-time vision-language-action agent playing Honkai: Star Rail quests from pixels, with sparse reasoning and memory summaries
