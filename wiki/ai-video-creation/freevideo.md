@@ -2,7 +2,7 @@
 
 > Sources: FlashML-org, FreeVideo GitHub README and repository metadata, collected 2026-12-10
 > Raw: [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -34,3 +34,4 @@ The code is Apache-2.0. The **model weights** fall under the MiniMax H3 Communit
 - [MiniMax H3](minimax-h3.md)
 - [IV Studio](iv-studio.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [LiveVAE](livevae.md): streaming drop-in VAE for MiniMax H3 / Wan2.2, constant memory on long clips

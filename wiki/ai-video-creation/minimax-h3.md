@@ -2,7 +2,7 @@
 
 > Sources: hollisorg/iv-studio README; FlashML-org/FreeVideo README; shijue-aid/aid-studio README; AIPowerGrid/openfield README, all collected 2026-12-10
 > Raw: [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -29,6 +29,7 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 ## Tools in this wiki that use H3
 
 - [FreeVideo](freevideo.md): low-VRAM local inference engine (ComfyUI plugin)
+- [LiveVAE](livevae.md): streaming drop-in VAE for the H3 latent space, faster and lower-memory at a small perceptual-quality cost
 - [IV Studio](iv-studio.md): desktop film studio, "Powered by MiniMax H3"
 - [Openfield](openfield.md): person swap, new background and talking-photo features
 - [ArtCraft](artcraft.md): MiniMax H3 in its hosted video model list
@@ -43,3 +44,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [shuohao-skills](shuohao-skills.md): storyboard skill exporting H3 production packs
 - [ComfyTV](comfytv.md): ComfyUI canvas shipping MiniMax H3 workflows and an h3-cinematic-director skill
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
+- [LiveVAE](livevae.md)
