@@ -36,3 +36,4 @@ The same roundup also covered [Blender Anything](../ai-3d-and-motion/blender-any
 - [Agent Reach](agent-reach.md)
 - [Context Mode](context-mode.md)
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
+- [Alma](alma.md): agent harness with phone remote control of the desktop

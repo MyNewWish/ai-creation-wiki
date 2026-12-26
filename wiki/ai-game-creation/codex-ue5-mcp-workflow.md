@@ -35,3 +35,4 @@ The same idea appears as acceptance checklists in [GPT-Ada game-dev lessons](gpt
 - [MCP for Blender](../ai-3d-and-motion/mcp-for-blender.md)
 - [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md)
 - [Gamer (miHoYo)](gamer-mihoyo-game-agent.md)
+- [12-role AI wuxia studio](twelve-role-ai-wuxia-studio.md): managing several agents with a shared board and acceptance evidence

@@ -64,3 +64,4 @@ Long agent builds pay mostly for **re-reading**. The [Grinmoon](../game-design-c
 - [Agent Reach](agent-reach.md)
 - [Agent-skill supply-chain attacks](agent-skill-supply-chain-attacks.md)
 - [Grinmoon](../game-design-cases/grinmoon.md)
+- [Alma](alma.md): open-source agent harness; terminal agents as chats, phone approvals

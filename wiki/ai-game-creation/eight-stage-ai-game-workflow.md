@@ -103,3 +103,4 @@ Its closing line: 「不是生成更多，而是稳定生产好关卡」 (not mo
 - [Why some AI-made Steam games sell](../game-design-cases/ai-made-steam-games-that-sell.md): three 76–83% positive cases and four rules
 - [清智创游 and 陶泥工坊](qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
 - [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists
+- [12-role AI wuxia studio](twelve-role-ai-wuxia-studio.md): task board, role skills with folder scopes and acceptance commands, lab folders, versioned slices

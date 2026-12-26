@@ -33,3 +33,4 @@ The release includes the **1.3B four-step streaming model**, inference code and 
 - [Open-source digital humans](open-source-digital-humans.md)
 - [LiveVAE](livevae.md)
 - [GNM](../ai-3d-and-motion/gnm.md)
+- [PersonaLive](personalive.md): animates a single portrait from a webcam rather than replacing the whole person

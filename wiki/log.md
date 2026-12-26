@@ -1133,3 +1133,21 @@
 
 ## [2026-12-26] move | Teaching with the anatomy skill
 - Moved from content-tools to interactive-learning; links and index updated
+
+## [2026-12-26] ingest | Alma (yetone)
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-26-alma-agent-harness-open-source.md
+- Created: Alma
+- Cascade: Context Mode, Open-source Skydive alternatives (See Also)
+
+## [2026-12-26] ingest | 12-role AI wuxia studio
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-18-twelve-role-ai-wuxia-studio.md
+- Created: 12-role AI wuxia studio
+- Cascade: Eight-stage AI game workflow, Codex + UE5 over MCP (See Also)
+
+## [2026-12-26] ingest | PersonaLive
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-19-personalive-hands-on.md
+- Created: PersonaLive
+- Cascade: Open-source digital humans, Loxi-Edit (See Also)

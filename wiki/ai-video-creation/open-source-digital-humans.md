@@ -53,3 +53,4 @@ The article describes each project but gives no benchmarks. The stars and licenc
 - [Mesh Avatar Studio](../ai-3d-and-motion/mesh-avatar-studio.md): one illustration → agent-rigged 2D mesh avatar you stream as through OBS
 - [talkinghead](talkinghead.md): one photo + speech → lip-synced talking video; 169 MB Ditto student, real time on a 4 GB laptop GPU
 - [Loxi-Edit](loxi-edit.md): real-time live-stream character replacement from one reference image (Apache-2.0, 41 FPS on 4 GPUs, ~0.4 s latency)
+- [PersonaLive](personalive.md): streaming portrait animation from a webcam (Apache-2.0); choppy on a 3090 in one hands-on test
