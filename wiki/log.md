@@ -1052,3 +1052,9 @@
 - Raw: raw/ai-coding-agents/context-mode-readme-excerpt.md (ELv2, excerpt only); raw/ai-coding-agents/2026-12-26-context-mode-saves-98-percent-tokens.md
 - Created: Context Mode
 - Cascade: Agent Reach, Agent-skill supply-chain attacks, Grinmoon (See Also)
+
+## [2026-12-26] ingest | GPT-Ada game-dev lessons
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-23-gpt-ada-four-game-dev-lessons.md
+- Created: GPT-Ada game-dev lessons
+- Cascade: awesome-gpt-6.3-astra-games (inline link + See Also), 清智创游, Eight-stage AI game workflow, Grinmoon (See Also)

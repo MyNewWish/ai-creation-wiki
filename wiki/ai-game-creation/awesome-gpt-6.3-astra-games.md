@@ -2,7 +2,7 @@
 
 > Sources: momozi1996, awesome-gpt-6.3-astra-games README, games.yaml and prompt file, collected 2026-12-19; 2026-12-23 update collected later; 即刻学习吧, GPT-6.3 Astra 制作的 295 个游戏合集，在浏览器打开即玩, 2026-12-18
 > Raw: [awesome-gpt-6.3-astra-games-readme](../../raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme.md); [2026-12-18-295-gpt-6.3-astra-browser-games](../../raw/ai-game-creation/2026-12-18-295-gpt-6.3-astra-browser-games.md); [awesome-gpt-6.3-astra-games-readme-2026-12-23](../../raw/ai-game-creation/awesome-gpt-6.3-astra-games-readme-2026-12-23.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -53,7 +53,7 @@ The prompts show two styles:
 By the 2026-12-23 commit the list had grown to **405 entries in 21 collections**, with 207 prompt units. The repo had 296 stars and 46 forks.
 
 - **Now multi-model.** Every `games.yaml` entry carries a `model` field taken from the author's public declaration: GPT-6.3 Astra 394, Claude Opus 5.6 9, GPT-Ada 2.
-  - **GPT-Ada (2 entries):** CRITTERZ and Bite Size Town. Both are OpenAI research-preview **downloads built in Unreal, about 1.8 GB**, not browser games. The list only checked their download headers.
+  - **GPT-Ada (2 entries):** CRITTERZ and Bite Size Town (how they were made: [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md)). Both are OpenAI research-preview **downloads built in Unreal, about 1.8 GB**, not browser games. The list only checked their download headers.
   - **Claude Opus 5.6 (9 entries):** for example Perigee (play as the Moon), the HARROW sci-fi survival horror on WebGPU and Blender, a retro 3D maze model-comparison sample, and a Flisk filter page of Opus-made games. Only Opus 5.6 counts; Sonnet and older Opus builds are excluded.
 - **Status is still a link check.** Of 405, 56 are confirmed playable and 268 reachable but not played. 29 failed to load, and about 17 returned HTTP errors.
 - **Top tags shifted toward racing and exploration:** 3D 109, exploration 53, indie 48, racing 43, casual 33, simulation 28, shooting 24, driving 22, Three.js 20.
@@ -77,3 +77,4 @@ By the 2026-12-23 commit the list had grown to **405 entries in 21 collections**
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [AAAWorld](aaaworld.md): human-rated benchmark of one-prompt Three.js games across several frontier models
 - [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves
+- [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists

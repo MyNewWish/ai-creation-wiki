@@ -2,7 +2,7 @@
 
 > Sources: 浪前 SurferGarage (WeChat), "1人3天杀进6000队前30，他说AI做游戏，Oneshot是毒药｜包仲航「清智创游」", 2026-12-18
 > Raw: [2026-12-18-qingzhi-chuangyou-oneshot-is-poison](../../raw/ai-game-creation/2026-12-18-qingzhi-chuangyou-oneshot-is-poison.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-26
 
 ## Overview
 
@@ -64,3 +64,4 @@ The founder built an AI-native game in late 2025 and ran the real numbers. His d
 - [2026's indie hits and the funnel behind them](../game-design-cases/indie-hits-2026-funnel.md)
 - [Where a solo AI-made game earns money](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [Grinmoon](../game-design-cases/grinmoon.md): fighting game built overnight by 54 Claude agents; image → video → GEM-X skeleton → Blender pipeline for readable moves
+- [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists

@@ -47,3 +47,4 @@ The lesson matches the wiki's other game pages. AI got the game **built**, but m
 - [Don't generate the whole game first: an eight-stage AI game workflow](../ai-game-creation/eight-stage-ai-game-workflow.md)
 - [awesome-gpt-6.3-astra-games](../ai-game-creation/awesome-gpt-6.3-astra-games.md)
 - [Context Mode](../ai-coding-agents/context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
+- [GPT-Ada game-dev lessons](../ai-game-creation/gpt-ada-game-dev-lessons.md): CRITTERZ and Bite Size Town in two weeks; dozens of prototypes, self-built tools, long runs with acceptance checklists
