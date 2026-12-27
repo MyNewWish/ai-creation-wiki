@@ -2,7 +2,7 @@
 
 > Sources: 开源星探 (WeChat), "这个 AI Agent 开源仅 2 天猛涨 3.6K Star！一个人、244万行代码、全栈开源！", 2026-12-26; yetone/alma repository metadata, collected 2026-12-26
 > Raw: [2026-12-26-alma-agent-harness-open-source](../../raw/ai-coding-agents/2026-12-26-alma-agent-harness-open-source.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -40,3 +40,4 @@
 - [Open-source Skydive alternatives](skydive-open-source-alternatives.md)
 - [Agent Reach](agent-reach.md)
 - [12-role AI wuxia studio](../ai-game-creation/twelve-role-ai-wuxia-studio.md)
+- [Always-on AI employee guide](always-on-ai-employee-guide.md): no-code scheduled agents with behaviour boundaries

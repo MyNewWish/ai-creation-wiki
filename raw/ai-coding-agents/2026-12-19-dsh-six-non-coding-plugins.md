@@ -1,0 +1,15 @@
+# DSH的6种用法，看过都会用！！ (Six ways to use DSH beyond coding)
+
+> Source: https://mp.weixin.qq.com/s/3aM9v070svLdZU41a1WXoA
+> Collected: 2026-12-27
+> Published: 2026-12-19 (WeChat account AI技能大师; image post, 9 pages, "DSH plugins · 2026.11 · batch 3")
+
+> **Note:** The post is the author's copyright and is not reproduced. Only pages 1, 2, 3 and 9 of 9 could be read; pages 4–8 (the other five plugins' details) are hosted on a domain this environment blocks. This excerpt paraphrases the readable pages in English, keeping names and numbers. Images were not stored. GitHub metadata collected 2026-12-27 for name-matched repositories: helloHub1212/dsh-windows-mcp 4332 stars, MIT; sixtysevenlf/dsh-blender-plugin 2629 stars, BSD-3-Clause; Devin-AXIS/deepseek-design 2378 stars, no licence detected; woniuniuniu/dsh-media-desk 2014 stars, MIT.
+
+## Facts the wiki cites
+
+- Framing: the original author installed six plugins for a friend who had used DSH only for coding for half a year; all six scenarios worked, each with something to watch.
+- Six plugins and star counts as recorded on 11 月 25 日: software operation (screenshots, clicks) dsh-windows-mcp 2,471; 3D modelling (place a table in Blender) dsh-blender-plugin 2,276; design proposals (a 12-page deck) deepseek-design 2,071; batch images (batch generate and re-run single images) dsh-image-gen 1,744; content operations (plan a week of topics) dsh-media-desk 1,720; game prototype (a small game you can play) dsh-game-studio 894. Six repositories total 11,176 stars.
+- Selection: as of 11 月 19 日, Oh-My-DSH listed 2,138 curated plugins with 215 万 cumulative ecosystem stars. Four bars: still maintained (a commit within the last month); at least 800 stars; does something other than writing code; not already recommended in the previous five issues. Stars show how many people endorse a project, not whether it suits your work.
+- dsh-windows-mcp: connects Windows-MCP to DSH through the desktop app's built-in MCP client; 18 tools covering screenshots, click, type, scroll, window list, clipboard, processes, PowerShell and the file system. Screenshots enter the chat as image attachments, so the model must read images. Exposes one entry and expands tools on demand instead of loading all 18 definitions. Computer Use is off by default; authorisation lasts only for the current session and resets on restart. 7 domestic mirrors with automatic speed tests. Windows only; clicks are scaled back from a 0.75 screenshot ratio; the tool locks if a human typed within the last 10 seconds. Needs the bridge enabled, authorisation and uv.
+- Page 9: don't install all at once; pick one common scenario and run it for a week. Someone installed 20 plugins in one day and DSH would not start the next day, forcing a reinstall. Which to try first: repeated clicking in software — dsh-windows-mcp; delivering images — dsh-image-gen; 3D or product images — dsh-blender-plugin; proposals and decks — deepseek-design; running accounts — dsh-media-desk; a quick game — dsh-game-studio. The author kept 3, opens 2 on weekends, and left 1 for later. Keep what you open daily, uninstall what goes unused for a week.

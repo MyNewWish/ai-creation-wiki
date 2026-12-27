@@ -40,3 +40,4 @@ A YouTube creator analysed **3,098 public Shorts from 47 AI cartoon / animation 
 - [Seven video AI skills](../ai-video-creation/seven-video-ai-skills.md)
 - [AiToEarn](aitoearn.md)
 - [Six video plugins for DeepSeek Harness](../ai-video-creation/deepseek-harness-video-plugins.md): production plugins plus a review-and-iterate loop
+- [Always-on AI employee guide](../ai-coding-agents/always-on-ai-employee-guide.md): a content-researcher agent that delivers 3 topics a day

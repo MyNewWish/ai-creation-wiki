@@ -2,7 +2,7 @@
 
 > Sources: Panniantong/Agent-Reach English README and repository metadata, collected 2026-12-25; 冰河技术 (WeChat), "这个GitHub标星123K+的开源项目打通了AI闭环落地的最后一环", 2026-12-25
 > Raw: [agent-reach-readme](../../raw/ai-coding-agents/agent-reach-readme.md); [2026-12-25-agent-reach-agent-reading-layer](../../raw/ai-coding-agents/2026-12-25-agent-reach-agent-reading-layer.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -57,3 +57,4 @@ When an upstream tool breaks, the list moves on and the agent's call stays the s
 - [CreatorHub](../content-tools/creatorhub.md)
 - [Context Mode](context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
 - [Open-source Skydive alternatives](skydive-open-source-alternatives.md): voice-and-screen agents that control the whole computer
+- [Always-on AI employee guide](always-on-ai-employee-guide.md): scheduled agent with job description, scoring rubric, dedup and a 7-day trial

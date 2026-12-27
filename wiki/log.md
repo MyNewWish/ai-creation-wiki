@@ -1237,3 +1237,15 @@
 - Raw: raw/ai-video-creation/nvai-open-readme-excerpt.md; raw/ai-video-creation/2026-11-17-nvai-open-mac-local-studio.md
 - Created: NVAI-open
 - Cascade: AI video creation tools compared (row; now twenty-nine), Openfield, MiniMax H3 (See Also)
+
+## [2026-12-27] ingest | Always-on AI employee guide
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-24-always-on-ai-employee-12-page-guide.md
+- Created: Always-on AI employee guide
+- Cascade: Agent Reach, Alma, What drives views on AI cartoon Shorts (See Also)
+
+## [2026-12-27] ingest | DeepSeek Harness beyond coding: six plugins
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-19-dsh-six-non-coding-plugins.md (pages 4–8 unreadable: blocked image host)
+- Created: DeepSeek Harness beyond coding: six plugins
+- Cascade: Six video plugins for DeepSeek Harness, DSH Game Studio, dsh-image-gen, MCP for Blender (See Also)

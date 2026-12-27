@@ -57,3 +57,4 @@ Support varies by feature. GIFs need OpenAI or a compatible relay; the ChatGPT-s
 - [Video Canvas](video-canvas.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [Six video plugins for DeepSeek Harness](deepseek-harness-video-plugins.md): VideoCut, Remotion, HyperFrames, Generative Media, Seedance Art, Video Use
+- [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games

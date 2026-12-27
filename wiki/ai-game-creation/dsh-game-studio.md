@@ -41,3 +41,4 @@ DSH `0.2.1` or later, Node.js `24.11` or later, and Chrome or Edge for playtests
 - [OpenGame](opengame.md), which also exports to mini-game platforms
 - [dsh-image-gen](../ai-video-creation/dsh-image-gen.md): image-generation plugin for the same DeepSeek Harness host
 - [Six video plugins for DeepSeek Harness](../ai-video-creation/deepseek-harness-video-plugins.md): video-side plugins for the same host
+- [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games

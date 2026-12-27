@@ -2,7 +2,7 @@
 
 > Sources: ahujasid/mcp-for-blender README and repository metadata, collected 2026-12-26; 晚风逐云开 (WeChat), "4万星开源神器！动嘴就能操控 Blender 建 3D 场景", 2026-12-26
 > Raw: [mcp-for-blender-readme-excerpt](../../raw/ai-3d-and-motion/mcp-for-blender-readme-excerpt.md); [2026-12-26-mcp-for-blender-40k-stars](../../raw/ai-3d-and-motion/2026-12-26-mcp-for-blender-40k-stars.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -73,3 +73,4 @@ uvx mcp-for-blender install-addon
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
 - [Codex + UE5 over MCP](../ai-game-creation/codex-ue5-mcp-workflow.md): the same agent-drives-the-editor loop in Unreal
 - [LEGO-Anything (UMD + AWS)](lego-anything.md): research use of Blender MCP to rebuild scenes from one photo
+- [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): includes dsh-blender-plugin for DeepSeek Harness
