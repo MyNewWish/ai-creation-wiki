@@ -1,7 +1,7 @@
 # Awesome GameDev Agent Skills
 
-> Sources: Abhishek Barali (gamedev-skills), awesome-gamedev-agent-skills GitHub README and repository metadata, collected 2026-12-10; 一人AI作坊 (WeChat), "79个游戏skill帮你开发微信小游戏", 2026-12-14
-> Raw: [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [2026-12-14-79-game-skills-for-wechat-mini-games](../../raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md)
+> Sources: Abhishek Barali (gamedev-skills), awesome-gamedev-agent-skills GitHub README and repository metadata, collected 2026-12-10; 一人AI作坊 (WeChat), "79个游戏skill帮你开发微信小游戏", 2026-12-14; 开源食谱 (WeChat), "想用 AI 做游戏的，这个 GitHub 项目一定要", 2026-12-11
+> Raw: [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [2026-12-14-79-game-skills-for-wechat-mini-games](../../raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md); [2026-12-11-awesome-gamedev-skills-79-skills-12-engines](../../raw/ai-game-creation/2026-12-11-awesome-gamedev-skills-79-skills-12-engines.md)
 > Updated: 2026-12-27
 
 ## Overview
@@ -47,6 +47,13 @@ From the WeChat article's Q&A:
 
 - **Any agent:** `npx skills add gamedev-skills/awesome-gamedev-agent-skills`. This works with Claude Code, Cursor, Codex, Gemini CLI, Copilot, Kiro and others.
 - **Claude Code plugin marketplace:** install a `router` plus a per-engine bundle. The README advises this when you already have many skills, because Claude Code truncates skill listings past a budget.
+
+## Practical caveats (开源食谱)
+
+A WeChat review lists three things to know before installing:
+- **Node.js 22.20 or newer** is needed for the installer.
+- **Don't install every skill.** Agents have a text budget for skill listings, and too many installed skills make selection less accurate. This matches the README's advice to install the router plus one engine bundle.
+- **Not every engine was run in a real editor.** Unity Editor, Unreal Editor, Roblox Studio and Godot C# .NET builds haven't been exercised in their real editors, and the tests are model-graded rather than checked by real users.
 
 ## See Also
 

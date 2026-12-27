@@ -1307,3 +1307,8 @@
 - Raw: raw/ai-3d-and-motion/agent-sprite-forge-readme.md; raw/ai-3d-and-motion/2026-12-26-agent-sprite-forge-one-line-2d-assets.md
 - Created: Agent Sprite Forge
 - Cascade: AI 3D and motion tools compared (row, now 34), PixelFX, Pixel-art games with AI, NB3 pixel character craft, Rigby2D, 15 open-source projects (See Also)
+
+## [2026-12-27] ingest | Awesome GameDev Agent Skills (install caveats)
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-11-awesome-gamedev-skills-79-skills-12-engines.md
+- Updated: Awesome GameDev Agent Skills (Node.js 22.20, skill-budget warning, engines not run in real editors)
