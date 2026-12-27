@@ -1169,3 +1169,8 @@
 - Raw: raw/ai-video-creation/bloodshot-readme.md; raw/ai-video-creation/2026-12-26-bloodshot-x-post.md
 - Created: Bloodshot (Anomaly)
 - Cascade: AI video creation tools compared (row; now twenty-eight), nano-code2video, Free repos for a code-built film studio (See Also)
+
+## [2026-12-27] ingest | GNM (Google) update
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-27-gnm-10k-stars-photo-to-3d-face.md
+- Updated: GNM (Google): semantic samplers, 17,821-vertex Head mesh, four Fitter modes, UDIM tile map, predict-only install, untextured-geometry and privacy notes, star count
