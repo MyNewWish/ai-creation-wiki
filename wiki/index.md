@@ -113,10 +113,11 @@ Open-source tools that turn local coding agents (Claude Code, Codex, pi, …) in
 
 ## ai-industry
 
-Market shifts around AI apps and tools: shutdowns, pivots, acquisitions and what they mean for creators.
+Market shifts around AI apps, tools and games: shutdowns, pivots, acquisitions, player surveys and what they mean for creators.
 
 | Article | Summary | Updated |
 |---------|---------|---------|
+| [Gamma Data 2027 China game trends](ai-industry/gamma-data-2027-china-game-trends.md) | Survey summary (second-hand): 67.04% mostly play old games; 56.50% tried AI characters but only 30.07% rate them good; companions need memory and stable persona; 86.36% of studios use AI in R&D; friendslop 40% of Steam indie top 100; try-then-buy skins; short-drama ads | 2026-12-27 |
 | [GitHub's fastest-rising AI repos (week to 2026-12-16)](ai-industry/github-fastest-rising-ai-repos-mid-december.md) | One-week top-10 by star gain: Orca +19,479, dsh-Go, Sculta +11,142, Claude-BugHunter, FreeHand, REA, Ponytail, Game-Anything +6,104, HyperFrames, ECC; seven of ten are coding-agent infrastructure | 2026-12-22 |
 | [The first AI app casualties (14 projects)](ai-industry/first-ai-app-casualties.md) | One-infographic list of 14 AI star products shut down, pivoted, bankrupt or absorbed: Sora standalone app, Atlas, Notion Mail, Arc, Neeva, Yupp, Rabbit R1, Humane, Relay, Character.ai (bankruptcy), Tome→CRM, Jasper→B2B, Rewind→Meta, Pi→Microsoft; unverified, no per-item sources | 2026-12-21 |
 | [小猫补光灯 fill-light app](ai-industry/kitten-fill-light-app.md) | Non-coder builds a selfie fill-light app with Cursor in an hour; 小红书 comments drive 20+ updates; ¥1 Pro version tops App Store paid chart; ~三四十万 cumulative; unverified | 2026-12-21 |

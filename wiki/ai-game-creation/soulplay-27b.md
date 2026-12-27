@@ -2,7 +2,7 @@
 
 > Sources: LLM AI Agent (WeChat), "SoulPlay-27B开源，把「好好说话」写进规格", 2026-12-26; AATensorPlay/SoulPlay-27B Hugging Face model card, collected 2026-12-26
 > Raw: [2026-12-26-soulplay-27b](../../raw/ai-game-creation/2026-12-26-soulplay-27b.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -42,3 +42,4 @@ It also serves through vLLM or transformers behind an OpenAI-compatible API.
 - [清智创游 and 陶泥工坊](qingzhi-chuangyou-taoni-workshop.md)
 - [26 genres for solo AI game devs](../game-design-cases/ai-game-genre-matrix.md)
 - [Voicebox](../speech-and-voice/voicebox.md)
+- [Gamma Data 2027 China game trends](../ai-industry/gamma-data-2027-china-game-trends.md): players want AI companions with memory (72.59%) and a stable persona (62.47%); only 30.07% rate AI characters good overall

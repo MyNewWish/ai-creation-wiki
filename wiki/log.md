@@ -1219,3 +1219,9 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-27-nanolize-apollo-11-3d-scene-film.md
 - Updated: nano-code2video: Apollo 11 needed manual assembly and polishing; GPU charges extra
+
+## [2026-12-27] ingest | Gamma Data 2027 China game trends
+- Disposition: New
+- Raw: raw/ai-industry/2026-12-25-gamma-data-2027-china-game-trends.md
+- Created: Gamma Data 2027 China game trends
+- Cascade: SoulPlay-27B, Retention design for AI-made casual games, Indie-hits funnel (See Also)
