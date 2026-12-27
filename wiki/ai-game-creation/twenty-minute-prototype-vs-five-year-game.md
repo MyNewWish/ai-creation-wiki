@@ -1,7 +1,7 @@
 # A 20-minute AI prototype is not a five-year game: the SPGP clone row, and a three-prompt recipe for your own idea
 
-> Sources: 黑猫AI炼金工坊 (WeChat), "AI做小游戏20分钟出原型，看清和5年成品的差距（附完整指令）", 2026-12-27
-> Raw: [2026-12-27-spgp-clone-20-minute-prototype-prompts](../../raw/ai-game-creation/2026-12-27-spgp-clone-20-minute-prototype-prompts.md)
+> Sources: 黑猫AI炼金工坊 (WeChat), "AI做小游戏20分钟出原型，看清和5年成品的差距（附完整指令）", 2026-12-27; 露西AI笔记 (WeChat), "AI小游戏开发：游戏能玩，不代表真的好玩", 2026-12-27
+> Raw: [2026-12-27-spgp-clone-20-minute-prototype-prompts](../../raw/ai-game-creation/2026-12-27-spgp-clone-20-minute-prototype-prompts.md); [2026-12-27-playable-is-not-fun-playtest-rules](../../raw/ai-game-creation/2026-12-27-playable-is-not-fun-playtest-rules.md)
 > Updated: 2026-12-27
 
 ## The row
@@ -29,6 +29,16 @@ Use any coding agent (the article uses WorkBuddy) in an **empty folder**, so it 
 - **More than 3 stacked systems breaks things.** Once saves, talent trees and an economy interact, one change breaks three places, and you need someone who can split the code into modules.
 - **Fun is in hand-tuned details.** AI writes a correct collision formula but not the right hit-stop or level pacing; that takes your own playtesting.
 - **Don't clone.** Copying someone else's game, video or art gets taken down and draws a backlash. Use the recipe to test **your own** ideas.
+
+## After the prototype: four playtest rules
+
+A short post from 露西AI笔记 makes the point that **a game being playable doesn't mean it's fun**. Its four rules for testing a prototype with a few players who have never seen it:
+1. **Don't explain.** Watch whether they work out the rules on their own.
+2. **Don't intervene.** Record what they actually do and how they react.
+3. **Find the sticking points.** Tell apart "can't understand", "too hard" and "just bored", because each needs a different fix.
+4. **Change one thing at a time.** Adjust one key variable per round, then test again.
+
+Validate the core mechanic first, and only then add levels, assets and outer systems. Fun is what players feel, not what the developer believes. This is the human check that agent self-tests can't do; compare the not-yet-played-by-a-person note in [Claude Code Game Studios](claude-code-game-studios.md).
 
 ## How this fits the rest of the wiki
 

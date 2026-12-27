@@ -47,3 +47,4 @@ This is the same prove-the-fun-first rule as the [20-minute prototype](twenty-mi
 - [Godogen](godogen.md)
 - [The 20-minute prototype vs the five-year game](twenty-minute-prototype-vs-five-year-game.md)
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md)
+- [The 20-minute prototype vs the five-year game](twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)

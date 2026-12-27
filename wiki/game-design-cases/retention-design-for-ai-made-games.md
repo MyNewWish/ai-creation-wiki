@@ -102,3 +102,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Ten hit Chinese mini-game mechanics](ten-hit-mini-game-mechanics.md): 7-slot tray, 11-level merge ladder, 5 holding holes and other fixed values from ten Douyin/WeChat hits
 - [Gamma Data 2027 China game trends](../ai-industry/gamma-data-2027-china-game-trends.md): 67.04% mostly play old games; tired players switch to in-game casual activities
 - [RimWorld's AI storytellers](rimworld-ai-storyteller.md): a state-reading event director that makes unscripted drama from cheap visuals
+- [The 20-minute prototype vs the five-year game](../ai-game-creation/twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)

@@ -1295,3 +1295,9 @@
 - Raw: raw/ai-game-creation/2026-12-23-ccgs-design-doc-first-cost.md
 - Updated: Claude Code Game Studios (guessed assumptions, shallow self-check, 38 秒 vs 19 分钟 benchmark)
 - Cascade: The 20-minute prototype vs the five-year game
+
+## [2026-12-27] ingest | Playable is not the same as fun (playtest rules)
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-27-playable-is-not-fun-playtest-rules.md
+- Updated: The 20-minute prototype vs the five-year game (four playtest rules)
+- Cascade: 15 open-source projects for making a game alone, Retention design (See Also)
