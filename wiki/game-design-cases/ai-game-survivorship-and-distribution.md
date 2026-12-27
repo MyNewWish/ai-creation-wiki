@@ -2,7 +2,7 @@
 
 > Sources: 云端资源仓 (WeChat), "那个用AI做游戏赚了788万的大学生的成功，其实你只看到了一半", 2026-12-14
 > Raw: [2026-12-14-ai-game-millionaire-student-other-half](../../raw/game-design-cases/2026-12-14-ai-game-millionaire-student-other-half.md); [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md) (comparison figures only)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 

@@ -1174,3 +1174,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-27-gnm-10k-stars-photo-to-3d-face.md
 - Updated: GNM (Google): semantic samplers, 17,821-vertex Head mesh, four Fitter modes, UDIM tile map, predict-only install, untextured-geometry and privacy notes, star count
+
+## [2026-12-27] ingest | Which AI solo game genres sell (follow-up)
+- Disposition: Update
+- Raw: raw/game-design-cases/2026-12-27-which-ai-solo-game-genres-sell.md
+- Updated: 26 genres for solo AI game devs (reality-check section)
+- Cascade: Four platforms for solo AI games, AI game survivorship and distribution (See Also)

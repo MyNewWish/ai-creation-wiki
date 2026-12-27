@@ -1,0 +1,20 @@
+# 一个人用AI做游戏，哪种最有机会卖出去？ (Which genres can a solo AI developer actually sell?)
+
+> Source: https://mp.weixin.qq.com/s/uJsok6JbJkauYueHxVRaEw
+> Collected: 2026-12-27
+> Published: 2026-12-27 (WeChat account AI的岔路口)
+
+> **Note:** The article is the author's copyright and is not reproduced. This excerpt paraphrases the facts the wiki cites in English, keeping names and numbers. It is a follow-up that checks the widely shared 26-genre four-quadrant chart against public sales figures and Steam statistics. Figures are as reported by the article; the wiki did not verify them independently.
+
+## Facts the wiki cites
+
+- In 2026-11 Korean solo developer Min Kim posted the first-week Steam figures for the tower-defence game Slotbound: gross sales about 133 万美元, about 118 万美元 after refunds and tax adjustments (before the platform cut). He said the code was almost entirely written by AI. The one-line idea (spin a slot machine to spawn troops, feed weak troops to strong ones to upgrade them) still took eight months to reach a public demo.
+- The article's view: the chart is roughly right for estimating how hard a demo is, but misleading for guessing what sells, because of two traps.
+- Trap 1, survivorship in the "hard to make, sells" quadrant: Stardew Valley sold over 4100 万 copies by end of 2024, the first version made by one person over about four years; Hollow Knight: Silksong passed 700 万 buyers in late 2025; Lies of P passed 400 万 by 2026-03; Monument Valley 2's 16-person team spent about 226 万美元 on development and 51.6 万美元 on marketing.
+- Chris Zukowski's 2026-01 data on 2025 Steam indie releases (excluding big studios, known IP and some single-language titles), share reaching 1,000 reviews: farming 8.33% (5 of 60), roguelike deckbuilder 5.19% (11 of 212), idle 2.80% (27 of 965), metroidvania 1.12% (3 of 269), soulslike 0.88% (3 of 340).
+- Easy-and-sells is not copy-and-win: Balatro was profitable within an hour and passed 5 million copies by 2025-01 (per the publisher's parent TruFin); Megabonk sold 100 万 in two weeks; Banana drew players with timed Steam collectible drops, which an ordinary clicker can't copy.
+- Trap 2, undifferentiated reskins: in 2014-02 a Guardian journalist counted 293 new iOS games in 24 hours, 95 of them imitating Flappy Bird; Splashy Fish (a fish instead of a bird) did reach the US free top five, but the 96th clone gets no attention.
+- Ledger 1, development-time AI versus runtime AI: AI Dungeon's first version cost about 1 万美元 a day to run and the hosting university stopped it after three days; if the core loop calls a model on every player action, the bill grows with engagement. By contrast Exit 8 (8号出口), a looping subway corridor where you turn back on anomalies, took one developer about half a year of prototyping and three months of development and sold over 300 万 copies worldwide by 2026-09; AI cost is one-off at development, with no model calls at runtime.
+- Ledger 2, if AI is the core loop, give the interaction a clear goal: Uncover the Smoking Gun locks the AI inside case files and evidence (you ask the third question because the second answer had a hole), while free-form chat role-play like Playworlds drifts. Players pay for the thrill of solving, rarely for aimless chat.
+- Multiplayer cold start: Spectre Divide drew about 40 万 players in its first season and still shut down in 2025-03; New World closes on 2027-01-31; 2XKO stops new content development at the end of 2026, keeping only online matches.
+- The article's summary: minimal space plus a strong idea (anomaly horror, survivor-likes, deckbuilders) — cheaper development and zero runtime API cost, try first; goal-driven AI interaction (AI interrogation mystery) — players pay, but budget the API bill; content- and feel-heavy (farming, metroidvania, soulslike) — 1,000-review rates vary widely and cycles take years; reskins and multiplayer competitive — avoid. The author's weekend pick: an Exit-8-style anomaly game squeezed into one lift or corridor, with AI building the loop switch and a dozen subtle anomalies, then test with friends before spending months like Slotbound.

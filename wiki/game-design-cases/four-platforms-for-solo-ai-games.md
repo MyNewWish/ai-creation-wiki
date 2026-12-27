@@ -2,7 +2,7 @@
 
 > Sources: AI的岔路口, 微信小游戏还是Steam？一人公司用AI做游戏，4个平台赚钱账本, 2026-12-18
 > Raw: [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -86,3 +86,4 @@ This article is by a Chinese solo developer who launched two WeChat mini games w
 - [The other half of an AI-game jackpot](ai-game-survivorship-and-distribution.md): survivorship, ad-driven distribution, and what made the Korean student's hit work
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment
 - [2026's indie hits and the funnel behind them](indie-hits-2026-funnel.md): four indies in the top ten of 2026 sales estimates, against 30244 new Steam games
+- [26 genres for solo AI game devs](ai-game-genre-matrix.md): genre chart plus a sales-data reality check (Slotbound, 1,000-review rates by genre)
