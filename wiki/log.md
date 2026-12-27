@@ -1214,3 +1214,8 @@
 - Raw: raw/ai-game-creation/2026-12-27-spgp-clone-20-minute-prototype-prompts.md
 - Created: 20-minute prototype vs five-year game
 - Cascade: Eight-stage AI game workflow, Kitewake GP: Iron Skies, Ten hit Chinese mini-game mechanics (See Also)
+
+## [2026-12-27] ingest | nano-code2video update (Apollo 11 post)
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-27-nanolize-apollo-11-3d-scene-film.md
+- Updated: nano-code2video: Apollo 11 needed manual assembly and polishing; GPU charges extra

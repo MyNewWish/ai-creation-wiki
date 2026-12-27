@@ -1,7 +1,7 @@
 # NVIDIA nanolize and nano-code2video: lean code-built 3D films from a brief (Blender, Three.js, GLSL, C++)
 
-> Sources: NVlabs/nanolize README and nano-code2video SKILL.md, nanolize/code2video-nano README, collected 2026-12-25; 宥歆的AI研究笔记 (WeChat), "英伟达开源了一套专门教AI制作3D视频的Skill", 2026-12-24; 极客之家 (WeChat), "英伟达放大招，一个 Skill 让 Agent 拍出电影级 3D 视频", 2026-12-27
-> Raw: [nanolize-code2video-readme](../../raw/ai-video-creation/nanolize-code2video-readme.md); [2026-12-24-nvidia-nano-code2video-skill](../../raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md); [2026-12-27-nano-code2video-cinematic-3d-skill](../../raw/ai-video-creation/2026-12-27-nano-code2video-cinematic-3d-skill.md)
+> Sources: NVlabs/nanolize README and nano-code2video SKILL.md, nanolize/code2video-nano README, collected 2026-12-25; 宥歆的AI研究笔记 (WeChat), "英伟达开源了一套专门教AI制作3D视频的Skill", 2026-12-24; 极客之家 (WeChat), "英伟达放大招，一个 Skill 让 Agent 拍出电影级 3D 视频", 2026-12-27; Vision科技 (WeChat), "英伟达开源了一种新的AI拍电影方式", 2026-12-27
+> Raw: [nanolize-code2video-readme](../../raw/ai-video-creation/nanolize-code2video-readme.md); [2026-12-24-nvidia-nano-code2video-skill](../../raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md); [2026-12-27-nano-code2video-cinematic-3d-skill](../../raw/ai-video-creation/2026-12-27-nano-code2video-cinematic-3d-skill.md); [2026-12-27-nanolize-apollo-11-3d-scene-film](../../raw/ai-video-creation/2026-12-27-nanolize-apollo-11-3d-scene-film.md)
 > Updated: 2026-12-27
 
 ## Overview
@@ -48,6 +48,8 @@ The README's production table shows what full films cost:
 | Space Elevator | 28s | 1,103 | 1,833 | $1,211.43 | 39.44 |
 | Nano Interstellar | 30s | 761 | 1,039 | $703.72 | 25.40 |
 | The Watchmaker | 15s | 181 | 548 | $358.44 | 25.08 |
+
+**Apollo 11 wasn't one-click.** A second post on the same release notes that the 3 分 52 秒 film still needed **manual assembly and polishing** between agent runs, and that GPU charges come on top of the model bill.
 
 A cheaper example: **The Last Bowl**, 30 seconds of a steaming bowl of wontons, cost 691 美元.
 
