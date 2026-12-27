@@ -103,3 +103,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [Gamma Data 2027 China game trends](../ai-industry/gamma-data-2027-china-game-trends.md): 67.04% mostly play old games; tired players switch to in-game casual activities
 - [RimWorld's AI storytellers](rimworld-ai-storyteller.md): a state-reading event director that makes unscripted drama from cheap visuals
 - [The 20-minute prototype vs the five-year game](../ai-game-creation/twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)
+- [PaperRoute](paperroute.md): subscribers as a weekly health bar, S–C daily grades, perfect days grow tomorrow's route

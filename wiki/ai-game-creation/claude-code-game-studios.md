@@ -108,3 +108,4 @@ For generated art, pair it with an asset pipeline such as those in [AI 3D and mo
 - [OpenGame](opengame.md)
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), a hand-built six-role harness for Unity 6
 - [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice
+- [Mercy Creek](mercy-creek.md): one person + Claude Code, docs-first, screenshot review and a PlayBot that plays every ending

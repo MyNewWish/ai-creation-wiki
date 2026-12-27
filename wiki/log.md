@@ -1317,3 +1317,20 @@
 - Disposition: Update (mostly duplicate of existing coverage)
 - Raw: raw/ai-game-creation/2026-10-16-little-prince-3d-game-ai-workflow-summary.md
 - Updated: Sac's Little Prince (multi-angle scene review, local mesh regeneration)
+
+## [2026-12-27] ingest | Mercy Creek
+- Disposition: New
+- Raw: raw/ai-game-creation/mercy-creek-readme.md
+- Created: Mercy Creek
+- Cascade: Sac's Little Prince, Claude Code Game Studios, 20-minute prototype (See Also)
+
+## [2026-12-27] ingest | PaperRoute
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-27-paperroute-site-and-devlog.md
+- Created: PaperRoute
+- Cascade: Sac's Little Prince, 20-minute prototype, Retention design (See Also)
+
+## [2026-12-27] ingest | Viral AI-made web games (wiki owner's high-quality picks)
+- Disposition: Update
+- Raw: raw/game-design-cases/2026-12-27-gta-browser-game-link.md
+- Updated: Viral AI-made web games (picks table: PaperRoute, Mercy Creek, Little Prince, GTA5-themed game; the last only a redirect page, not checked)

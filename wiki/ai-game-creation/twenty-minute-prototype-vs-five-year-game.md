@@ -55,3 +55,4 @@ Validate the core mechanic first, and only then add levels, assets and outer sys
 - [Ten hit Chinese mini-game mechanics](../game-design-cases/ten-hit-mini-game-mechanics.md)
 - [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice
 - [Claude Code Game Studios](claude-code-game-studios.md): the template trades speed and cost for a design doc and acceptance evidence
+- [PaperRoute](../game-design-cases/paperroute.md) and [Mercy Creek](mercy-creek.md): what the slower, polished end of AI game-making looks like
