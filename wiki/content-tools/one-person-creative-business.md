@@ -2,7 +2,7 @@
 
 > Sources: 星星和时间的朋友们 (WeChat), "油管大神Dan Koe：2027最赚钱的生意", 2026-11-17 (summarising Dan Koe's 2026-11-10 newsletter)
 > Raw: [2026-11-17-dan-koe-one-person-creative-business-2027](../../raw/content-tools/2026-11-17-dan-koe-one-person-creative-business-2027.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -44,3 +44,4 @@ These are the wiki's notes, not Dan Koe's:
 - [CreatorHub](creatorhub.md)
 - [Seven video AI skills](../ai-video-creation/seven-video-ai-skills.md)
 - [The other half of an AI-game jackpot](../game-design-cases/ai-game-survivorship-and-distribution.md)
+- [What drives views on AI cartoon Shorts](ai-cartoon-shorts-views-study.md): 3,098-Short study; channel format and idea explain most of the variance

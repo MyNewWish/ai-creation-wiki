@@ -1180,3 +1180,9 @@
 - Raw: raw/game-design-cases/2026-12-27-which-ai-solo-game-genres-sell.md
 - Updated: 26 genres for solo AI game devs (reality-check section)
 - Cascade: Four platforms for solo AI games, AI game survivorship and distribution (See Also)
+
+## [2026-12-27] ingest | What drives views on AI cartoon Shorts
+- Disposition: New
+- Raw: raw/content-tools/2026-12-07-shorts-stuck-at-1k-views-3098-shorts.md
+- Created: What drives views on AI cartoon Shorts (description-only; transcript needs sign-in)
+- Cascade: One-person creative business, Seven video AI skills (See Also)
