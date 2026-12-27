@@ -1225,3 +1225,9 @@
 - Raw: raw/ai-industry/2026-12-25-gamma-data-2027-china-game-trends.md
 - Created: Gamma Data 2027 China game trends
 - Cascade: SoulPlay-27B, Retention design for AI-made casual games, Indie-hits funnel (See Also)
+
+## [2026-12-27] ingest | Six video plugins for DeepSeek Harness
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-09-deepseek-harness-six-video-plugins.md
+- Created: Six video plugins for DeepSeek Harness (repositories matched by name, unconfirmed)
+- Cascade: dsh-image-gen, DSH Game Studio, What drives views on AI cartoon Shorts (See Also)

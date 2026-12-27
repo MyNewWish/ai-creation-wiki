@@ -2,7 +2,7 @@
 
 > Sources: shanliuling, dsh-image-gen GitHub README (English) and repository metadata, collected 2026-12-22; 开源星探 (WeChat), "1.7K Star！这个开源项目让 DeepSeek Harness 变成了图像工作站！", 2026-11-25
 > Raw: [dsh-image-gen-readme](../../raw/ai-video-creation/dsh-image-gen-readme.md); [2026-11-25-dsh-image-gen-deepseek-harness-image-workstation](../../raw/ai-video-creation/2026-11-25-dsh-image-gen-deepseek-harness-image-workstation.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -56,3 +56,4 @@ Support varies by feature. GIFs need OpenAI or a compatible relay; the ChatGPT-s
 - [Open AI Canvas](open-ai-canvas.md)
 - [Video Canvas](video-canvas.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Six video plugins for DeepSeek Harness](deepseek-harness-video-plugins.md): VideoCut, Remotion, HyperFrames, Generative Media, Seedance Art, Video Use
