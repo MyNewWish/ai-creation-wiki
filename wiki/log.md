@@ -1312,3 +1312,8 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/2026-12-11-awesome-gamedev-skills-79-skills-12-engines.md
 - Updated: Awesome GameDev Agent Skills (Node.js 22.20, skill-budget warning, engines not run in real editors)
+
+## [2026-12-27] ingest | Sac's Little Prince (WeChat summary)
+- Disposition: Update (mostly duplicate of existing coverage)
+- Raw: raw/ai-game-creation/2026-10-16-little-prince-3d-game-ai-workflow-summary.md
+- Updated: Sac's Little Prince (multi-angle scene review, local mesh regeneration)

@@ -1,8 +1,8 @@
 # Sac's Little Prince: AI-assisted 3D game workflow (Tripo → Blender → Unity)
 
-> Sources: Mycelium Protocol (Mushroom Research Blog), 2026-10-19
-> Raw: [2026-10-19-sac-little-prince-ai-3d-game-production-guide](../../raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md)
-> Updated: 2026-12-15
+> Sources: Mycelium Protocol (Mushroom Research Blog), 2026-10-19; momo子讲AI (WeChat), "速:大神公开了小王子3D游戏AI完整构建流程", 2026-10-16
+> Raw: [2026-10-19-sac-little-prince-ai-3d-game-production-guide](../../raw/ai-game-creation/2026-10-19-sac-little-prince-ai-3d-game-production-guide.md); [2026-10-16-little-prince-3d-game-ai-workflow-summary](../../raw/ai-game-creation/2026-10-16-little-prince-3d-game-ai-workflow-summary.md)
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -35,6 +35,10 @@ The blog separates what the creator reported from its own engineering advice. It
 
 The blog treats the model names as the creator's labels, not verified IDs. It advises swapping in tools by capability and recording the versions actually used.
 
+A WeChat summary from momo子讲AI repeats the same tool split. It adds two details from the creator's tutorial:
+- **Scene assembly.** Opus 5.5 drives Blender and Unity to place props from the reference, reviewing the scene from multiple camera angles and correcting differences step by step.
+- **Character fixes.** Textures are generated first, and problem areas of the mesh are regenerated locally rather than redoing the whole character.
+
 ## The blog's engineering recipe
 
 1. **Vertical slice first.** Build one courtyard: the player walks to a watering can, picks it up and waters a flower. Prototype it with cubes and a capsule. Validate the loop before paying for detailed assets. The blog's central point is that inspectable intermediate files make the pipeline reusable: PRD, asset list, bone map and an evidence folder.
@@ -63,4 +67,4 @@ The blog treats the model names as the creator's labels, not verified IDs. It ad
 - [Blender Skills](../ai-3d-and-motion/blender-skills.md)
 - [AI 3D and motion tools compared](../ai-3d-and-motion/ai-3d-and-motion-tools-compared.md)
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), role-split coding agents for Unity 6 mobile games
-- [YI Pose Reference](../ai-3d-and-motion/yi-pose-reference-library.md): 4385 faceless pose images plus copyable pose descriptions for AI image generation
+- [YI Pose Reference](../ai-3d-and-motion/yi-pose-reference-library.md): faceless pose images plus copyable pose descriptions for AI image generation
