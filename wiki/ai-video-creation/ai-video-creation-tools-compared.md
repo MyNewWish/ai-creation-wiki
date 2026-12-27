@@ -76,6 +76,7 @@ Star counts are GitHub's as of collection.
 | [cinecode](cinecode.md) | Skill | MIT | 2600 多 (per article) | Films written in code: one `film.html` rendered in headless Chrome, no video model |
 | [lemo-animi](lemo-animi.md) | Skill/plugin | CC BY-NC 4.0 + extra terms | 几百个 (per article) | One-line stop-motion shorts in eight materials; image sheets cut and moved in code, sample score, frame-pinned review page |
 | [CS Board](cs-board.md) | Local workbench | MIT | 819 | Whiteboard/infographic videos with local voice cloning (IndexTTS 2.5) |
+| [explainer-video](explainer-video.md) | Skill/plugin | MIT | 7021 | 133 Three.js/Canvas templates styled after YouTube explainer channels; edge-tts voice, readcheck QA, 16:9 + 9:16 |
 
 These add two patterns:
 - **Code-drawn animation.** huashu-art-motion, [cinecode](cinecode.md) and Story to Hand-drawn Video render with code (Remotion for the latter; a single headless-Chrome `film.html` for cinecode) instead of a video model. [MotionHarness](motionharness.md), a free 0.1.x tool covered by a WeChat article rather than a README, adds the editing side. Its browser Studio offers preview, a timeline, click-to-mark change requests, version history and export, while the agent edits only the marked part of `src/scene.js`.

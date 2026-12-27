@@ -2,7 +2,7 @@
 
 > Sources: htdt (Alex Ermolov), godogen GitHub README and repository metadata, collected 2026-12-10; AI技能图鉴 (WeChat), 从点子到能玩的小游戏，Godogen 能帮什么忙？, 2026-11-28
 > Raw: [godogen-readme](../../raw/ai-game-creation/godogen-readme.md); [2026-11-28-godogen-from-idea-to-playable-game](../../raw/ai-game-creation/2026-11-28-godogen-from-idea-to-playable-game.md)
-> Updated: 2026-12-21
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -54,3 +54,4 @@ A WeChat walkthrough (AI技能图鉴) follows a small browser game from start to
 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Awesome GameDev Agent Skills](awesome-gamedev-agent-skills.md)
+- [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice

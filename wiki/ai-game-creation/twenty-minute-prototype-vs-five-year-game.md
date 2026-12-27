@@ -43,3 +43,4 @@ Use any coding agent (the article uses WorkBuddy) in an **empty folder**, so it 
 - [Kitewake GP: Iron Skies](../game-design-cases/kitewake-gp-iron-skies.md)
 - [26 genres for solo AI game devs](../game-design-cases/ai-game-genre-matrix.md)
 - [Ten hit Chinese mini-game mechanics](../game-design-cases/ten-hit-mini-game-mechanics.md)
+- [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice

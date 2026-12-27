@@ -2,7 +2,7 @@
 
 > Sources: Donchitos, Claude-Code-Game-Studios GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; 一人AI作坊 (WeChat), "49个游戏代理人帮你开发各种小游戏", 2026-12-15
 > Raw: [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [yiren-ai-zuofang-49-agents](../../raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md)
-> Updated: 2026-12-16
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -99,3 +99,4 @@ For generated art, pair it with an asset pipeline such as those in [AI 3D and mo
 - [OhMyGame](ohmygame.md)
 - [OpenGame](opengame.md)
 - [Kidult Games' six-agent Unity workflow](kidult-games-six-agent-unity-workflow.md), a hand-built six-role harness for Unity 6
+- [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice

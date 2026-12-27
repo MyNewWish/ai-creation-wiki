@@ -1,8 +1,8 @@
 # Universal Modder
 
-> Sources: rehan-remade, universal-modder GitHub README and repository metadata, collected 2026-12-10
-> Raw: [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md)
-> Updated: 2026-12-10
+> Sources: rehan-remade, universal-modder GitHub README and repository metadata, collected 2026-12-10; AI深思智汇 (WeChat), "universal-modder让agent 给 PC 游戏做 MOD", 2026-10-26
+> Raw: [universal-modder-readme](../../raw/ai-game-creation/universal-modder-readme.md); [2026-10-26-universal-modder-ten-step-loop](../../raw/ai-game-creation/2026-10-26-universal-modder-ten-step-loop.md)
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -40,7 +40,29 @@ The agent:
   - **Other paid services:** Sprixen and Voidless.
 - **Requirements.** Git, Python 3.10+ and ffmpeg, plus Blender for 3D-to-sprite renders.
 
+## The full ten-step loop (AI深思智汇 write-up)
+
+A WeChat write-up gives all ten steps of the loop:
+1. search the knowledge base for precedent;
+2. recon the engine and version;
+3. set up a safe lab, backing up saves first;
+4. read the actual code;
+5. build a minimal working slice;
+6. generate art, 3D and sound with fal;
+7. verify in the real game;
+8. record;
+9. package;
+10. write a **field note** for the next agent.
+
+The `knowledge/` folder holds these field notes, pinned to the exact game version and engine facts, so each mod makes the next one easier.
+
+- **Ground rules.** The contribution rules ban game files, decompiled dumps and cheats. You need a game you own.
+- **Size.** The repo is about 34 MB.
+- **Who it suits:** people who own a game and want an agent to take over the repetitive work.
+- **Assets** default to fal (an API key), or local ComfyUI instead.
+
 ## See Also
 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Open source games list](../open-source-games/open-source-games-list.md)
+- [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md)

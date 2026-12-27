@@ -2,7 +2,7 @@
 
 > Sources: hi-godot, godot-ai GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), 2026-12-11
 > Raw: [godot-ai-readme](../../raw/ai-game-creation/godot-ai-readme.md); [ai-yuren-anfogame](../../raw/ai-game-creation/2026-12-11-anfogame-godot-ai-workbench-chat-left-play-right.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -32,3 +32,4 @@ The README claims "21,000+ monthly active installs" and "30M+ tool calls in the 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Unreal Engine Skills for Claude Code](unreal-engine-skills-for-claude-code.md)
 - [Cocos Creator + MCP, stage first](cocos-creator-mcp-stage-first.md): the same editor-driving idea in Cocos
+- [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice

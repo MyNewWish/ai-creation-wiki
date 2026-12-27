@@ -51,3 +51,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
 - [Teaching with the anatomy skill](../interactive-learning/anatomy-interactive-teaching-aids.md): interactive teaching aids built with anatomy, and why the expert still has to check them
 - [What drives views on AI cartoon Shorts](../content-tools/ai-cartoon-shorts-views-study.md): once you can make the Shorts, what moves views
+- [explainer-video](explainer-video.md): 133 YouTube-explainer styles rendered in pure Three.js/Canvas code, 16:9 and 9:16

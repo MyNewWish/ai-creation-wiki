@@ -1,15 +1,15 @@
 # Free repos for a code-built film studio (张林不跟风 and 明见如是 lists)
 
-> Sources: 张林不跟风 (WeChat), "13个免费仓库，做成电影工作室", 2026-11-27; 明见如是 (WeChat), "做 AI 视频的，这 15 个 GitHub 仓库真是挖到宝了！", 2026-11-21
-> Raw: [2026-11-27-13-free-repos-film-studio](../../raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md); [2026-11-21-15-github-repos-for-ai-video](../../raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md)
-> Updated: 2026-12-26
+> Sources: 张林不跟风 (WeChat), "13个免费仓库，做成电影工作室", 2026-11-27; 明见如是 (WeChat), "做 AI 视频的，这 15 个 GitHub 仓库真是挖到宝了！", 2026-11-21; AI拾荒者Alina (WeChat), "最近爆火的 AI 代码视频，都出自这 8 个仓", 2026-10-22; AI赛博搬砖工 (WeChat), "13个开源库喂给Codex，视频才满血", 2026-12-23
+> Raw: [2026-11-27-13-free-repos-film-studio](../../raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md); [2026-11-21-15-github-repos-for-ai-video](../../raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md); [2026-10-22-eight-repos-behind-code-videos](../../raw/ai-video-creation/2026-10-22-eight-repos-behind-code-videos.md); [2026-12-23-13-open-source-libs-for-codex-video](../../raw/ai-video-creation/2026-12-23-13-open-source-libs-for-codex-video.md)
+> Updated: 2026-12-27
 
 ## Overview
 
 Two WeChat accounts posted near-identical lists of free GitHub repositories that together act as a "film studio": an agent writes code, and the code renders video.
 
-- **张林不跟风 (2026-11-27)** posted a picture post of 13 items, one line each, with no links ("仓库名直接在 GitHub 搜就能找到"). Only its text was collected.
-- **明见如是 (2026-11-21)**, published six days earlier, lists 15 repos with GitHub links and star counts. It orders them by the stages of making one film, from "understanding" to "shipping". The author checked the stars themselves and warns that they keep changing and are a reference, not a conclusion.
+- **张林不跟风 (late November)** posted a picture post of 13 items, one line each, with no links ("仓库名直接在 GitHub 搜就能找到"). Only its text was collected.
+- **明见如是 (November)**, published six days earlier, lists 15 repos with GitHub links and star counts. It orders them by the stages of making one film, from "understanding" to "shipping". The author checked the stars themselves and warns that they keep changing and are a reference, not a conclusion.
 
 The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop, Impeccable and Anthropic Skills. 明见如是's advice is to install only the stage you are stuck on, not all 15. Both authors say plainly that not every item is a Claude Code skill: some are prompt collections, some are animation libraries, and some are apps or command-line tools.
 
@@ -48,6 +48,41 @@ The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop,
 - **Unslop.** It hunts the model's default taste: purple gradients, glowing borders, emoji used as icons, shouty copy and uneven spacing. It then iterates toward your product's direction. It understands Next.js, React, Vue, Svelte and Tailwind, and can work from just a live URL.
 - **Impeccable.** It gives four verbs (polish, bolder, critique, audit) plus 62 hard rules that catch the AI look with no model calls and no API key. Unslop edits pages; Impeccable supplies the vocabulary and the checks.
 
+## Two more lists
+
+### The 8 repos behind viral AI code videos (AI拾荒者Alina, October 2026)
+
+This post explains the method behind the "code videos". **No video model is used, and no frame is AI-generated.** The model writes HTML, Canvas and Three.js. A headless browser exports the frames one by one, and FFmpeg assembles them. Even the music and sound effects are written in code. The payoff is control, reusable styles, and re-rendering by changing one line of the prompt instead of re-rolling.
+
+Only five of the eight repos are named in the readable caption. GitHub figures below were collected for this wiki on 2026-12-27 by name match:
+
+| Repo | What the post says | GitHub (name match) |
+|---|---|---|
+| awesome-opus5-5-videos | Biggest collection of viral examples, each with its prompt | yihui-dev, MIT, 18215 stars |
+| lemo-opuscar | Closest to out-of-the-box: install the skill, pick one of 51 styles (later grew to 99, see above) | lemomo-ai, licence NOASSERTION, 33821 stars |
+| pdoom-video | Full source of a lyric music video; renders locally at 4K60 | mexicat/pdoom-video, MIT, 4238 stars |
+| mg-styles-15 | 15 motion-graphics styles, including the music and sound-effect synthesis code | Vincentwei1021/mg-styles-15, MIT, 5122 stars |
+| opus-video-prompts | 18 Chinese prompts to paste into Claude Code | joeseesun/opus-video-prompts, no licence detected, 1476 stars |
+
+Its conclusion is that the barrier is no longer technical. What remains is **choosing topics and taste**.
+
+### 13 open-source libraries to feed Codex (AI赛博搬砖工, December 2026)
+
+This post's thesis is to **use the model as a dispatcher**. The model writes code, calls tools and chains the steps, while open-source libraries do the images, camera, editing and sound. Feed each library's repository to Codex, then call them by stage:
+
+| Stage | Libraries |
+|---|---|
+| Code to video | HyperFrames (HTML/CSS/animation to MP4), Manim (explainer animation), MoviePy (Python cutting and titles) |
+| 3D and VFX | ComfyUI, Three.js, Blender MCP ([MCP for Blender](../ai-3d-and-motion/mcp-for-blender.md)), Wan2.2 (Alibaba's open text/image-to-video model) |
+| Editing | OpenCut, FFmpeg, LosslessCut |
+| Voice and music | Fish Speech (TTS and cloning), Chatterbox (emotion control; the post says it has been unmaintained since 2026 年 8 月, kept as an MIT archive), AudioCraft (MusicGen, AudioGen) |
+
+**Licence warnings from the post.** These were not checked here.
+- **Fish Speech:** a community licence, free for commercial use under 50 万美元 annual revenue. Hosted services are excluded, and the S2-Pro weights are research-only.
+- **AudioCraft:** the code is MIT, but the model weights are **CC-BY-NC 4.0, non-commercial only**.
+
+**First step it recommends:** find the weakest stage of your video and pick 1 to 2 libraries for it. Have Codex install them and render a sample of about 5 seconds, then decide whether to add the next library.
+
 ## Caveats both posts raise
 
 - **Setup is the real cost.** ffmpeg, Python 3.10, Node, Blender and ComfyUI each have dependencies, and local models need a GPU.
@@ -70,3 +105,4 @@ The lists share 12 items. 张林不跟风 adds FFmpeg; 明见如是 adds Unslop,
 - [Astra 3D Studio and a 20-repo open 3D studio stack](../ai-3d-and-motion/astra-3d-studio-and-20-tool-stack.md): the 3D-studio counterpart list
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
 - [Bloodshot (Anomaly)](bloodshot.md): MIT code-first film studio (3D, simulation, editing, sound) built for coding agents
+- [explainer-video](explainer-video.md): 133 YouTube-explainer styles in pure Three.js/Canvas, with readcheck QA

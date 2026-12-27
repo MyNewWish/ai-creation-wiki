@@ -1249,3 +1249,31 @@
 - Raw: raw/ai-coding-agents/2026-12-19-dsh-six-non-coding-plugins.md (pages 4–8 unreadable: blocked image host)
 - Created: DeepSeek Harness beyond coding: six plugins
 - Cascade: Six video plugins for DeepSeek Harness, DSH Game Studio, dsh-image-gen, MCP for Blender (See Also)
+
+## [2026-12-27] ingest | explainer-video
+- Disposition: New
+- Raw: raw/ai-video-creation/explainer-video-readme-excerpt.md; raw/ai-video-creation/2026-12-18-explainer-video-hands-on-limits.md
+- Created: explainer-video
+- Cascade: AI video creation tools compared (row, now 30), Free repos for a code-built film studio, Seven agent skills for explainer video, cinecode, CCTV-style voice mastering
+
+## [2026-12-27] ingest | 15 open-source projects for making a game alone
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-25-solo-game-dev-15-open-source-projects.md
+- Created: 15 open-source projects for making a game alone
+- Cascade: Claude Code Game Studios, Godogen, OpenGame, godot-ai, awesome-gamedev-agent-skills, 20-minute prototype, Universal Modder (See Also)
+
+## [2026-12-27] ingest | Free repos for a code-built film studio (two more lists)
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-10-22-eight-repos-behind-code-videos.md; raw/ai-video-creation/2026-12-23-13-open-source-libs-for-codex-video.md
+- Updated: Free repos for a code-built film studio (8-repo list with GitHub metadata; 13-library dispatcher pipeline with licence warnings)
+
+## [2026-12-27] ingest | RimWorld's AI storytellers
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-26-rimworld-ai-storyteller.md
+- Created: RimWorld's AI storytellers
+- Cascade: Retention design, Which AI solo-game genres sell (See Also)
+
+## [2026-12-27] ingest | Universal Modder (ten-step loop)
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-10-26-universal-modder-ten-step-loop.md
+- Updated: Universal Modder (full ten-step loop, field notes, ground rules)

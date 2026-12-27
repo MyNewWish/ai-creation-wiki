@@ -101,3 +101,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
 - [Ten hit Chinese mini-game mechanics](ten-hit-mini-game-mechanics.md): 7-slot tray, 11-level merge ladder, 5 holding holes and other fixed values from ten Douyin/WeChat hits
 - [Gamma Data 2027 China game trends](../ai-industry/gamma-data-2027-china-game-trends.md): 67.04% mostly play old games; tired players switch to in-game casual activities
+- [RimWorld's AI storytellers](rimworld-ai-storyteller.md): a state-reading event director that makes unscripted drama from cheap visuals

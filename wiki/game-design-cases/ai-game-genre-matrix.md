@@ -73,3 +73,4 @@ The author's weekend pick: an *Exit 8*-style game squeezed into one lift or corr
 - [Grinmoon](grinmoon.md)
 - [Four platforms for solo AI games](four-platforms-for-solo-ai-games.md): where solo AI games are published, incl. Slotbound
 - [Ten hit Chinese mini-game mechanics](ten-hit-mini-game-mechanics.md): 7-slot tray, 11-level merge ladder, 5 holding holes and other fixed values from ten Douyin/WeChat hits
+- [RimWorld's AI storytellers](rimworld-ai-storyteller.md): a state-reading event director that makes unscripted drama from cheap visuals

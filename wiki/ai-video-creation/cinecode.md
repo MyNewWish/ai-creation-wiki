@@ -2,7 +2,7 @@
 
 > Sources: sarpstar, cinecode GitHub README (English edition), collected 2026-12-20; AI开源无界 (WeChat), 又一个神级 Skill：不靠视频模型，一句话让 AI 靠代码渲染出一部动画片, 2026-11-18
 > Raw: [cinecode-readme](../../raw/ai-video-creation/cinecode-readme.md); [2026-11-18-cinecode-skill-renders-animated-films-in-code](../../raw/ai-video-creation/2026-11-18-cinecode-skill-renders-animated-films-in-code.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -82,3 +82,4 @@ A second choice, the purpose, decides the kind of film:
 - [earshot](../speech-and-voice/earshot.md): film and motion SFX rendered in code, plus soundtrack listening
 - [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
 - [NVIDIA nano-code2video](nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons
+- [explainer-video](explainer-video.md): 133 YouTube-explainer styles rendered in pure Three.js/Canvas code, 16:9 and 9:16
