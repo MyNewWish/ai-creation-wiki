@@ -2,7 +2,7 @@
 
 > Sources: cayden970207/nb3-pixel-character-craft README and repository metadata, collected 2026-12-26; 逛逛GitHub (WeChat), "这 10 个新出炉的 GitHub 开源项目，一个比一个有意思", 2026-12-26
 > Raw: [nb3-pixel-character-craft-readme](../../raw/ai-game-creation/nb3-pixel-character-craft-readme.md); [2026-12-26-ten-new-github-projects-roundup](../../raw/ai-coding-agents/2026-12-26-ten-new-github-projects-roundup.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -39,3 +39,4 @@ Pixel sprites are where generic image models fail most: wrong pixel grid, blur, 
 - [Rigby2D](../ai-3d-and-motion/rigby2d.md)
 - [Live2D Forge](../ai-3d-and-motion/live2d-forge.md)
 - [GPT-Ada game-dev lessons](gpt-ada-game-dev-lessons.md)
+- [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md): agent skills for full 2D move sets, maps and single-HTML playable games from one request

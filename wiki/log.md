@@ -1301,3 +1301,9 @@
 - Raw: raw/ai-game-creation/2026-12-27-playable-is-not-fun-playtest-rules.md
 - Updated: The 20-minute prototype vs the five-year game (four playtest rules)
 - Cascade: 15 open-source projects for making a game alone, Retention design (See Also)
+
+## [2026-12-27] ingest | Agent Sprite Forge
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/agent-sprite-forge-readme.md; raw/ai-3d-and-motion/2026-12-26-agent-sprite-forge-one-line-2d-assets.md
+- Created: Agent Sprite Forge
+- Cascade: AI 3D and motion tools compared (row, now 34), PixelFX, Pixel-art games with AI, NB3 pixel character craft, Rigby2D, 15 open-source projects (See Also)

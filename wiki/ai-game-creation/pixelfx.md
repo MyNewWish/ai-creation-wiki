@@ -2,7 +2,7 @@
 
 > Sources: patch-gg, pixelfx GitHub README and repository metadata, collected 2026-12-10
 > Raw: [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -24,3 +24,4 @@ pixelfx (patch-gg/pixelfx, MIT, JavaScript) is a library of **244 pixel-art effe
 
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Making real pixel-art games with AI](pixel-art-games-with-ai.md), eight rules (grid, scaling, palette, light, layers, motion, snapping, numbers)
+- [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md): agent skills for full 2D move sets, maps and single-HTML playable games from one request

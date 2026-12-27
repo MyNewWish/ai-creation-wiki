@@ -48,3 +48,4 @@ This is the same prove-the-fun-first rule as the [20-minute prototype](twenty-mi
 - [The 20-minute prototype vs the five-year game](twenty-minute-prototype-vs-five-year-game.md)
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md)
 - [The 20-minute prototype vs the five-year game](twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)
+- [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md): agent skills for full 2D move sets, maps and single-HTML playable games from one request
