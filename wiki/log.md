@@ -1208,3 +1208,9 @@
 - Raw: raw/game-design-cases/2026-12-27-ten-hit-mini-game-mechanics-recipes.md
 - Created: Ten hit Chinese mini-game mechanics
 - Cascade: 26 genres for solo AI game devs, Retention design for AI-made games, Casual mechanic mashups (See Also)
+
+## [2026-12-27] ingest | 20-minute prototype vs five-year game
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-27-spgp-clone-20-minute-prototype-prompts.md
+- Created: 20-minute prototype vs five-year game
+- Cascade: Eight-stage AI game workflow, Kitewake GP: Iron Skies, Ten hit Chinese mini-game mechanics (See Also)

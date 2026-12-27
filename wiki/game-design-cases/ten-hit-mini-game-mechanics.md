@@ -51,3 +51,4 @@ By the guide's difficulty sorting:
 - [Casual-game mechanic mashups](casual-mechanic-mashups-late-2026.md)
 - [Century Games (点点互动): mass-testing casual games](century-games-casual-horse-racing.md)
 - [Web game monetization platforms](web-game-monetization-platforms.md)
+- [20-minute prototype vs five-year game](../ai-game-creation/twenty-minute-prototype-vs-five-year-game.md): a three-prompt recipe to prototype your own loop, and why not to clone

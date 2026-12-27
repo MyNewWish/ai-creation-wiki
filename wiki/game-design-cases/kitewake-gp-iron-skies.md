@@ -2,7 +2,7 @@
 
 > Sources: 海拥 (WeChat), "仅 68KB 的 3D 美漫空战网页游戏！开源可直玩（附源码）", 2026-12-26
 > Raw: [2026-12-26-kitewake-gp-iron-skies-68kb](../../raw/game-design-cases/2026-12-26-kitewake-gp-iron-skies-68kb.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -36,3 +36,4 @@ These suit AI-built browser games. One self-contained file is easy for an agent 
 - [Community list of model-built browser games](../ai-game-creation/awesome-gpt-6.3-astra-games.md)
 - [Grinmoon](grinmoon.md)
 - [GPT-Ada game-dev lessons](../ai-game-creation/gpt-ada-game-dev-lessons.md)
+- [20-minute prototype vs five-year game](../ai-game-creation/twenty-minute-prototype-vs-five-year-game.md): the SPGP clone row; what a quick one-file prototype is and isn't
