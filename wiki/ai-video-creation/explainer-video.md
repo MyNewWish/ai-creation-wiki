@@ -49,3 +49,4 @@
 - [cinecode](cinecode.md)
 - [huashu-art-motion](huashu-art-motion.md)
 - [CCTV-style voice mastering](../speech-and-voice/cctv-voice-mastering.md): a chain for the weak default voiceover
+- [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop

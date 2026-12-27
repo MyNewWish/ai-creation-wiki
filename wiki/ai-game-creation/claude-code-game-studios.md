@@ -1,7 +1,7 @@
 # Claude Code Game Studios
 
-> Sources: Donchitos, Claude-Code-Game-Studios GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; 一人AI作坊 (WeChat), "49个游戏代理人帮你开发各种小游戏", 2026-12-15
-> Raw: [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [yiren-ai-zuofang-49-agents](../../raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md)
+> Sources: Donchitos, Claude-Code-Game-Studios GitHub README and repository metadata, collected 2026-12-10; AI愚人众 (WeChat), "开源一人游戏工作室三选一", 2026-12-05; 一人AI作坊 (WeChat), "49个游戏代理人帮你开发各种小游戏", 2026-12-15; 阿棠Nora (WeChat), "4.3万+ Star！把Claude Code变成游戏工作室", 2026-12-23
+> Raw: [claude-code-game-studios-readme](../../raw/ai-game-creation/claude-code-game-studios-readme.md); [ai-yuren-three-way-pick](../../raw/ai-game-creation/2026-12-05-open-source-one-person-game-studio-three-way-pick.md); [yiren-ai-zuofang-49-agents](../../raw/ai-game-creation/2026-12-15-49-game-agents-claude-code-game-studios.md); [atang-nora-design-doc-first-cost](../../raw/ai-game-creation/2026-12-23-ccgs-design-doc-first-cost.md)
 > Updated: 2026-12-27
 
 ## Overview
@@ -21,7 +21,15 @@ After that you can:
 - **Grow it into a Vite + TypeScript project,** adding one feature per sitting with a seeded replay after each.
 - **Finish it** with `/cut`.
 
-A vague idea such as "a racing game" first gets two or three one-line pitches to pick from. At around nine stories or features it offers to switch to studio mode (一人AI作坊, 2026-12-15).
+A vague idea such as "a racing game" first gets two or three one-line pitches to pick from. At around nine stories or features it offers to switch to studio mode (一人AI作坊).
+
+## Cost and speed vs bare Claude Code (阿棠Nora)
+
+A WeChat review walks through a Frogger-style road-crossing game. The template fills in controls, visuals and selling points from one idea, and marks its assumptions as **guessed** for you to confirm (arrow-key grid hops, keys 1 to 4 to switch seasons). It then generates an engine-free HTML prototype with code-drawn sprites and a self-check report linking evidence screenshots.
+
+- **The self-check is shallow.** It catches hard failures (won't open, a missing button), not feel or traffic fairness. Hence "Not yet played by a person".
+- **The cost gap.** An unnamed benchmark the review cites built the same small game in **38 秒 for about 0.15 美元** with bare Claude Code, and in **19 分钟 for about 5 美元** with the template. The extra goes to the design doc, task breakdown and acceptance screenshots.
+- **The review's rule.** To test a small idea in ten minutes, just have the AI write code. If you'll polish a system for weeks and fear forgetting early decisions, the template pays off.
 
 ## Studio mode
 
@@ -50,7 +58,7 @@ The README reports its own limited testing:
 - **Rigor levels.** In the README's own comparison, `minimal` (the default) wrote 1 document (the one-page brief) before coding, taking 0 min. `standard` wrote 30 documents and took 58 min. Both games ran and passed tests, but two blind reviewers and a human playtest ranked the `standard` build last: the extra 29 documents bought traceability, not fun. `system_overrides` raises the rigor for a single system. Any visible change still needs the game launched, looked at, and a screenshot kept in `production/qa/evidence/`, even under `minimal`.
 - A third-party review (AI愚人众, 2026-12-05) cites another README comparison: the same requirement was built as four games at different levels of rigour. The version that wrote 30 documents before starting was ranked last by two blind reviewers and one human playtest, which is why the default is the lightest level.
 
-## Roster and command catalog (一人AI作坊, 2026-12-15)
+## Roster and command catalog (一人AI作坊)
 
 The article names all 49 agents and all 75 commands, in five agent groups and eight command groups. It says the command groups are the official categories from `studio-tests/catalog.yaml`.
 
@@ -75,7 +83,7 @@ The article counts art-director as a director. The README's model note names onl
 | Team orchestration | 9 | `/team-combat`, `/team-audio`, `/team-release`, `/team-qa` |
 | Everyday tasks | 28 | `/prototype`, `/next-step`, `/setup-engine`, `/asset-spec`, `/hotfix`, `/day-one-patch` |
 
-## What it does not generate (一人AI作坊, 2026-12-15)
+## What it does not generate (一人AI作坊)
 
 - **No generation APIs.** The core work (code, design, tests, release) needs no image or video API.
 - **Images:** `/asset-spec` writes no images. It writes a prompt per asset (shape language, palette, composition, exclusions), which you paste into Midjourney, Stable Diffusion or a similar tool and pay for there. The project lists calling image APIs as future work. Its plan is to read any API key from an environment variable, never from project config, but none of that code exists yet.

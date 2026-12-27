@@ -103,3 +103,4 @@ Judge it by **time saved per week, the share of useful deliveries, and the value
 - [Alma](alma.md)
 - [OpenBot (CopilotKit)](openbot.md)
 - [What drives views on AI cartoon Shorts](../content-tools/ai-cartoon-shorts-views-study.md)
+- [Archify](../content-tools/archify.md): agent skill for interactive, editable HTML diagrams (10 types, Shift+E edit, repo diagnosis)

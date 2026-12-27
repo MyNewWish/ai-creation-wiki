@@ -50,3 +50,4 @@ The post notes that the Oh-My-DSH directory then listed 2,138 curated plugins. S
 - [dsh-image-gen](../ai-video-creation/dsh-image-gen.md)
 - [MCP for Blender](../ai-3d-and-motion/mcp-for-blender.md)
 - [Open-source Skydive alternatives](skydive-open-source-alternatives.md)
+- [Archify](../content-tools/archify.md): agent skill for interactive, editable HTML diagrams (10 types, Shift+E edit, repo diagnosis)

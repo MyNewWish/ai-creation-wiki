@@ -34,3 +34,4 @@ The post's real point is to **chain the tools into a workflow**: topic, producti
 - [OpenMontage](openmontage.md)
 - [Seven agent skills for explainer and motion video](seven-video-ai-skills.md)
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games
+- [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop

@@ -106,3 +106,4 @@ This post's thesis is to **use the model as a dispatcher**. The model writes cod
 - [cinecode](cinecode.md): agent skill that renders whole films from one code page, no video model
 - [Bloodshot (Anomaly)](bloodshot.md): MIT code-first film studio (3D, simulation, editing, sound) built for coding agents
 - [explainer-video](explainer-video.md): 133 YouTube-explainer styles in pure Three.js/Canvas, with readcheck QA
+- [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop

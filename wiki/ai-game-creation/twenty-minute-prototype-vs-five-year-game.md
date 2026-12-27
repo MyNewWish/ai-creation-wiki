@@ -44,3 +44,4 @@ Use any coding agent (the article uses WorkBuddy) in an **empty folder**, so it 
 - [26 genres for solo AI game devs](../game-design-cases/ai-game-genre-matrix.md)
 - [Ten hit Chinese mini-game mechanics](../game-design-cases/ten-hit-mini-game-mechanics.md)
 - [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice
+- [Claude Code Game Studios](claude-code-game-studios.md): the template trades speed and cost for a design doc and acceptance evidence

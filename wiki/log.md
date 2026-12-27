@@ -1277,3 +1277,21 @@
 - Disposition: Update
 - Raw: raw/ai-game-creation/2026-10-26-universal-modder-ten-step-loop.md
 - Updated: Universal Modder (full ten-step loop, field notes, ground rules)
+
+## [2026-12-27] ingest | video-use
+- Disposition: New
+- Raw: raw/ai-video-creation/video-use-readme.md; raw/ai-video-creation/2026-10-16-video-use-read-not-watch.md
+- Created: video-use
+- Cascade: AI video creation tools compared (row, now 31), Six video plugins for DeepSeek Harness, Free repos for a code-built film studio, explainer-video
+
+## [2026-12-27] ingest | Archify
+- Disposition: New
+- Raw: raw/content-tools/archify-readme-excerpt.md; raw/content-tools/2026-12-26-archify-114k-stars-diagram-skill.md
+- Created: Archify
+- Cascade: DeepSeek Harness beyond coding, Always-on AI employee guide (See Also)
+
+## [2026-12-27] ingest | Claude Code Game Studios (cost vs bare Claude Code)
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-23-ccgs-design-doc-first-cost.md
+- Updated: Claude Code Game Studios (guessed assumptions, shallow self-check, 38 秒 vs 19 分钟 benchmark)
+- Cascade: The 20-minute prototype vs the five-year game
