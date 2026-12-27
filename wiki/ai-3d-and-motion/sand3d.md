@@ -1,8 +1,8 @@
 # sand3d (Sandflow): 3D models as short Python programs for LLMs
 
 > Sources: Sandflow-ai, sand3d GitHub README, collected 2026-12-19; 一页科学课 (WeChat), 100K 3D 模型开源随便用，而且它是用代码实现！, 2026-11-10; Github开源项目 (WeChat), "Sand3D 开源 10 万个代码生成的 3D 模型，AI 建模终于有了个素材库", 2026-11-13
-> Raw: [sand3d-readme](../../raw/ai-3d-and-motion/sand3d-readme.md); [2026-11-10-sand3d-100k-3d-models-as-code](../../raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md); [2026-11-13-sand3d-100k-code-built-models-asset-library](../../raw/ai-3d-and-motion/2026-11-13-sand3d-100k-code-built-models-asset-library.md)
-> Updated: 2026-12-22
+> Raw: [sand3d-readme](../../raw/ai-3d-and-motion/sand3d-readme.md); [2026-11-10-sand3d-100k-3d-models-as-code](../../raw/ai-3d-and-motion/2026-11-10-sand3d-100k-3d-models-as-code.md); [2026-11-13-sand3d-100k-code-built-models-asset-library](../../raw/ai-3d-and-motion/2026-11-13-sand3d-100k-code-built-models-asset-library.md); [2026-12-24-sand3d-washing-machine-codex-edit](../../raw/ai-3d-and-motion/2026-12-24-sand3d-washing-machine-codex-edit.md)
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -68,6 +68,17 @@ At collection (2026-12-22) the repo had 2835 stars. Two companion repos from San
 
 - **comfyui-dust** (144 stars): in ComfyUI, an image or text becomes an editable sand3d program, executed into a GLB.
 - **sandflow-evals**: an evaluation harness for 3D code-generation models.
+
+## Hands-on: why code beats a mesh for edits
+
+A reviewer gave Codex the README's front-loading washing machine with an instruction: make the door bigger, but keep the handle 4 cm from the door edge.
+- **The edit.** Codex changed **one parameter**, the door diameter from 48 cm to 52 cm, and regenerated in Blender. The handle and the hinge on the other side each moved out 2 cm, and the handle stayed 4 cm from the edge.
+- **Why it worked.** The code defines the handle's position as *door radius minus 4 cm*. Measuring the old mesh would have given a fixed 20 cm from the centre, which would leave the handle 6 cm from the edge after the swap. **Design rules live in the code**, so ten more sizes keep the same relationships.
+- **Joints move the right parts.** Closing the door from 92° to 30° rotated the frame, glass and handle together by 62°. The body, the drum and a drawer pulled out 12 cm stayed put.
+- **Exports carry joints, not animation.** Each GLB had 4 joints but **0 animation clips**. The hinge direction and the 143° limit are stored, but the motion when a player clicks has to be built in the game engine. The URDF export also records the drawer's 20 cm maximum, for robot simulation.
+- **One snag.** Blender raised an error on exit; moving the cleanup step earlier fixed it with identical results.
+
+For game designers, the reviewer's idea is a puzzle that hides a key in that half-open detergent drawer. Browse models with **Sand3D Explorer** on Hugging Face, and check each source asset's licence and attribution before commercial use.
 
 ## Caveats
 

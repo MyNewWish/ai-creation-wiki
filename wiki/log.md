@@ -1197,3 +1197,8 @@
 - Disposition: Update
 - Raw: raw/ai-video-creation/2026-12-27-nano-code2video-cinematic-3d-skill.md
 - Updated: nano-code2video: 17-run benchmark (15 unattended, ~2 h per 10 s clip, 98% cache hits), 126 photorealism checks none passed, The Last Bowl cost, Rally in the Rain background, nanolize 1318 checks, star count
+
+## [2026-12-27] ingest | sand3d update (washing-machine edit test)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-24-sand3d-washing-machine-codex-edit.md
+- Updated: sand3d: hands-on section (one-parameter door resize keeps the handle rule, joint rotation, GLB has joints but no animation clips, URDF limits, Sand3D Explorer)
