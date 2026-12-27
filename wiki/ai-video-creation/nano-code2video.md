@@ -1,8 +1,8 @@
 # NVIDIA nanolize and nano-code2video: lean code-built 3D films from a brief (Blender, Three.js, GLSL, C++)
 
-> Sources: NVlabs/nanolize README and nano-code2video SKILL.md, nanolize/code2video-nano README, collected 2026-12-25; 宥歆的AI研究笔记 (WeChat), "英伟达开源了一套专门教AI制作3D视频的Skill", 2026-12-24
-> Raw: [nanolize-code2video-readme](../../raw/ai-video-creation/nanolize-code2video-readme.md); [2026-12-24-nvidia-nano-code2video-skill](../../raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md)
-> Updated: 2026-12-26
+> Sources: NVlabs/nanolize README and nano-code2video SKILL.md, nanolize/code2video-nano README, collected 2026-12-25; 宥歆的AI研究笔记 (WeChat), "英伟达开源了一套专门教AI制作3D视频的Skill", 2026-12-24; 极客之家 (WeChat), "英伟达放大招，一个 Skill 让 Agent 拍出电影级 3D 视频", 2026-12-27
+> Raw: [nanolize-code2video-readme](../../raw/ai-video-creation/nanolize-code2video-readme.md); [2026-12-24-nvidia-nano-code2video-skill](../../raw/ai-video-creation/2026-12-24-nvidia-nano-code2video-skill.md); [2026-12-27-nano-code2video-cinematic-3d-skill](../../raw/ai-video-creation/2026-12-27-nano-code2video-cinematic-3d-skill.md)
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -14,7 +14,7 @@
 | **nano-code2video harness** | many agents build Blender scenes, compare shots and render the film on a Linux Slurm GPU cluster |
 | **nano-coding skill + nanolize CLI/plugin** | general lean-code skill, plus a tool that rewrites an existing repo smaller and verifies chosen behaviours are preserved |
 
-**Status at collection:** 3008 stars, 219 forks, created 2026-12-04, last push 2026-12-25. There's a technical report on arXiv. Supported clients are Claude Code, Codex, Cursor and Gemini / Antigravity.
+**Status at collection:** 3008 stars (3995 at a later check), 219 forks, created 2026-12-04, last push 2026-12-25. There's a technical report on arXiv. Supported clients are Claude Code, Codex, Cursor and Gemini / Antigravity.
 
 **Why it matters compared with video models:** as with [CineCode](cinecode.md) and [Cinetic](cinetic.md), you get **the source as well as the MP4**. Unlike output from Seedance or Kling, you can change the camera, switch day to night, or swap a product's colour, background or logo, then re-render, and keep every version in Git. The WeChat post pitches this for paid ad, product-film and 3D animation work.
 
@@ -49,11 +49,24 @@ The README's production table shows what full films cost:
 | Nano Interstellar | 30s | 761 | 1,039 | $703.72 | 25.40 |
 | The Watchmaker | 15s | 181 | 548 | $358.44 | 25.08 |
 
+A cheaper example: **The Last Bowl**, 30 seconds of a steaming bowl of wontons, cost 691 美元.
+
+**Rally in the Rain** recreates the rally demo OpenAI showed with GPT-Ada, a model that hasn't been released. 515 agents ran for 33 hours, building the whole car in Blender from the chassis up, with simulated tyre physics and wipers clearing mud from the windscreen. The comparison with GPT-Ada's demo is the authors' own claim; the original is on the project page for you to judge.
+
 Model cost uses historical rates and excludes GPU charges. **Read it as a ceiling, not a recipe.** A fully autonomous multi-agent film can run into thousands of dollars. The single-agent skill is the practical entry point.
+
+## Benchmark: what a 10-second clip costs
+
+A later article cites NVIDIA's benchmark page. It covers four briefs (a pocket-watch close-up, a six-axis robot arm, a forklift follow shot and a steam train at dawn) and **17 full runs**, each 10 s at 960×540 with sound.
+- **Reliability:** 15 of the 17 ran with **no human intervention**. One failed, and one needed a person to step in.
+- **Time and tokens:** each completed clip averaged **two hours** and 1.8 亿 Codex input tokens, about 1800 万 tokens per second of 540p video. 98% were **cache hits**, so the real bill is much lower than the raw count suggests.
+- **Rendering:** under one H100 GPU hour per clip.
+
+**Limits:** NVIDIA's own limitations document reports **126 photorealism checks, none passed**. The output looks clearly 3D-rendered. It suits product demos, explainer animation and title sequences, not live-action drama. At two hours per 10-second clip, it's a workflow for editable, versioned films, not fast commercial output.
 
 ## nanolize for existing repos
 
-Beyond video, the `nanolize` CLI and Claude Code / Codex plugin rewrite an existing repository leaner. It works in an isolated worktree, leaves your branch untouched and verifies the behaviours you chose to keep. With `product=video` it checks that the rendered video matches visually and the audio is bit-identical. NVIDIA reports 23 repositories rewritten across seven languages, averaging 45.3% fewer tokens on 9 Python benchmarks.
+Beyond video, the `nanolize` CLI and Claude Code / Codex plugin rewrite an existing repository leaner. It works in an isolated worktree, leaves your branch untouched and verifies the behaviours you chose to keep. With `product=video` it checks that the rendered video matches visually and the audio is bit-identical. NVIDIA reports 23 repositories rewritten across seven languages (including requests, click and tqdm, passing all 1318 behaviour checks), averaging 45.3% fewer tokens on 9 Python benchmarks.
 
 ## Practical path
 

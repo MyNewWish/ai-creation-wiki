@@ -1192,3 +1192,8 @@
 - Raw: raw/ai-3d-and-motion/meshflow-readme-excerpt.md (excerpt: FAIR Noncommercial Research License)
 - Created: MeshFlow
 - Cascade: AI 3D and motion tools compared (row; now thirty-three), TRELLIS.2, Image-to-3D model quick pick, Blender skills (See Also)
+
+## [2026-12-27] ingest | nano-code2video update
+- Disposition: Update
+- Raw: raw/ai-video-creation/2026-12-27-nano-code2video-cinematic-3d-skill.md
+- Updated: nano-code2video: 17-run benchmark (15 unattended, ~2 h per 10 s clip, 98% cache hits), 126 photorealism checks none passed, The Last Bowl cost, Rally in the Rain background, nanolize 1318 checks, star count
