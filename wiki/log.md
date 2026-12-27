@@ -1202,3 +1202,9 @@
 - Disposition: Update
 - Raw: raw/ai-3d-and-motion/2026-12-24-sand3d-washing-machine-codex-edit.md
 - Updated: sand3d: hands-on section (one-parameter door resize keeps the handle rule, joint rotation, GLB has joints but no animation clips, URDF limits, Sand3D Explorer)
+
+## [2026-12-27] ingest | Ten hit Chinese mini-game mechanics
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-27-ten-hit-mini-game-mechanics-recipes.md
+- Created: Ten hit Chinese mini-game mechanics
+- Cascade: 26 genres for solo AI game devs, Retention design for AI-made games, Casual mechanic mashups (See Also)

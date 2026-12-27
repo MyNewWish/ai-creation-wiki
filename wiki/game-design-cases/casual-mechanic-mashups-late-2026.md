@@ -2,7 +2,7 @@
 
 > Sources: GAME游意思 (WeChat), 【一周游语Vol.168】Smash Fest-like继续衍生各种创意新游挪车、货柜、Block Out、打砖块迎来全新组合……, 2026-11-27
 > Raw: [2026-11-27-weekly-casual-games-vol-168-smash-fest-likes](../../raw/game-design-cases/2026-11-27-weekly-casual-games-vol-168-smash-fest-likes.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -46,3 +46,4 @@ None of these games is AI-made. The page is here as a reference for the mechanic
 - [Dear Passengers (FLEXUS Games)](dear-passengers.md): co-op physics game's Android UA breakdown
 - [Overseas new mobile games to watch, No.4](overseas-new-mobile-games-no4.md): 17 prototypes (Probably Stolen, BidKing, Match Around…) and the lesson in each
 - [《异环星球》](yihuan-planet.md): factory + bug-defence mini-program game; a two-mode turret unit, slot-free emergency resupply, staged base collapse
+- [Ten hit Chinese mini-game mechanics](ten-hit-mini-game-mechanics.md): 7-slot tray, 11-level merge ladder, 5 holding holes and other fixed values from ten Douyin/WeChat hits
