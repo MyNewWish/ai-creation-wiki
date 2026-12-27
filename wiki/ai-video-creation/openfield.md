@@ -2,7 +2,7 @@
 
 > Sources: AI Power Grid, openfield GitHub README and repository metadata, collected 2026-12-10
 > Raw: [openfield-readme](../../raw/ai-video-creation/openfield-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -49,3 +49,4 @@ The app code is MIT. Model weights keep their own terms, listed in MODELS.md. Th
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [IV Studio](iv-studio.md)
 - [MiniMax H3](minimax-h3.md)
+- [NVAI-open](nvai-open.md): MIT local studio for Windows and Mac with character cards, image→3D and an MCP server
