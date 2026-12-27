@@ -2,7 +2,7 @@
 
 > Sources: 六叔记事 (WeChat), "不用学 Blender：3 个项目把「图变 3D」拆", 2026-11-21
 > Raw: [2026-11-21-image-to-3d-triposr-trellis-hunyuan3d](../../raw/ai-3d-and-motion/2026-11-21-image-to-3d-triposr-trellis-hunyuan3d.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -45,3 +45,4 @@ The post's advice: get **one** tool working on a clean product photo with a whit
 - [img2threejs](img2threejs.md)
 - [OOOSplat](ooosplat.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [MeshFlow](meshflow.md): post-step from dense AI mesh to artist-like topology (non-commercial)

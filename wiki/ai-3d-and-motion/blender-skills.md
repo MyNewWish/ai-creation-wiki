@@ -2,7 +2,7 @@
 
 > Sources: arjun988, blender-skills GitHub README and repository metadata, collected 2026-12-10; 晚风逐云开 (WeChat), "Blender AI 建模免费开源方案：94 个技能，给独立开发者一支随叫随到的美术团队", 2026-11-18
 > Raw: [blender-skills-readme](../../raw/ai-3d-and-motion/blender-skills-readme.md); [2026-11-18-blender-skills-94-skills-tech-art-team](../../raw/ai-3d-and-motion/2026-11-18-blender-skills-94-skills-tech-art-team.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-27
 
 ## Overview
 
@@ -68,3 +68,4 @@ A WeChat article aimed at indie developers argues that once AI writes the code, 
 - [NVIDIA nano-code2video](../ai-video-creation/nano-code2video.md): lean-code skill for agent-made 3D films (Blender, Three.js, GLSL, C++); 68.7% fewer tokens in NVIDIA's 23 comparisons
 - [MCP for Blender](mcp-for-blender.md): the community agent-to-Blender bridge (formerly blender-mcp, GPL-3.0 from v2.4.0) with visual self-checks
 - [LEGO-Anything (UMD + AWS)](lego-anything.md): measured checks, protected objects and rollback for agent Blender edits
+- [MeshFlow](meshflow.md): research model for artist-like retopology from dense geometry (non-commercial)

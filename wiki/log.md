@@ -1186,3 +1186,9 @@
 - Raw: raw/content-tools/2026-12-07-shorts-stuck-at-1k-views-3098-shorts.md
 - Created: What drives views on AI cartoon Shorts (description-only; transcript needs sign-in)
 - Cascade: One-person creative business, Seven video AI skills (See Also)
+
+## [2026-12-27] ingest | MeshFlow (Meta AI + HKUST)
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/meshflow-readme-excerpt.md (excerpt: FAIR Noncommercial Research License)
+- Created: MeshFlow
+- Cascade: AI 3D and motion tools compared (row; now thirty-three), TRELLIS.2, Image-to-3D model quick pick, Blender skills (See Also)
