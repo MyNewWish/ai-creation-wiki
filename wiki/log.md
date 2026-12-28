@@ -1334,3 +1334,9 @@
 - Disposition: Update
 - Raw: raw/game-design-cases/2026-12-27-gta-browser-game-link.md
 - Updated: Viral AI-made web games (picks table: PaperRoute, Mercy Creek, Little Prince, GTA5-themed game; the last only a redirect page, not checked)
+
+## [2026-12-28] ingest | Local short-film pipeline on one 16 GB GPU
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-27-local-16gb-h3-zimage-cosyvoice2-pipeline.md
+- Created: Local short-film pipeline on one 16 GB GPU
+- Cascade: MiniMax H3, FreeVideo, LiveVAE, NVAI-open, IV Studio, Four open TTS models tested (See Also)

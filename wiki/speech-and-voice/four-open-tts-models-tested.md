@@ -2,7 +2,7 @@
 
 > Sources: 第N个Rocky (WeChat), "我实测了4款开源TTS模型，终于知道什么场景下该选择哪款模型了", 2026-12-23
 > Raw: [2026-12-23-four-open-tts-models-hands-on-3090](../../raw/speech-and-voice/2026-12-23-four-open-tts-models-hands-on-3090.md)
-> Updated: 2026-12-25
+> Updated: 2026-12-28
 
 ## Overview
 
@@ -71,3 +71,4 @@ The author's acid test for a patch: **play it between the original sentences bef
 - [ZONOS3-Small](zonos3-small.md)
 - [talkinghead](../ai-video-creation/talkinghead.md): photo + speech → lip-synced talking video
 - [MiniMax H3](../ai-video-creation/minimax-h3.md)
+- [Local short-film pipeline on one 16 GB GPU](../ai-video-creation/local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time

@@ -2,7 +2,7 @@
 
 > Sources: Mantux775/NVAI-open README (v1.12.4), collected 2026-12-27; 如此才是 (WeChat), "Mac本地AI创作工作室：图像、视频、配音和音乐", 2026-11-17
 > Raw: [nvai-open-readme-excerpt](../../raw/ai-video-creation/nvai-open-readme-excerpt.md); [2026-11-17-nvai-open-mac-local-studio](../../raw/ai-video-creation/2026-11-17-nvai-open-mac-local-studio.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-28
 
 ## Overview
 
@@ -48,3 +48,4 @@ The README's cost pitch: a 15-minute film costs about €4 of electricity locall
 - [Openfield](openfield.md)
 - [MiniMax H3](minimax-h3.md)
 - [Agnes Video Generator](agnes-video-generator.md)
+- [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time

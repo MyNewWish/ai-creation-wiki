@@ -2,7 +2,7 @@
 
 > Sources: Infinite Variance / Hollis Organization Inc, hollisorg/iv-studio GitHub README and repository metadata, collected 2026-12-10
 > Raw: [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md)
-> Updated: 2026-12-10
+> Updated: 2026-12-28
 
 ## Overview
 
@@ -55,3 +55,4 @@ IV Studio (hollisorg/iv-studio, MIT, JavaScript/Electron) is a free desktop app 
 - [MiniMax H3](minimax-h3.md)
 - [FreeVideo](freevideo.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time

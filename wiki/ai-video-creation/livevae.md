@@ -2,7 +2,7 @@
 
 > Sources: MeiGen-AI/LiveVAE Hugging Face model card and code repository metadata, collected 2026-12-26; 产品经理逛世界 / closerAI (WeChat), "提速13.4倍还不改模型？…minimaxH3视频生成VAE，终于迎来“流式外挂”", 2026-12-26
 > Raw: [livevae-model-card-excerpt](../../raw/ai-video-creation/livevae-model-card-excerpt.md); [2026-12-26-livevae-comfyui-h3-streaming-vae](../../raw/ai-video-creation/2026-12-26-livevae-comfyui-h3-streaming-vae.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-28
 
 ## Overview
 
@@ -49,3 +49,4 @@ So use it for drafts and long or high-resolution runs where speed and memory mat
 - [FreeVideo](freevideo.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [Loxi-Edit](loxi-edit.md): streaming character replacement that also fights VAE latency
+- [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time

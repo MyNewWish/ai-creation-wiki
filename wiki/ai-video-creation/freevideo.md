@@ -2,7 +2,7 @@
 
 > Sources: FlashML-org, FreeVideo GitHub README and repository metadata, collected 2026-12-10
 > Raw: [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-28
 
 ## Overview
 
@@ -36,3 +36,4 @@ The code is Apache-2.0. The **model weights** fall under the MiniMax H3 Communit
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [LiveVAE](livevae.md): streaming drop-in VAE for MiniMax H3 / Wan2.2, constant memory on long clips
 - [Agnes Video Generator](agnes-video-generator.md): MIT self-hosted pipeline on free Agnes cloud models when you have no GPU
+- [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time
