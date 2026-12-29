@@ -2,7 +2,7 @@
 
 > Sources: Florian说AI (WeChat), "如何拥有一个24小时主动工作的AI员工？", 2026-12-24 (12-page image guide, crediting LangChain's always-on agent pattern)
 > Raw: [2026-12-24-always-on-ai-employee-12-page-guide](../../raw/ai-coding-agents/2026-12-24-always-on-ai-employee-12-page-guide.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-29
 
 ## Overview
 
@@ -104,3 +104,4 @@ Judge it by **time saved per week, the share of useful deliveries, and the value
 - [OpenBot (CopilotKit)](openbot.md)
 - [What drives views on AI cartoon Shorts](../content-tools/ai-cartoon-shorts-views-study.md)
 - [Archify](../content-tools/archify.md): agent skill for interactive, editable HTML diagrams (10 types, Shift+E edit, repo diagnosis)
+- [dsh-im](dsh-im.md): control DeepSeek Harness from WeChat, Feishu, DingTalk, Slack, Telegram and more; approvals and /steer in chat

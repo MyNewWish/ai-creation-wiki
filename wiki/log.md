@@ -1340,3 +1340,9 @@
 - Raw: raw/ai-video-creation/2026-12-27-local-16gb-h3-zimage-cosyvoice2-pipeline.md
 - Created: Local short-film pipeline on one 16 GB GPU
 - Cascade: MiniMax H3, FreeVideo, LiveVAE, NVAI-open, IV Studio, Four open TTS models tested (See Also)
+
+## [2026-12-29] ingest | dsh-im
+- Disposition: New
+- Raw: raw/ai-coding-agents/2026-12-29-dsh-im-chat-apps-remote-control.md
+- Created: dsh-im
+- Cascade: DeepSeek Harness beyond coding, Always-on AI employee guide, Alma, Six video plugins for DeepSeek Harness (See Also)

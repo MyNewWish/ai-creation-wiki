@@ -2,7 +2,7 @@
 
 > Sources: AI技能大师 (WeChat), "DSH的6种用法，看过都会用！！", 2026-12-19 (9-page image post; pages 1–3 and 9 read); GitHub metadata for name-matched repositories, collected 2026-12-27
 > Raw: [2026-12-19-dsh-six-non-coding-plugins](../../raw/ai-coding-agents/2026-12-19-dsh-six-non-coding-plugins.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-29
 
 ## Overview
 
@@ -51,3 +51,4 @@ The post notes that the Oh-My-DSH directory then listed 2,138 curated plugins. S
 - [MCP for Blender](../ai-3d-and-motion/mcp-for-blender.md)
 - [Open-source Skydive alternatives](skydive-open-source-alternatives.md)
 - [Archify](../content-tools/archify.md): agent skill for interactive, editable HTML diagrams (10 types, Shift+E edit, repo diagnosis)
+- [dsh-im](dsh-im.md): control DeepSeek Harness from WeChat, Feishu, DingTalk, Slack, Telegram and more; approvals and /steer in chat
