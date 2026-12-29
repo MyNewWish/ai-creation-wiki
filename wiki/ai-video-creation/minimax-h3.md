@@ -2,7 +2,7 @@
 
 > Sources: hollisorg/iv-studio README; FlashML-org/FreeVideo README; shijue-aid/aid-studio README; AIPowerGrid/openfield README, all collected 2026-12-10
 > Raw: [iv-studio-readme](../../raw/ai-video-creation/iv-studio-readme.md); [freevideo-readme](../../raw/ai-video-creation/freevideo-readme.md); [aid-studio-readme](../../raw/ai-video-creation/aid-studio-readme.md); [openfield-readme](../../raw/ai-video-creation/openfield-readme.md)
-> Updated: 2026-12-28
+> Updated: 2026-12-29
 
 ## Overview
 
@@ -48,3 +48,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [closerAI flowStudio Pro](closerai-flowstudio-pro.md): vendor canvas workstation with an H3 Studio
 - [NVAI-open](nvai-open.md): local studio that uses MiniMax H3, incl. Blender grey blocking → H3 shot
 - [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md): Z-Image-Turbo → H3 in Tela (INT4, 4-step AnyFlow2, ~127 s/shot) → CosyVoice2; run jobs one at a time
+- [MAGI-2-ComfyUI](magi-2-comfyui.md): run the 482B MAGI-2 audio-video model locally at ~8 GiB VRAM by NVMe expert streaming (non-commercial licence)

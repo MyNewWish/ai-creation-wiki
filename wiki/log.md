@@ -1346,3 +1346,9 @@
 - Raw: raw/ai-coding-agents/2026-12-29-dsh-im-chat-apps-remote-control.md
 - Created: dsh-im
 - Cascade: DeepSeek Harness beyond coding, Always-on AI employee guide, Alma, Six video plugins for DeepSeek Harness (See Also)
+
+## [2026-12-29] ingest | MAGI-2-ComfyUI
+- Disposition: New
+- Raw: raw/ai-video-creation/magi-2-comfyui-readme-excerpt.md; raw/ai-video-creation/2026-12-29-magi-2-8gb-vram-comfyui.md
+- Created: MAGI-2-ComfyUI
+- Cascade: AI video creation tools compared (row, now 32), Local 16 GB pipeline, FreeVideo, IV Studio, OpenTV, MiniMax H3 (See Also)

@@ -2,7 +2,7 @@
 
 > Sources: 新想智成 (WeChat), "本地 AI 视频生成全链路实战：MiniMax H3 + Z-Image + CosyVoice2", 2026-12-27 (author's own measurements on an RTX 4060 Ti 16GB); GitHub metadata for Tela, AnyFlow and Z-Image, collected 2026-12-28
 > Raw: [2026-12-27-local-16gb-h3-zimage-cosyvoice2-pipeline](../../raw/ai-video-creation/2026-12-27-local-16gb-h3-zimage-cosyvoice2-pipeline.md)
-> Updated: 2026-12-28
+> Updated: 2026-12-29
 
 ## Overview
 
@@ -68,3 +68,4 @@ A 7.8s line took 18.5s to make (peak 2,602 MiB, 24 kHz mono). H3's own ambient a
 - [NVAI-open](nvai-open.md): a desktop studio for the same kind of local film work
 - [Four open TTS models tested](../speech-and-voice/four-open-tts-models-tested.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [MAGI-2-ComfyUI](magi-2-comfyui.md): run the 482B MAGI-2 audio-video model locally at ~8 GiB VRAM by NVMe expert streaming (non-commercial licence)
