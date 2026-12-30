@@ -2,7 +2,7 @@
 
 > Sources: circlestone-labs/Anima Hugging Face model card, licence and API metadata, collected 2026-12-22; AIGC Studio (WeChat), "开源动漫生成神器Anima！仅2B参数，8GB显卡本地轻松创作…", 2026-12-21
 > Raw: [anima-model-card-excerpt](../../raw/ai-video-creation/anima-model-card-excerpt.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-30
 
 ## Overview
 
@@ -58,3 +58,4 @@ For game makers, generating sprites or art offline with Anima is allowed. Shippi
 - [Toonflow](toonflow-app.md): AI short-drama workbench with ComfyUI support
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [LangCore Live2D Studio](../ai-3d-and-motion/langcore-live2d-studio.md): turn an anime character sheet into a face-tracked 2.5D avatar
+- [Qwen-Image-2.1](qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)

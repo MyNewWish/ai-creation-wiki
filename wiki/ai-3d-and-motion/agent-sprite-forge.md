@@ -2,7 +2,7 @@
 
 > Sources: 0x0funky/agent-sprite-forge GitHub README and repository metadata, collected 2026-12-27; 开源开箱 (WeChat), "AI一句话造2D游戏素材", 2026-12-26
 > Raw: [agent-sprite-forge-readme](../../raw/ai-3d-and-motion/agent-sprite-forge-readme.md); [2026-12-26-agent-sprite-forge-one-line-2d-assets](../../raw/ai-3d-and-motion/2026-12-26-agent-sprite-forge-one-line-2d-assets.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-30
 
 ## Overview
 
@@ -53,3 +53,4 @@ The README says one AI subscription is enough and no API key is needed. The agen
 - [Pixel-art games with AI](../ai-game-creation/pixel-art-games-with-ai.md)
 - [NB3 pixel character craft](../ai-game-creation/nb3-pixel-character-craft.md)
 - [15 open-source projects for making a game alone](../ai-game-creation/solo-game-dev-15-open-source-projects.md)
+- [Qwen-Image-2.1](../ai-video-creation/qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)
