@@ -45,3 +45,4 @@ The text and the input images don't change between denoising steps, so the model
 - [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md)
 - [NVAI-open](nvai-open.md): bundles Qwen-Image among its image models
 - [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md)
+- [Ming-Image-0.2-Design](ming-image.md): 6B MIT design model with exact text rendering, top open-weights model on Artificial Analysis; needs an 80 GiB GPU

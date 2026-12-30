@@ -1358,3 +1358,9 @@
 - Raw: raw/ai-video-creation/2026-12-30-qwen-image-2-1-unified-7b.md; raw/ai-video-creation/qwen-image-2-1-card-and-licence-excerpt.md
 - Created: Qwen-Image-2.1
 - Cascade: Anima, dsh-image-gen, NVAI-open, Local 16 GB pipeline, Agent Sprite Forge (See Also)
+
+## [2026-12-30] ingest | Ming-Image-0.2-Design
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-30-ming-image-0-2-design.md
+- Created: Ming-Image-0.2-Design
+- Cascade: Qwen-Image-2.1, MiniMax H3, dsh-image-gen, Anima (See Also)

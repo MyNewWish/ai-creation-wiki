@@ -59,3 +59,4 @@ Support varies by feature. GIFs need OpenAI or a compatible relay; the ChatGPT-s
 - [Six video plugins for DeepSeek Harness](deepseek-harness-video-plugins.md): VideoCut, Remotion, HyperFrames, Generative Media, Seedance Art, Video Use
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games
 - [Qwen-Image-2.1](qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)
+- [Ming-Image-0.2-Design](ming-image.md): 6B MIT design model with exact text rendering, top open-weights model on Artificial Analysis; needs an 80 GiB GPU

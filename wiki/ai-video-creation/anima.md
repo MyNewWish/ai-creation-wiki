@@ -59,3 +59,4 @@ For game makers, generating sprites or art offline with Anima is allowed. Shippi
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [LangCore Live2D Studio](../ai-3d-and-motion/langcore-live2d-studio.md): turn an anime character sheet into a face-tracked 2.5D avatar
 - [Qwen-Image-2.1](qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)
+- [Ming-Image-0.2-Design](ming-image.md): 6B MIT design model with exact text rendering, top open-weights model on Artificial Analysis; needs an 80 GiB GPU
