@@ -2,7 +2,7 @@
 
 > Sources: 白泽软件开发 (WeChat), "一个人做游戏，15 个开源项目全配齐了", 2026-12-25 (list credited to @MarkBaii on X)
 > Raw: [2026-12-25-solo-game-dev-15-open-source-projects](../../raw/ai-game-creation/2026-12-25-solo-game-dev-15-open-source-projects.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -49,3 +49,4 @@ This is the same prove-the-fun-first rule as the [20-minute prototype](twenty-mi
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md)
 - [The 20-minute prototype vs the five-year game](twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)
 - [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md): agent skills for full 2D move sets, maps and single-HTML playable games from one request
+- [20 free repos for making a game alone](solo-game-dev-20-free-repos.md): engines, assets, play-testing and agent layers; install three first (Phaser/Three.js + Rapier + pixelfx/ACE-Step)
