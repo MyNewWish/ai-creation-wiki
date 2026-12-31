@@ -1,12 +1,12 @@
 # Agent Sprite Forge: agent skills that turn one request into 2D sprites, maps and browser-playable games
 
-> Sources: 0x0funky/agent-sprite-forge GitHub README and repository metadata, collected 2026-12-27; 开源开箱 (WeChat), "AI一句话造2D游戏素材", 2026-12-26
-> Raw: [agent-sprite-forge-readme](../../raw/ai-3d-and-motion/agent-sprite-forge-readme.md); [2026-12-26-agent-sprite-forge-one-line-2d-assets](../../raw/ai-3d-and-motion/2026-12-26-agent-sprite-forge-one-line-2d-assets.md)
-> Updated: 2026-12-30
+> Sources: 0x0funky/agent-sprite-forge GitHub README and repository metadata, collected 2026-12-27; 开源开箱 (WeChat), "AI一句话造2D游戏素材", 2026-12-26; WeChat image post "ASF：让AI用一张角色图，做出整套游戏素材", 2026-12-31
+> Raw: [agent-sprite-forge-readme](../../raw/ai-3d-and-motion/agent-sprite-forge-readme.md); [2026-12-26-agent-sprite-forge-one-line-2d-assets](../../raw/ai-3d-and-motion/2026-12-26-agent-sprite-forge-one-line-2d-assets.md); [2026-12-31-asf-one-character-image-full-asset-set](../../raw/ai-3d-and-motion/2026-12-31-asf-one-character-image-full-asset-set.md)
+> Updated: 2026-12-31
 
 ## Overview
 
-**Agent Sprite Forge (ASF)** (0x0funky/agent-sprite-forge, MIT, 8771 stars at collection) is a set of agent skills for Claude Code, Codex, Grok and Antigravity. It tackles the usual first blocker in a small 2D game: a character needs several move sets, aligned, sliced and packed. From one request it makes:
+**Agent Sprite Forge (ASF)** (0x0funky/agent-sprite-forge, MIT; 8771 stars on 2026-12-27, 15667 by 2026-12-31) is a set of agent skills for Claude Code, Codex, Grok and Antigravity. It tackles the usual first blocker in a small 2D game: a character needs several move sets, aligned, sliced and packed. From one request it makes:
 
 - **A whole move set from one still.** You approve a master picture; idle, walk, run, attack, jump and hurt follow. HD or pixel art.
 - **Moves from words.** The image model designs key drawings and the in-betweens, with no video clip and no skeleton.
@@ -17,6 +17,22 @@
 - **Playable games (v1.0).** HD-2D boss battles, side-scrollers with depth, and living maps with wind, water and lamps. Each one is **a single HTML file**.
 
 ASF has **no house style**. It shows a few takes and lets you pick.
+
+## Three skills, three ways to animate
+
+The main production skills, which you can call by name:
+- **`$generate2dsprite`** makes characters, action frames, props and effects.
+- **`$video2dsprite`** turns a video into character animation.
+- **`$generate2dmap`** makes maps, scenes and playable prototypes.
+
+There are three ways to get the motion:
+1. **Draw it.** The image model paints the key frames and the in-betweens.
+2. **Extract it.** Frames are pulled from a motion video.
+3. **Redraw from a video.** A motion video is used only as reference, and the frames are repainted as pixel art in one consistent style.
+
+Scripts also check for **duplicate frames**. Leave **hand grips and facial details** for you to confirm by eye.
+
+**A good first prompt:** ask it to design a 2D pixel character from scratch, show you the concept art first, then (after you confirm) make idle and walk animations with a GIF preview.
 
 ## Which AI does what
 
@@ -53,4 +69,4 @@ The README says one AI subscription is enough and no API key is needed. The agen
 - [Pixel-art games with AI](../ai-game-creation/pixel-art-games-with-ai.md)
 - [NB3 pixel character craft](../ai-game-creation/nb3-pixel-character-craft.md)
 - [15 open-source projects for making a game alone](../ai-game-creation/solo-game-dev-15-open-source-projects.md)
-- [Qwen-Image-2.1](../ai-video-creation/qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)
+- [Qwen-Image](../ai-video-creation/qwen-image-2-1.md): open image model with native transparent (RGBA) output, non-commercial licence

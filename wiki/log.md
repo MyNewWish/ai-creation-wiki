@@ -1388,3 +1388,9 @@
 - Raw: raw/ai-video-creation/2026-12-30-five-free-tools-without-video-models.md; raw/ai-video-creation/claymation-china-easygame-cpp-motion-guide-readmes-excerpt.md
 - Created: Five free tools that save video-model credits
 - Cascade: LocAvatar, cpp-3d-styles, lemo-animi, AI Motion Studio, Four platforms for solo AI games, Web-game monetization platforms, Steam Direct release gates (See Also)
+
+## [2026-12-31] ingest | Agent Sprite Forge (update)
+- Disposition: Update
+- Raw: raw/ai-3d-and-motion/2026-12-31-asf-one-character-image-full-asset-set.md
+- Updated: Agent Sprite Forge (three named skills, three animation routes, duplicate-frame check, first prompt, star count)
+- Cascade: none needed (existing links cover it)
