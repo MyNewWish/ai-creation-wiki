@@ -34,3 +34,4 @@ At the end of 2026 Steamworks moved **developer identity verification to the thi
 - [AI-made games: survivorship and distribution](ai-game-survivorship-and-distribution.md)
 - [Web-game monetization platforms](web-game-monetization-platforms.md)
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md)
+- [Five free tools that save video-model credits](../ai-video-creation/five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar

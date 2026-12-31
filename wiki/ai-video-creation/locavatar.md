@@ -2,7 +2,7 @@
 
 > Sources: locraftapp, LocAvatar GitHub README, benchmarks, notices and licence, collected 2026-12-12; social-media post on LocAvatar (pasted by the user), collected 2026-12-12
 > Raw: [locavatar-readme](../../raw/ai-video-creation/locavatar-readme.md); [locavatar-social-post](../../raw/ai-video-creation/locavatar-social-post.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -124,3 +124,4 @@ Three framings in the post need qualifying:
 - [Vidu S3 (Shengshu Technology and Tsinghua)](vidu-s3.md), the upstream model family, with Pro/Mini sizes, licence terms and benchmarks
 - [GNM (Google)](../ai-3d-and-motion/gnm.md): Apache-2.0 3D head model with monocular video fitting to OpenXR blendshapes
 - [Five open-source digital humans](open-source-digital-humans.md): AIRI, Open-LLM-VTuber, Fay, LiveTalking, Duix-Mobile
+- [Five free tools that save video-model credits](five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar

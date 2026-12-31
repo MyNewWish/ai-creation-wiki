@@ -58,3 +58,4 @@ The article's own conclusion: a working link and a first screen that keeps playe
 - [Browser games, toys and portals roundup](browser-games-and-toys-roundup.md): what players see on Y8, CrazyGames and Poki
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment
 - [Releasing on Steam: the Steam Direct gates](steam-direct-release-gates.md): identity check now via Sumsub, $100 fee, 21-day wait, two-week Coming Soon page, manual review
+- [Five free tools that save video-model credits](../ai-video-creation/five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar

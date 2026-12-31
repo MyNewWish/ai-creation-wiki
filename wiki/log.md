@@ -1382,3 +1382,9 @@
 - Raw: raw/ai-video-creation/ai-motion-studio-readme.md
 - Created: AI Motion Studio
 - Cascade: AI video creation tools compared (row, now 33), OpenMontage, Free repos for a film studio, Seven video AI skills, mcp-for-blender (See Also)
+
+## [2026-12-31] ingest | Five free tools that save video-model credits
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-30-five-free-tools-without-video-models.md; raw/ai-video-creation/claymation-china-easygame-cpp-motion-guide-readmes-excerpt.md
+- Created: Five free tools that save video-model credits
+- Cascade: LocAvatar, cpp-3d-styles, lemo-animi, AI Motion Studio, Four platforms for solo AI games, Web-game monetization platforms, Steam Direct release gates (See Also)

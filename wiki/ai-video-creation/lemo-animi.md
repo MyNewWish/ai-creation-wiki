@@ -2,7 +2,7 @@
 
 > Sources: lemomo-ai/lemo-animi README and LICENSE, collected 2026-12-21; 极客之家 (WeChat), 一句话拍出动画片，这个 Codex 插件直接封神, 2026-12-21
 > Raw: [lemo-animi-readme](../../raw/ai-video-creation/lemo-animi-readme.md); [2026-12-21-lemo-animi-one-line-stop-motion](../../raw/ai-video-creation/2026-12-21-lemo-animi-one-line-stop-motion.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -69,3 +69,4 @@ The materials are clay, papercraft, tin, felt, cardboard, wooden puppet, crochet
 - [Papercraft](../ai-3d-and-motion/papercraft.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [Seven agent skills for explainer and motion video](seven-video-ai-skills.md): huashu, anatomy, sweety-handdraw, lemo-wake, simon-skills, vox-director, hand-drawn prompts
+- [Five free tools that save video-model credits](five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar

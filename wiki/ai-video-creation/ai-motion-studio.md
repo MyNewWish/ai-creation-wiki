@@ -76,3 +76,4 @@ It's the widest "tool router" here. [OpenMontage](openmontage.md) is an end-to-e
 - [mcp-for-blender](../ai-3d-and-motion/mcp-for-blender.md)
 - [TRELLIS.2](../ai-3d-and-motion/trellis-2.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [Five free tools that save video-model credits](five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar
