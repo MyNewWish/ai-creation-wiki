@@ -2,7 +2,7 @@
 
 > Sources: 张林不跟风 (WeChat), "13个免费仓库，做成电影工作室", 2026-11-27; 明见如是 (WeChat), "做 AI 视频的，这 15 个 GitHub 仓库真是挖到宝了！", 2026-11-21; AI拾荒者Alina (WeChat), "最近爆火的 AI 代码视频，都出自这 8 个仓", 2026-10-22; AI赛博搬砖工 (WeChat), "13个开源库喂给Codex，视频才满血", 2026-12-23
 > Raw: [2026-11-27-13-free-repos-film-studio](../../raw/ai-video-creation/2026-11-27-13-free-repos-film-studio.md); [2026-11-21-15-github-repos-for-ai-video](../../raw/ai-video-creation/2026-11-21-15-github-repos-for-ai-video.md); [2026-10-22-eight-repos-behind-code-videos](../../raw/ai-video-creation/2026-10-22-eight-repos-behind-code-videos.md); [2026-12-23-13-open-source-libs-for-codex-video](../../raw/ai-video-creation/2026-12-23-13-open-source-libs-for-codex-video.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -107,3 +107,4 @@ This post's thesis is to **use the model as a dispatcher**. The model writes cod
 - [Bloodshot (Anomaly)](bloodshot.md): MIT code-first film studio (3D, simulation, editing, sound) built for coding agents
 - [explainer-video](explainer-video.md): 133 YouTube-explainer styles in pure Three.js/Canvas, with readcheck QA
 - [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop
+- [AI Motion Studio](ai-motion-studio.md): routing rules, 6 skills and a profile installer over 38 open-source video, 3D and audio tools for coding agents

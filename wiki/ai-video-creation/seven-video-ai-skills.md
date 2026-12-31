@@ -53,3 +53,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [What drives views on AI cartoon Shorts](../content-tools/ai-cartoon-shorts-views-study.md): once you can make the Shorts, what moves views
 - [explainer-video](explainer-video.md): 133 YouTube-explainer styles rendered in pure Three.js/Canvas code, 16:9 and 9:16
 - [darwin-skill](../ai-coding-agents/darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back
+- [AI Motion Studio](ai-motion-studio.md): routing rules, 6 skills and a profile installer over 38 open-source video, 3D and audio tools for coding agents

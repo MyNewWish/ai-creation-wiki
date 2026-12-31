@@ -1376,3 +1376,9 @@
 - Raw: raw/game-design-cases/2026-12-27-steamworks-sumsub-identity-verification.md
 - Created: Releasing on Steam: the Steam Direct gates
 - Cascade: Why some AI-made Steam games sell, AI-made games survivorship, Web-game monetization platforms, Overseas publishing checklists (See Also)
+
+## [2026-12-31] ingest | AI Motion Studio
+- Disposition: New
+- Raw: raw/ai-video-creation/ai-motion-studio-readme.md
+- Created: AI Motion Studio
+- Cascade: AI video creation tools compared (row, now 33), OpenMontage, Free repos for a film studio, Seven video AI skills, mcp-for-blender (See Also)
