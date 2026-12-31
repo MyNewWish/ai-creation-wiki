@@ -2,7 +2,7 @@
 
 > Sources: 弹壳AI (WeChat), "历时一周，我用 Java 搭了套本地语音实验室：ASR、TTS、声音克隆、声纹识别、说话人分离全跑通", 2026-11-29
 > Raw: [2026-11-29-java-local-voice-lab-mica-voice](../../raw/speech-and-voice/2026-11-29-java-local-voice-lab-mica-voice.md)
-> Updated: 2026-12-14
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -85,3 +85,4 @@ FFmpeg extracts the audio track.
 - [CS Board (白板声画工坊)](../ai-video-creation/cs-board.md): local video workbench with voice cloning
 - [VibeVoice (Microsoft)](vibevoice.md): open long-form, multi-speaker TTS with 10-second voice cloning (GPU, not CPU)
 - [VoiceStudio](voicestudio.md), a ready-made local voice app over many engines including sherpa-onnx
+- [TinyASR](tinyasr.md): Telegram's offline speech-to-text, ~30–38 MB per language, 75 languages, Apache-2.0; weak on English meetings

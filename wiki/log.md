@@ -1394,3 +1394,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-31-asf-one-character-image-full-asset-set.md
 - Updated: Agent Sprite Forge (three named skills, three animation routes, duplicate-frame check, first prompt, star count)
 - Cascade: none needed (existing links cover it)
+
+## [2026-12-31] ingest | TinyASR (Telegram)
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-12-31-telegram-tinyasr-34mb-75-languages.md
+- Created: TinyASR (Telegram)
+- Cascade: mica-voice, Voicebox, VoiceStudio, Ming Voice, AI Motion Studio (See Also)

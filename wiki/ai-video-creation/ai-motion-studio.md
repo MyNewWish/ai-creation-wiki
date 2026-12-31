@@ -77,3 +77,4 @@ It's the widest "tool router" here. [OpenMontage](openmontage.md) is an end-to-e
 - [TRELLIS.2](../ai-3d-and-motion/trellis-2.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
 - [Five free tools that save video-model credits](five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar
+- [TinyASR](../speech-and-voice/tinyasr.md): Telegram's offline speech-to-text, ~30–38 MB per language, 75 languages, Apache-2.0; weak on English meetings

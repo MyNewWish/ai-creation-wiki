@@ -2,7 +2,7 @@
 
 > Sources: JMS1717, JMS1717/ming-voice README, collected 2026-12-18; 掘金GitHub, 开源！实时语音助手从云端搬回本地，0.23 秒应答, 2026-11-06
 > Raw: [ming-voice-readme](../../raw/speech-and-voice/ming-voice-readme.md); [2026-11-06-ming-voice-local-realtime-voice-assistant](../../raw/speech-and-voice/2026-11-06-ming-voice-local-realtime-voice-assistant.md)
-> Updated: 2026-12-18
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -76,3 +76,4 @@ Added in the README since the article:
 - [VibeVoice (Microsoft)](vibevoice.md), local TTS and voice cloning
 - [VoiceStudio (debpalash)](voicestudio.md), a local-first voice studio
 - [mica-voice and a local Java voice lab](mica-voice-local-voice-lab.md)
+- [TinyASR](tinyasr.md): Telegram's offline speech-to-text, ~30–38 MB per language, 75 languages, Apache-2.0; weak on English meetings
