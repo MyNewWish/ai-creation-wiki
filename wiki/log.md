@@ -1412,3 +1412,9 @@
 - Raw: raw/speech-and-voice/2026-12-30-four-lightweight-local-tts-5mb-to-370mb.md
 - Created: Four lightweight local TTS models
 - Cascade: Four open TTS models tested, TinyASR, Voicebox, Picking an AI voiceover model (See Also)
+
+## [2026-12-31] ingest | The 2027 game glut
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-31-ai-game-supply-glut-2027.md
+- Created: The 2027 game glut
+- Cascade: AI-game survivorship, AI-made Steam games that sell, Steam Direct release gates, Web-game monetization platforms, Retention design, Gamma Data 2027 trends (See Also)

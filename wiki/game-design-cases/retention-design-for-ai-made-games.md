@@ -2,7 +2,7 @@
 
 > Sources: KKLeoAI (WeChat), "AI做游戏最大的骗局：做出来了，却没人愿意玩", 2026-12-17
 > Raw: [2026-12-17-ai-games-made-but-nobody-plays-retention](../../raw/game-design-cases/2026-12-17-ai-games-made-but-nobody-plays-retention.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -104,3 +104,4 @@ Closing advice: "先让100个人愿意持续玩，再考虑如何获得100万用
 - [RimWorld's AI storytellers](rimworld-ai-storyteller.md): a state-reading event director that makes unscripted drama from cheap visuals
 - [The 20-minute prototype vs the five-year game](../ai-game-creation/twenty-minute-prototype-vs-five-year-game.md): includes four playtest rules (don't explain, don't intervene, find sticking points, one change at a time)
 - [PaperRoute](paperroute.md): subscribers as a weekly health bar, S–C daily grades, perfect days grow tomorrow's route
+- [The 2027 game glut](ai-game-supply-glut-2027.md): Next Fest entrants doubled to 7240 in eight months; judgement, game feel and distribution matter more than building

@@ -70,3 +70,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
 - [26 genres for solo AI game devs](ai-game-genre-matrix.md): which genres a solo dev can make and sell
 - [Releasing on Steam: the Steam Direct gates](steam-direct-release-gates.md): identity check now via Sumsub, $100 fee, 21-day wait, two-week Coming Soon page, manual review
+- [The 2027 game glut](ai-game-supply-glut-2027.md): Next Fest entrants doubled to 7240 in eight months; judgement, game feel and distribution matter more than building

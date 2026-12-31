@@ -35,3 +35,4 @@ At the end of 2026 Steamworks moved **developer identity verification to the thi
 - [Web-game monetization platforms](web-game-monetization-platforms.md)
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md)
 - [Five free tools that save video-model credits](../ai-video-creation/five-free-tools-without-video-models.md): claymation (clay stop-motion in code), china (open viral-film workflow), EasyGame (18-platform mini-game publishing), cpp-motion-guide, LocAvatar
+- [The 2027 game glut](ai-game-supply-glut-2027.md): Next Fest entrants doubled to 7240 in eight months; judgement, game feel and distribution matter more than building

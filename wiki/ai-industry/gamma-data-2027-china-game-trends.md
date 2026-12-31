@@ -2,7 +2,7 @@
 
 > Sources: 高玩看世界 (WeChat), "2027游戏圈残酷真相：近七成玩家不玩新游了，AI角色仅三成人买账", 2026-12-25, summarising Gamma Data's 《2027中国游戏产业趋势及潜力分析报告》
 > Raw: [2026-12-25-gamma-data-2027-china-game-trends](../../raw/ai-industry/2026-12-25-gamma-data-2027-china-game-trends.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -50,3 +50,4 @@ China's game-industry analysts Gamma Data (伽马数据) published a 2027 trends
 - [Retention design for AI-made casual games](../game-design-cases/retention-design-for-ai-made-games.md)
 - [This year's indie hits and the funnel behind them](../game-design-cases/indie-hits-2026-funnel.md)
 - [26 genres for solo AI game devs](../game-design-cases/ai-game-genre-matrix.md)
+- [The 2027 game glut](../game-design-cases/ai-game-supply-glut-2027.md): Next Fest entrants doubled to 7240 in eight months; judgement, game feel and distribution matter more than building
