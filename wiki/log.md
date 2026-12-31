@@ -1370,3 +1370,9 @@
 - Raw: raw/ai-coding-agents/darwin-skill-readme.md
 - Created: darwin-skill
 - Cascade: Agent eval techniques, Agent-skill supply-chain attacks, huashu-art-motion, Seven video AI skills, Awesome gamedev agent skills (See Also)
+
+## [2026-12-31] ingest | Releasing on Steam: the Steam Direct gates
+- Disposition: New
+- Raw: raw/game-design-cases/2026-12-27-steamworks-sumsub-identity-verification.md
+- Created: Releasing on Steam: the Steam Direct gates
+- Cascade: Why some AI-made Steam games sell, AI-made games survivorship, Web-game monetization platforms, Overseas publishing checklists (See Also)

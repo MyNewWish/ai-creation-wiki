@@ -2,7 +2,7 @@
 
 > Sources: 云端资源仓 (WeChat), "那个用AI做游戏赚了788万的大学生的成功，其实你只看到了一半", 2026-12-14
 > Raw: [2026-12-14-ai-game-millionaire-student-other-half](../../raw/game-design-cases/2026-12-14-ai-game-millionaire-student-other-half.md); [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md) (comparison figures only)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -69,3 +69,4 @@ AI solved the technical bar; it did not solve **exposure**, which is the real li
 - [Megabonk](megabonk.md): Dani's secret alt-account hit; zero followers → Next Fest → Twitch, 400万 copies
 - [清智创游 and 陶泥工坊](../ai-game-creation/qingzhi-chuangyou-taoni-workshop.md): one-shot as poison; AI-native game margins; Art + Coding agents; creator MCN
 - [26 genres for solo AI game devs](ai-game-genre-matrix.md): which genres a solo dev can make and sell
+- [Releasing on Steam: the Steam Direct gates](steam-direct-release-gates.md): identity check now via Sumsub, $100 fee, 21-day wait, two-week Coming Soon page, manual review

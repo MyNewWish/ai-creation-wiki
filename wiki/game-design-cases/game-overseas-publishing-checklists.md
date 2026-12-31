@@ -2,7 +2,7 @@
 
 > Sources: 甲子申 (WeChat), "游戏出海～决策清单-第5集", 2026-11-03 (six image cards)
 > Raw: [2026-11-03-game-overseas-publishing-decision-checklists-ep5](../../raw/game-design-cases/2026-11-03-game-overseas-publishing-decision-checklists-ep5.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -130,3 +130,4 @@ These are the wiki's notes, not the author's:
 - [Where a solo AI-made game earns money (4 platforms)](four-platforms-for-solo-ai-games.md)
 - [Web game monetization platforms](web-game-monetization-platforms.md)
 - [Century Games: mass-testing casual games](century-games-casual-horse-racing.md)
+- [Releasing on Steam: the Steam Direct gates](steam-direct-release-gates.md): identity check now via Sumsub, $100 fee, 21-day wait, two-week Coming Soon page, manual review

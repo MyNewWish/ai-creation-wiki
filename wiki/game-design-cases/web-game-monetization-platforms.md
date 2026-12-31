@@ -2,7 +2,7 @@
 
 > Sources: nnyoumi (WeChat), 别死磕Steam了：11个网页小游戏变现平台，到底哪个先能打款？, 2026-12-17
 > Raw: [2026-12-17-11-web-game-monetization-platforms](../../raw/game-design-cases/2026-12-17-11-web-game-monetization-platforms.md); [2026-12-18-four-platforms-solo-ai-game-money-ledger](../../raw/game-design-cases/2026-12-18-four-platforms-solo-ai-game-money-ledger.md) (for the comparison)
-> Updated: 2026-12-24
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -57,3 +57,4 @@ The article's own conclusion: a working link and a first screen that keeps playe
 - [OpenGame](../ai-game-creation/opengame.md), which can publish to CrazyGames
 - [Browser games, toys and portals roundup](browser-games-and-toys-roundup.md): what players see on Y8, CrazyGames and Poki
 - [Taking a Chinese game overseas: six decision checklists](game-overseas-publishing-checklists.md): partners, channel models, markets, compliance (IARC, GRAC, Vietnam licence, Saudi data), payment
+- [Releasing on Steam: the Steam Direct gates](steam-direct-release-gates.md): identity check now via Sumsub, $100 fee, 21-day wait, two-week Coming Soon page, manual review
