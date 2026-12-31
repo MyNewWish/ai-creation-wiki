@@ -37,3 +37,4 @@ Finish one playable loop, then add tools. Most licences are MIT or Apache, but *
 - [AI game creation tools compared](ai-game-creation-tools-compared.md)
 - [Releasing on Steam: the Steam Direct gates](../game-design-cases/steam-direct-release-gates.md)
 - [Five free tools that save video-model credits](../ai-video-creation/five-free-tools-without-video-models.md): includes EasyGame for publishing mini-games
+- [Pixel Grove](pixel-grove.md): 44,000 CC0 animated pixel sprites drawn purely in JavaScript (8,800 subjects × 5 styles), with an llms.txt index for agents

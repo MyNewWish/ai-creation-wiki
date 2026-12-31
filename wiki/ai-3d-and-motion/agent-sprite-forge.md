@@ -70,3 +70,4 @@ The README says one AI subscription is enough and no API key is needed. The agen
 - [NB3 pixel character craft](../ai-game-creation/nb3-pixel-character-craft.md)
 - [15 open-source projects for making a game alone](../ai-game-creation/solo-game-dev-15-open-source-projects.md)
 - [Qwen-Image](../ai-video-creation/qwen-image-2-1.md): open image model with native transparent (RGBA) output, non-commercial licence
+- [Pixel Grove](../ai-game-creation/pixel-grove.md): 44,000 CC0 animated pixel sprites drawn purely in JavaScript (8,800 subjects × 5 styles), with an llms.txt index for agents
