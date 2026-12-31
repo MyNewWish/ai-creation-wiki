@@ -2,7 +2,7 @@
 
 > Sources: Abhishek Barali (gamedev-skills), awesome-gamedev-agent-skills GitHub README and repository metadata, collected 2026-12-10; 一人AI作坊 (WeChat), "79个游戏skill帮你开发微信小游戏", 2026-12-14; 开源食谱 (WeChat), "想用 AI 做游戏的，这个 GitHub 项目一定要", 2026-12-11
 > Raw: [awesome-gamedev-agent-skills-readme](../../raw/ai-game-creation/awesome-gamedev-agent-skills-readme.md); [2026-12-14-79-game-skills-for-wechat-mini-games](../../raw/ai-game-creation/2026-12-14-79-game-skills-for-wechat-mini-games.md); [2026-12-11-awesome-gamedev-skills-79-skills-12-engines](../../raw/ai-game-creation/2026-12-11-awesome-gamedev-skills-79-skills-12-engines.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -66,3 +66,4 @@ A WeChat review lists three things to know before installing:
 - [Agent-skill supply-chain attacks](../ai-coding-agents/agent-skill-supply-chain-attacks.md): poisoned skills.sh packages, the AI-Hulud worm and leaked settings.local.json; how to vet a skill
 - [earshot](../speech-and-voice/earshot.md): sound effects for coding agents, rendered in code
 - [15 open-source projects for making a game alone](solo-game-dev-15-open-source-projects.md): the @MarkBaii list mapped to wiki pages, grey-box-first advice
+- [darwin-skill](../ai-coding-agents/darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back

@@ -2,7 +2,7 @@
 
 > Sources: 唐小仙的Ai笔记 (WeChat), "7 个专门做视频的AI-Skill，覆盖艺术动画，原理科普，手绘视频，商业品牌内容。", 2026-11-18; GitHub repository metadata, collected 2026-12-22
 > Raw: [2026-11-18-seven-video-ai-skills](../../raw/ai-video-creation/2026-11-18-seven-video-ai-skills.md)
-> Updated: 2026-12-27
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -52,3 +52,4 @@ The descriptions come from the article. The stars, licences and creation dates a
 - [Teaching with the anatomy skill](../interactive-learning/anatomy-interactive-teaching-aids.md): interactive teaching aids built with anatomy, and why the expert still has to check them
 - [What drives views on AI cartoon Shorts](../content-tools/ai-cartoon-shorts-views-study.md): once you can make the Shorts, what moves views
 - [explainer-video](explainer-video.md): 133 YouTube-explainer styles rendered in pure Three.js/Canvas code, 16:9 and 9:16
+- [darwin-skill](../ai-coding-agents/darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back

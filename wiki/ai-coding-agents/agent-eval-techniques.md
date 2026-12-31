@@ -2,7 +2,7 @@
 
 > Sources: DailyDoseofDS, "15 Agent Eval Techniques for Production" infographic (via Substack), collected 2026-12-22
 > Raw: [dailydoseofds-15-agent-eval-techniques-infographic](../../raw/ai-coding-agents/dailydoseofds-15-agent-eval-techniques-infographic.md)
-> Updated: 2026-12-24
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -92,3 +92,4 @@ These are the wiki's suggestions, not the graphic's:
 - [Ten popular game skills](../ai-game-creation/ten-popular-game-skills.md)
 - [3d-builder](../ai-3d-and-motion/3d-builder.md): seven Codex skills for running a Blender/UE5 production (checkpoints, self-review, render delivery)
 - [Agent reverse-engineering toolchain](agent-reverse-engineering-toolchain.md): REA, reverse-skill and PentAGI, for learning, interoperability and authorised testing
+- [darwin-skill](darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back

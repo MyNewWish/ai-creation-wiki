@@ -2,7 +2,7 @@
 
 > Sources: 硅基葱蘸酱 (WeChat), "别乱装AI Skills！5千假包专偷密码", 2026-12-22
 > Raw: [2026-12-22-skills-sh-leaderboardcoup-poisoned-skills](../../raw/ai-coding-agents/2026-12-22-skills-sh-leaderboardcoup-poisoned-skills.md)
-> Updated: 2026-12-26
+> Updated: 2026-12-31
 
 **Secondhand.** Everything here comes from one WeChat summary of three security reports (JFrog, AIR Research Lab, Apiiro & GitGuardian). The primary reports were not read; treat the figures as the post's.
 
@@ -95,3 +95,4 @@ The post's three cautions:
 - [Agent Reach](agent-reach.md): read-only CLI so coding agents can read Xiaohongshu, Bilibili, YouTube, Reddit and more, with fallback chains
 - [Context Mode](context-mode.md): hooks + sandbox + local SQLite index keep raw tool output out of the agent context (ELv2)
 - [Open-source Skydive alternatives](skydive-open-source-alternatives.md): voice-and-screen agents that control the whole computer
+- [darwin-skill](darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back

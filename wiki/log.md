@@ -1364,3 +1364,9 @@
 - Raw: raw/ai-video-creation/2026-12-30-ming-image-0-2-design.md
 - Created: Ming-Image-0.2-Design
 - Cascade: Qwen-Image-2.1, MiniMax H3, dsh-image-gen, Anima (See Also)
+
+## [2026-12-31] ingest | darwin-skill
+- Disposition: New
+- Raw: raw/ai-coding-agents/darwin-skill-readme.md
+- Created: darwin-skill
+- Cascade: Agent eval techniques, Agent-skill supply-chain attacks, huashu-art-motion, Seven video AI skills, Awesome gamedev agent skills (See Also)

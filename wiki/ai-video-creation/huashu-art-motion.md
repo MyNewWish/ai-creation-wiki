@@ -2,7 +2,7 @@
 
 > Sources: alchaincyf (Huashu), huashu-art-motion GitHub README and repository metadata, collected 2026-12-10
 > Raw: [huashu-art-motion-readme](../../raw/ai-video-creation/huashu-art-motion-readme.md)
-> Updated: 2026-12-22
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -32,3 +32,4 @@ The skill instructions and most reference docs are in Chinese.
 - [Popost](popost.md): remake viral videos and carousels as editable HTML projects
 - [lemo-animi](lemo-animi.md): one-line stop-motion shorts; image sheets animated in code, no video model
 - [Seven agent skills for explainer and motion video](seven-video-ai-skills.md): huashu, anatomy, sweety-handdraw, lemo-wake, simon-skills, vox-director, hand-drawn prompts
+- [darwin-skill](../ai-coding-agents/darwin-skill.md): evolve agent skills by blind-comparing real outputs with held-out tests; keep or roll back
