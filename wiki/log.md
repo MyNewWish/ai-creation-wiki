@@ -1418,3 +1418,15 @@
 - Raw: raw/game-design-cases/2026-12-31-ai-game-supply-glut-2027.md
 - Created: The 2027 game glut
 - Cascade: AI-game survivorship, AI-made Steam games that sell, Steam Direct release gates, Web-game monetization platforms, Retention design, Gamma Data 2027 trends (See Also)
+
+## [2026-12-31] ingest | Pixel Grove
+- Disposition: New
+- Raw: raw/ai-game-creation/pixel-grove-readme.md
+- Created: Pixel Grove
+- Cascade: pixelfx, Pixel-art games with AI, 20 free repos for solo game dev, Agent Sprite Forge (See Also)
+
+## [2026-12-31] ingest | OpenDirector
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-30-opendirector-open-source-director-workbench.md
+- Created: OpenDirector
+- Cascade: AI video creation tools compared (row, now 34), OpenMontage, AI Motion Studio, MAGI-2-ComfyUI, MiniMax H3, Qwen-Image-2.1, DSH video plugins (See Also)

@@ -2,7 +2,7 @@
 
 > Sources: alisson-anjos/MAGI-2-ComfyUI GitHub README, setup guide and licence, collected 2026-12-29; 动画大丸家 (WeChat), "卧超了！8G显存直接跑MAGI-2，简直神了！", 2026-12-29
 > Raw: [magi-2-comfyui-readme-excerpt](../../raw/ai-video-creation/magi-2-comfyui-readme-excerpt.md); [2026-12-29-magi-2-8gb-vram-comfyui](../../raw/ai-video-creation/2026-12-29-magi-2-8gb-vram-comfyui.md)
-> Updated: 2026-12-29
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -57,3 +57,4 @@ The weights and the repository's LICENSE fall under the **MAGI Model Community L
 - [IV Studio](iv-studio.md): adds MAGI-2 as a hosted provider
 - [OpenTV](opentv.md): MAGI-2 among its paid presets
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [OpenDirector](opendirector.md): Apache-2.0 model-neutral video workbench where you and your agent edit the same project (Chat/Canvas, CLI, MCP, local models)

@@ -72,3 +72,4 @@ Animated Explainer, Animation, Avatar Spokesperson, Cinematic, Clip Factory, Doc
 - [OpenGame](../ai-game-creation/opengame.md), which also builds on HyperFrames for trailers
 - [Cinetic](cinetic.md): MIT motion-design skill/plugin; agent turns a brief into a launch film with music, plus the editable code
 - [AI Motion Studio](ai-motion-studio.md): routing rules, 6 skills and a profile installer over 38 open-source video, 3D and audio tools for coding agents
+- [OpenDirector](opendirector.md): Apache-2.0 model-neutral video workbench where you and your agent edit the same project (Chat/Canvas, CLI, MCP, local models)

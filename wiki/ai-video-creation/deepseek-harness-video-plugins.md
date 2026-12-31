@@ -2,7 +2,7 @@
 
 > Sources: 华叔说AI (WeChat), "DeepSeek Harness 六大插件推荐", 2026-12-09 (one-infographic image post); GitHub metadata for name-matched repositories, collected 2026-12-27
 > Raw: [2026-12-09-deepseek-harness-six-video-plugins](../../raw/ai-video-creation/2026-12-09-deepseek-harness-six-video-plugins.md)
-> Updated: 2026-12-29
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -36,3 +36,4 @@ The post's real point is to **chain the tools into a workflow**: topic, producti
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games
 - [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop
 - [dsh-im](../ai-coding-agents/dsh-im.md): control DeepSeek Harness from WeChat, Feishu, DingTalk, Slack, Telegram and more; approvals and /steer in chat
+- [OpenDirector](opendirector.md): Apache-2.0 model-neutral video workbench where you and your agent edit the same project (Chat/Canvas, CLI, MCP, local models)

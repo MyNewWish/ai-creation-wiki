@@ -2,7 +2,7 @@
 
 > Sources: AIGC Studio (WeChat), "7B参数把多图编辑延迟砍掉6.7倍，阿里Qwen-Image-2.1登顶开源图像榜。", 2026-12-30 (summary of paper arXiv 2612.18943); Qwen/Qwen-Image-2.1 Hugging Face model card and GitHub LICENSE, collected 2026-12-30
 > Raw: [2026-12-30-qwen-image-2-1-unified-7b](../../raw/ai-video-creation/2026-12-30-qwen-image-2-1-unified-7b.md); [qwen-image-2-1-card-and-licence-excerpt](../../raw/ai-video-creation/qwen-image-2-1-card-and-licence-excerpt.md)
-> Updated: 2026-12-30
+> Updated: 2026-12-31
 
 ## Overview
 
@@ -46,3 +46,4 @@ The text and the input images don't change between denoising steps, so the model
 - [NVAI-open](nvai-open.md): bundles Qwen-Image among its image models
 - [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md)
 - [Ming-Image-0.2-Design](ming-image.md): 6B MIT design model with exact text rendering, top open-weights model on Artificial Analysis; needs an 80 GiB GPU
+- [OpenDirector](opendirector.md): Apache-2.0 model-neutral video workbench where you and your agent edit the same project (Chat/Canvas, CLI, MCP, local models)
