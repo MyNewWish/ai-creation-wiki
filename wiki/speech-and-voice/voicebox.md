@@ -103,3 +103,4 @@ The project cannot check who owns a voice sample. Its `RESPONSIBLE_USE.md` rules
 - [Four open TTS models tested on one RTX 3090](four-open-tts-models-tested.md): IndexTTS-2.5, CosyVoice 3, Qwen3-TTS 0.6B, Fish S2 Pro; emotion, timbre drift, speed, VRAM, licences
 - [SoulPlay-27B](../ai-game-creation/soulplay-27b.md): open chat model tuned for natural, empathetic dialogue (NPCs, companions)
 - [TinyASR](tinyasr.md): Telegram's offline speech-to-text, ~30–38 MB per language, 75 languages, Apache-2.0; weak on English meetings
+- [Four lightweight local TTS models](four-lightweight-local-tts.md): MiliTTS (~5 MB), NeuTTS Mini 1, Pokka Mini, M5-TTS (dialects); no GPU needed

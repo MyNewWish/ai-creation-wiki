@@ -58,3 +58,4 @@ On a Mac, an hour of audio takes about half a minute.
 - [VoiceStudio](voicestudio.md)
 - [Ming Voice](ming-voice.md)
 - [AI Motion Studio](../ai-video-creation/ai-motion-studio.md)
+- [Four lightweight local TTS models](four-lightweight-local-tts.md): MiliTTS (~5 MB), NeuTTS Mini 1, Pokka Mini, M5-TTS (dialects); no GPU needed

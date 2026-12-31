@@ -1400,3 +1400,15 @@
 - Raw: raw/speech-and-voice/2026-12-31-telegram-tinyasr-34mb-75-languages.md
 - Created: TinyASR (Telegram)
 - Cascade: mica-voice, Voicebox, VoiceStudio, Ming Voice, AI Motion Studio (See Also)
+
+## [2026-12-31] ingest | 20 free repos for making a game alone
+- Disposition: New
+- Raw: raw/ai-game-creation/2026-12-31-solo-game-dev-20-free-repos-install-three.md
+- Created: 20 free repos for making a game alone
+- Cascade: 15 open-source projects (solo), pixelfx, AI game creation tools compared, Godot AI (See Also)
+
+## [2026-12-31] ingest | Four lightweight local TTS models
+- Disposition: New
+- Raw: raw/speech-and-voice/2026-12-30-four-lightweight-local-tts-5mb-to-370mb.md
+- Created: Four lightweight local TTS models
+- Cascade: Four open TTS models tested, TinyASR, Voicebox, Picking an AI voiceover model (See Also)
