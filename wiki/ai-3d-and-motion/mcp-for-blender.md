@@ -75,3 +75,4 @@ uvx mcp-for-blender install-addon
 - [LEGO-Anything (UMD + AWS)](lego-anything.md): research use of Blender MCP to rebuild scenes from one photo
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): includes dsh-blender-plugin for DeepSeek Harness
 - [AI Motion Studio](../ai-video-creation/ai-motion-studio.md): routing rules, 6 skills and a profile installer over 38 open-source video, 3D and audio tools for coding agents
+- [Ashen](ashen-engine.md): free code-only 3D film engine for Windows (Python + ModernGL, procedural scenes and shaders, runs on integrated graphics); no realistic people yet

@@ -92,3 +92,4 @@ The C++ renderer already existed from an earlier project, and no equally tuned T
 - [AI Motion Studio](ai-motion-studio.md)
 - [Four platforms for solo AI games](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [Web-game monetization platforms](../game-design-cases/web-game-monetization-platforms.md)
+- [Ashen](../ai-3d-and-motion/ashen-engine.md): free code-only 3D film engine for Windows (Python + ModernGL, procedural scenes and shaders, runs on integrated graphics); no realistic people yet

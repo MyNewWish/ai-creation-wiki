@@ -1430,3 +1430,9 @@
 - Raw: raw/ai-video-creation/2026-12-30-opendirector-open-source-director-workbench.md
 - Created: OpenDirector
 - Cascade: AI video creation tools compared (row, now 34), OpenMontage, AI Motion Studio, MAGI-2-ComfyUI, MiniMax H3, Qwen-Image-2.1, DSH video plugins (See Also)
+
+## [2026-12-31] ingest | Ashen
+- Disposition: New
+- Raw: raw/ai-3d-and-motion/2026-12-19-ashen-code-only-3d-engine-plus-live2d.md
+- Created: Ashen
+- Cascade: LangCore Live2D Studio, mcp-for-blender, AI 3D and motion tools compared, cpp-3d-styles, Five free tools, AI Motion Studio (See Also)
