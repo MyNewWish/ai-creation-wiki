@@ -2,7 +2,7 @@
 
 > Sources: 踩蘑菇的大灰 (WeChat), "一个人做游戏，先别急着买工具：20 个仓库全都免费，先装 3 个就能跑", 2026-12-31 (commentary on someone else's 20-repo list)
 > Raw: [2026-12-31-solo-game-dev-20-free-repos-install-three](../../raw/ai-game-creation/2026-12-31-solo-game-dev-20-free-repos-install-three.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -38,3 +38,4 @@ Finish one playable loop, then add tools. Most licences are MIT or Apache, but *
 - [Releasing on Steam: the Steam Direct gates](../game-design-cases/steam-direct-release-gates.md)
 - [Five free tools that save video-model credits](../ai-video-creation/five-free-tools-without-video-models.md): includes EasyGame for publishing mini-games
 - [Pixel Grove](pixel-grove.md): 44,000 CC0 animated pixel sprites drawn purely in JavaScript (8,800 subjects × 5 styles), with an llms.txt index for agents
+- [OpenGameKit](opengamekit.md): 223 local, seeded pixel effects, retro sounds, auto-tiles and rigged sprites with 7 agent skills, CLI and MCP (MIT code)

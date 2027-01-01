@@ -2,7 +2,7 @@
 
 > Sources: patch-gg, pixelfx GitHub README and repository metadata, collected 2026-12-10
 > Raw: [pixelfx-readme](../../raw/ai-game-creation/pixelfx-readme.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -27,3 +27,4 @@ pixelfx (patch-gg/pixelfx, MIT, JavaScript) is a library of **244 pixel-art effe
 - [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md): agent skills for full 2D move sets, maps and single-HTML playable games from one request
 - [20 free repos for making a game alone](solo-game-dev-20-free-repos.md): engines, assets, play-testing and agent layers; install three first (Phaser/Three.js + Rapier + pixelfx/ACE-Step)
 - [Pixel Grove](pixel-grove.md): 44,000 CC0 animated pixel sprites drawn purely in JavaScript (8,800 subjects × 5 styles), with an llms.txt index for agents
+- [OpenGameKit](opengamekit.md): 223 local, seeded pixel effects, retro sounds, auto-tiles and rigged sprites with 7 agent skills, CLI and MCP (MIT code)

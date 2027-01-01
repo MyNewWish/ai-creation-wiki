@@ -2,7 +2,7 @@
 
 > Sources: goemon-labs/pixel-grove GitHub README, llms.txt and repository metadata, collected 2026-12-31
 > Raw: [pixel-grove-readme](../../raw/ai-game-creation/pixel-grove-readme.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -42,3 +42,4 @@ ctx.drawImage(knight_16bit(frame), player.x, player.y);
 - [Pixel-art games with AI](pixel-art-games-with-ai.md)
 - [Agent Sprite Forge](../ai-3d-and-motion/agent-sprite-forge.md)
 - [20 free repos for making a game alone](solo-game-dev-20-free-repos.md)
+- [OpenGameKit](opengamekit.md): 223 local, seeded pixel effects, retro sounds, auto-tiles and rigged sprites with 7 agent skills, CLI and MCP (MIT code)
