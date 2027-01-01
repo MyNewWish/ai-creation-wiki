@@ -2,7 +2,7 @@
 
 > Sources: nkieswetter/ashen-engine GitHub README and metadata, collected 2026-12-31; 大鱼读书 (WeChat), "AI自写3D引擎：12秒出片接上Live2D", 2026-12-19 (the author's own Python + ModernGL prototype, made before Ashen's source release)
 > Raw: [2026-12-19-ashen-code-only-3d-engine-plus-live2d](../../raw/ai-3d-and-motion/2026-12-19-ashen-code-only-3d-engine-plus-live2d.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -50,3 +50,4 @@ Before Ashen's source came out, a WeChat author rebuilt the approach in Python +
 - [mcp-for-blender](mcp-for-blender.md)
 - [AI Motion Studio](../ai-video-creation/ai-motion-studio.md)
 - [AI 3D and motion tools compared](ai-3d-and-motion-tools-compared.md)
+- [raea](../ai-video-creation/raea.md): agent-written TypeScript scenes rendered on your GPU for videos, ad versions, 3D and games; FSL licence (no competing products)

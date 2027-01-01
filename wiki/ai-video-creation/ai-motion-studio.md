@@ -2,7 +2,7 @@
 
 > Sources: gmidave/ai-motion-studio GitHub README and AGENTS.md, collected 2026-12-31; WeChat image post "AI Motion Studio一人成片", 2026-12-31
 > Raw: [ai-motion-studio-readme](../../raw/ai-video-creation/ai-motion-studio-readme.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -80,3 +80,4 @@ It's the widest "tool router" here. [OpenMontage](openmontage.md) is an end-to-e
 - [TinyASR](../speech-and-voice/tinyasr.md): Telegram's offline speech-to-text, ~30–38 MB per language, 75 languages, Apache-2.0; weak on English meetings
 - [OpenDirector](opendirector.md): Apache-2.0 model-neutral video workbench where you and your agent edit the same project (Chat/Canvas, CLI, MCP, local models)
 - [Ashen](../ai-3d-and-motion/ashen-engine.md): free code-only 3D film engine for Windows (Python + ModernGL, procedural scenes and shaders, runs on integrated graphics); no realistic people yet
+- [raea](raea.md): agent-written TypeScript scenes rendered on your GPU for videos, ad versions, 3D and games; FSL licence (no competing products)

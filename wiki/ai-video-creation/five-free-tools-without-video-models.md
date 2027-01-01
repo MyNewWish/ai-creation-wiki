@@ -2,7 +2,7 @@
 
 > Sources: NEOVIEW (WeChat), "不用视频模型也能做动画了：5个免费工具，画一笔黏土就动起来", 2026-12-30; GitHub READMEs and metadata of the four repos below, collected 2026-12-31
 > Raw: [2026-12-30-five-free-tools-without-video-models](../../raw/ai-video-creation/2026-12-30-five-free-tools-without-video-models.md); [claymation-china-easygame-cpp-motion-guide-readmes-excerpt](../../raw/ai-video-creation/claymation-china-easygame-cpp-motion-guide-readmes-excerpt.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -93,3 +93,4 @@ The C++ renderer already existed from an earlier project, and no equally tuned T
 - [Four platforms for solo AI games](../game-design-cases/four-platforms-for-solo-ai-games.md)
 - [Web-game monetization platforms](../game-design-cases/web-game-monetization-platforms.md)
 - [Ashen](../ai-3d-and-motion/ashen-engine.md): free code-only 3D film engine for Windows (Python + ModernGL, procedural scenes and shaders, runs on integrated graphics); no realistic people yet
+- [raea](raea.md): agent-written TypeScript scenes rendered on your GPU for videos, ad versions, 3D and games; FSL licence (no competing products)

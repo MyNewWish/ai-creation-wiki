@@ -2,7 +2,7 @@
 
 > Sources: doorlessai/explainer-video GitHub README and repository metadata, collected 2026-12-27; 猫大人AI日记 (WeChat), "实测 3000 星开源代码视频工具：AI 自媒体场景下的能力边界与实操建议", 2026-12-18
 > Raw: [explainer-video-readme-excerpt](../../raw/ai-video-creation/explainer-video-readme-excerpt.md); [2026-12-18-explainer-video-hands-on-limits](../../raw/ai-video-creation/2026-12-18-explainer-video-hands-on-limits.md)
-> Updated: 2026-12-27
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -50,3 +50,4 @@
 - [huashu-art-motion](huashu-art-motion.md)
 - [CCTV-style voice mastering](../speech-and-voice/cctv-voice-mastering.md): a chain for the weak default voiceover
 - [video-use](video-use.md): edits footage by reading word-level transcripts (~12KB) instead of frames, with a self-eval loop
+- [raea](raea.md): agent-written TypeScript scenes rendered on your GPU for videos, ad versions, 3D and games; FSL licence (no competing products)

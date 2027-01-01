@@ -2,7 +2,7 @@
 
 > Sources: 开源星探 (WeChat), "1.3K Star！真正的开源"导演"工作台，写脚本、分镜、剪辑一条龙！", 2026-12-30; ThinkFlowLab/OpenDirector GitHub README and local-models guide, collected 2026-12-31
 > Raw: [2026-12-30-opendirector-open-source-director-workbench](../../raw/ai-video-creation/2026-12-30-opendirector-open-source-director-workbench.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -67,3 +67,4 @@ Everything can run through hosted APIs, a self-hosted **vLLM-Omni**, or **local 
 - [Qwen-Image-2.1](qwen-image-2-1.md)
 - [Six video plugins for DeepSeek Harness](deepseek-harness-video-plugins.md)
 - [AI video creation tools compared](ai-video-creation-tools-compared.md)
+- [raea](raea.md): agent-written TypeScript scenes rendered on your GPU for videos, ad versions, 3D and games; FSL licence (no competing products)

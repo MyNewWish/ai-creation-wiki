@@ -1436,3 +1436,9 @@
 - Raw: raw/ai-3d-and-motion/2026-12-19-ashen-code-only-3d-engine-plus-live2d.md
 - Created: Ashen
 - Cascade: LangCore Live2D Studio, mcp-for-blender, AI 3D and motion tools compared, cpp-3d-styles, Five free tools, AI Motion Studio (See Also)
+
+## [2027-01-01] ingest | raea (Render Anything Engine)
+- Disposition: New
+- Raw: raw/ai-video-creation/raea-readme-excerpt.md
+- Created: raea (Render Anything Engine)
+- Cascade: AI video creation tools compared (row, now 35), AI Motion Studio, OpenDirector, Five free tools, Explainer Video, Ashen (See Also)
