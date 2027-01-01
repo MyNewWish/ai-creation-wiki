@@ -1442,3 +1442,9 @@
 - Raw: raw/ai-video-creation/raea-readme-excerpt.md
 - Created: raea (Render Anything Engine)
 - Cascade: AI video creation tools compared (row, now 35), AI Motion Studio, OpenDirector, Five free tools, Explainer Video, Ashen (See Also)
+
+## [2027-01-01] ingest | Meng To's agent skills (update)
+- Disposition: Update
+- Raw: raw/ai-game-creation/2026-12-26-mengto-skills-200-design-skills-review.md
+- Updated: Meng To's agent skills (video-to-superprompt workflows, Cloud Pass techniques, four principles, drift and cross-agent cautions, star count)
+- Cascade: darwin-skill (See Also)

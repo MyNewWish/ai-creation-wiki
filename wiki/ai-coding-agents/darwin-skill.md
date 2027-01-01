@@ -2,7 +2,7 @@
 
 > Sources: alchaincyf (花叔 Huashu), darwin-skill GitHub README (v3.1) and repository metadata, collected 2026-12-31
 > Raw: [darwin-skill-readme](../../raw/ai-coding-agents/darwin-skill-readme.md)
-> Updated: 2026-12-31
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -68,3 +68,4 @@ If you keep a library of video, game or design skills ([Seven video AI skills](.
 - [huashu-art-motion](../ai-video-creation/huashu-art-motion.md)
 - [Seven agent skills for explainer and motion video](../ai-video-creation/seven-video-ai-skills.md)
 - [Awesome gamedev agent skills](../ai-game-creation/awesome-gamedev-agent-skills.md)
+- [Meng To's agent skills](../ai-game-creation/mengto-alderford-game-skills.md): a large design and game skill library; pin the commit, since it drifts without tags

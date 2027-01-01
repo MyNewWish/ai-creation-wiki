@@ -1,8 +1,8 @@
 # Meng To's agent skills (MengTo/skills): Alderford, Rain Hollow, Room 07 and design-grade pages
 
-> Sources: Meng To, MengTo/skills GitHub README and three SKILL.md files, collected 2026-12-22; 十木木的探索日记 (WeChat), "7天做出带法术的3D游戏，三个AI分工", 2026-12-22; 寅时三刻 (WeChat), "1.2万星开源！设计师给AI的审美库", 2026-12-22
-> Raw: [mengto-alderford-game-skills](../../raw/ai-game-creation/mengto-alderford-game-skills.md); [2026-12-22-alderford-7-day-3d-spell-game-three-ais](../../raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md); [mengto-skills-readme-overview](../../raw/ai-game-creation/mengto-skills-readme-overview.md); [2026-12-22-mengto-skills-designer-aesthetics-library](../../raw/ai-game-creation/2026-12-22-mengto-skills-designer-aesthetics-library.md)
-> Updated: 2026-12-22
+> Sources: Meng To, MengTo/skills GitHub README and three SKILL.md files, collected 2026-12-22; 十木木的探索日记 (WeChat), "7天做出带法术的3D游戏，三个AI分工", 2026-12-22; 寅时三刻 (WeChat), "1.2万星开源！设计师给AI的审美库", 2026-12-22; AI源来如此 (WeChat), "一个设计师，把他的 200 多个 AI 技能全开源了", 2026-12-26
+> Raw: [mengto-alderford-game-skills](../../raw/ai-game-creation/mengto-alderford-game-skills.md); [2026-12-22-alderford-7-day-3d-spell-game-three-ais](../../raw/ai-game-creation/2026-12-22-alderford-7-day-3d-spell-game-three-ais.md); [mengto-skills-readme-overview](../../raw/ai-game-creation/mengto-skills-readme-overview.md); [2026-12-22-mengto-skills-designer-aesthetics-library](../../raw/ai-game-creation/2026-12-22-mengto-skills-designer-aesthetics-library.md); [2026-12-26-mengto-skills-200-design-skills-review](../../raw/ai-game-creation/2026-12-26-mengto-skills-200-design-skills-review.md)
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -92,6 +92,35 @@ The post's three limits:
 1. The skills raise the **floor**, but a polished page still takes many hours of agent work, not a 30-second prompt.
 2. Heavy Three.js is wasted on news sites and admin back-ends.
 3. **Install only the one or two skills you need**, not all of them, so they don't crowd the context.
+
+## Design workflows, Cloud Pass and cautions (third source)
+
+A third review (AI源来如此) focuses on the design side. At collection the repo had 14942 stars.
+
+**Turning references into prompts.** The best-known workflow skills:
+- **`video-to-superprompt`:** give it a screen recording or animation. It pulls frames with ffmpeg, analyses story, layout, motion, visuals and implementation layer by layer, and writes a detailed reusable prompt that a model can rebuild as HTML.
+- **`html-to-interaction-prompts`:** reverses an existing page into reusable prompts for its sections, hovers, animations and WebGL effects.
+- **`stitched-full-page-capture`:** stitches a lazy-loading long page into one image, so the AI sees the whole rhythm, not just the first screen.
+- **`daily-ui-inspiration`:** chains these into a loop that collects good landing pages as prompt sets.
+
+**How Cloud Pass fakes speed.** It rebuilds a viral 7-second AI motorbike clip as an interactive Three.js world, with switchable day, sunrise, sunset, rain and night skies. Three techniques:
+1. **Treadmill road.** A few road segments loop, while distant hills orbit slightly every 140 seconds: near things move fast, far things slowly.
+2. **Scroll fisheye.** A dolly zoom: the camera moves closer while the lens widens, so the rider stays the same size while the world bends.
+3. **Budgeted particles.** Particles fill an air corridor in front of the rider: 920 on desktop, 425 on mobile. Clouds render at low resolution first and are composited back by distance.
+
+**Skeleton, not skin.** A tester fed the three rules to an AI and got the camera and motion right first time, but the picture looked like rough blocks. **Skills carry structure and camera, not art.** The painted look still needs AI-made backdrops or detailed models and relighting.
+
+**The README's four principles:**
+1. **Prompts are assets:** save them, version them, collect them.
+2. **Specs beat vibes:** change one or two things at a time.
+3. **References beat paragraphs:** a screenshot shows type, spacing and colour better than text.
+4. **Skills are operating procedures:** when to use one, what to do first, the defaults and the pitfalls.
+
+**Install and cautions:**
+- `npx skills add MengTo/Skills --skill '*' --agent claude-code --agent cursor` installs everything, but the earlier advice still holds: install only the skills you need.
+- **The library drifts.** It's committed directly with no tags or lockfile, and the count has gone from 75 to 200+. **Pin the commit SHA** after installing.
+- **Claude Code-only fields are silently ignored elsewhere.** `context: fork` and `allowed-tools` do nothing in Cursor or Codex, so test a skill in your target agent.
+- The demos are a designer's effects. Review their performance before production.
 
 ## Why it matters
 
