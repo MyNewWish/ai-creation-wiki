@@ -2,7 +2,7 @@
 
 > Sources: AIGC Studio (WeChat), "蚂蚁开源 Ming-Image 0.2：6B参数登顶 AA文生图开源榜…", 2026-12-30; inclusionAI/Ming-Image-0.2-Design Hugging Face model card and GitHub metadata, collected 2026-12-30
 > Raw: [2026-12-30-ming-image-0-2-design](../../raw/ai-video-creation/2026-12-30-ming-image-0-2-design.md)
-> Updated: 2026-12-30
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -52,3 +52,4 @@ A companion **Layer** model (Ming-Image-0.1-Design-Layer, 6B) splits a flat desi
 - [dsh-image-gen](dsh-image-gen.md)
 - [Anima](anima.md)
 - [Local short-film pipeline on one 16 GB GPU](local-16gb-short-film-pipeline.md)
+- [Qwen-Image-3.5](qwen-image-3-5.md): Alibaba's hosted successor (API only): hundred-round stable editing, 10 references, RGBA output, from 0.08 yuan per image

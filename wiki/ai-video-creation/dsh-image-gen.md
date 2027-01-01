@@ -2,7 +2,7 @@
 
 > Sources: shanliuling, dsh-image-gen GitHub README (English) and repository metadata, collected 2026-12-22; 开源星探 (WeChat), "1.7K Star！这个开源项目让 DeepSeek Harness 变成了图像工作站！", 2026-11-25
 > Raw: [dsh-image-gen-readme](../../raw/ai-video-creation/dsh-image-gen-readme.md); [2026-11-25-dsh-image-gen-deepseek-harness-image-workstation](../../raw/ai-video-creation/2026-11-25-dsh-image-gen-deepseek-harness-image-workstation.md)
-> Updated: 2026-12-30
+> Updated: 2027-01-01
 
 ## Overview
 
@@ -60,3 +60,4 @@ Support varies by feature. GIFs need OpenAI or a compatible relay; the ChatGPT-s
 - [DeepSeek Harness beyond coding: six plugins](../ai-coding-agents/dsh-six-non-coding-plugins.md): Windows control, Blender, decks, images, content ops, games
 - [Qwen-Image-2.1](qwen-image-2-1.md): one 7B model for text-to-image, multi-reference editing and transparent RGBA images (non-commercial Qwen Research License)
 - [Ming-Image-0.2-Design](ming-image.md): 6B MIT design model with exact text rendering, top open-weights model on Artificial Analysis; needs an 80 GiB GPU
+- [Qwen-Image-3.5](qwen-image-3-5.md): Alibaba's hosted successor (API only): hundred-round stable editing, 10 references, RGBA output, from 0.08 yuan per image

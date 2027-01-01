@@ -1454,3 +1454,9 @@
 - Raw: raw/ai-game-creation/opengamekit-readme.md; raw/ai-game-creation/2026-12-29-opengamekit-223-assets-solo-game.md
 - Created: OpenGameKit
 - Cascade: AI game creation tools compared (toolchain row), pixelfx, Pixel Grove, Pixel-art games with AI, 20 free repos (See Also)
+
+## [2027-01-01] ingest | Qwen-Image-3.5
+- Disposition: New
+- Raw: raw/ai-video-creation/2027-01-01-qwen-image-3-5-api-release.md
+- Created: Qwen-Image-3.5
+- Cascade: Qwen-Image-2.1, Ming-Image, dsh-image-gen (See Also)
