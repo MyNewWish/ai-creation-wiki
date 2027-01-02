@@ -92,3 +92,4 @@ These add two patterns:
 - [shuohao-skills](shuohao-skills.md)
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
 - [CupCat](../content-tools/cupcat.md): agent edits a real OpenTimelineIO timeline, plus teleprompter and six-platform streaming
+- [Kling 4.5 Preview](kling-4-5.md): hosted model, 45-second single generations, 480p drafts; workflow and prompt formula

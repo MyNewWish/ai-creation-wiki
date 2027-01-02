@@ -43,3 +43,4 @@ Per IV Studio's README, MiniMax H3 is under the **MiniMax H3 Community Licence**
 - [shuohao-skills](shuohao-skills.md): storyboard skill exporting H3 production packs
 - [ComfyTV](comfytv.md): ComfyUI canvas shipping MiniMax H3 workflows and an h3-cinematic-director skill
 - [SparkDiffusion](sparkdiffusion.md): up to 265× faster Wan video via sparse attention + few-step distillation + FP8; SparkStreamer streams H3 video with stereo audio
+- [Kling 4.5 Preview](kling-4-5.md): hosted model, 45-second single generations, 480p drafts; workflow and prompt formula

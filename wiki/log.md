@@ -949,3 +949,9 @@
 - Raw: raw/content-tools/cupcat-readme.md (MIT snapshot of README, INSTALL, SECURITY; Chinese skill files paraphrased)
 - Created: CupCat
 - Cascade: CatBox (template link), Maitian, AiToEarn, CreatorHub, AI video creation tools compared (See Also)
+
+## [2027-01-02] ingest | Kling 4.5 Preview (可灵 4.5)
+- Disposition: New
+- Raw: raw/ai-video-creation/2026-12-17-kling-45-manga-boy-breaks-into-3d-clip.md (caption only; video not viewable outside WeChat); raw/ai-video-creation/2026-12-15-kling-45-preview-launch-press-release.md; raw/ai-video-creation/2026-12-16-kling-45-manga-fight-workflow-and-prompts.md; raw/ai-video-creation/2026-12-23-kling-45-for-anime-3-scenes-breakdown.md (all excerpts)
+- Created: Kling 4.5 Preview
+- Cascade: MiniMax H3, AI video creation tools compared (See Also)
